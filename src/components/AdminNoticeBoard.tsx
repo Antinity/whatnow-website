@@ -94,7 +94,7 @@ export default function AdminNoticeBoard() {
 
   return (
     <>
-      {/* Floating Trigger Button — bottom-left */}
+      {/* Floating Trigger Button, bottom-left */}
       <AnimatePresence>
         {!isOpen && (
           <motion.button
@@ -141,7 +141,7 @@ export default function AdminNoticeBoard() {
               className="fixed inset-0 bg-slate-900/30 backdrop-blur-xs z-50"
             />
 
-            {/* Panel — slides from bottom-left */}
+            {/* Panel, slides from bottom-left */}
             <motion.div
               initial={{ opacity: 0, y: 40, scale: 0.97 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}

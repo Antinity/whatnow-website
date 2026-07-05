@@ -8,14 +8,14 @@ import { useLanguage } from "@/context/LanguageContext";
 
 const translations = {
   en: {
-    pageTitle: "UCEED — What It Is",
+    pageTitle: "UCEED, What It Is",
     crumbExams: "Exams",
     crumbUceed: "UCEED",
     crumbWhatItIs: "What It Is",
 
     s01Title: "The basics",
     s01Intro:
-      "UCEED — Undergraduate Common Entrance Exam for Design — is conducted by IIT Bombay every January. It's the only standardised entrance exam that opens the door to Bachelor of Design (B.Des) programs at IITs at the undergraduate level. If you want to study design at an IIT, this is the one exam you write.",
+      "UCEED, Undergraduate Common Entrance Exam for Design, is conducted by IIT Bombay every January. It's the only standardised entrance exam that opens the door to Bachelor of Design (B.Des) programs at IITs at the undergraduate level. If you want to study design at an IIT, this is the one exam you write.",
     s01Card1Label: "Exam Format",
     s01Card1Title: "Part A + Part B",
     s01Card1Value: "Computer based + Pen & Paper",
@@ -24,7 +24,7 @@ const translations = {
     s01Card2Value: "Across 7 participating institutes",
     s01BoxStrong: "Crucial difference from JEE:",
     s01BoxText:
-      "You do not need to be a Science student. UCEED is open to all streams — Science, Commerce, and Arts.",
+      "You do not need to be a Science student. UCEED is open to all streams, Science, Commerce, and Arts.",
 
     s02Title: "Eligibility",
     s02Intro: "Three criteria. You must meet all three to write the exam.",
@@ -46,7 +46,7 @@ const translations = {
 
     s03Title: "Exam Structure",
     s03Intro:
-      "One paper. Three hours total. 300 marks. Two mandatory parts — both must be attempted. Missing either Part A or Part B is not an option.",
+      "One paper. Three hours total. 300 marks. Two mandatory parts, both must be attempted. Missing either Part A or Part B is not an option.",
     s03Card1Label: "Part A (Computer-based)",
     s03Card1Title: "2 Hours / 200 Marks",
     s03Card1Value:
@@ -73,9 +73,9 @@ const translations = {
       ["MCQ (Multiple Choice)", "+3", "None", "-0.71"],
     ],
 
-    s05Title: "Syllabus — what actually appears",
+    s05Title: "Syllabus, what actually appears",
     s05Intro:
-      "IIT Bombay explicitly states that the syllabus is exhaustive and indicative — meaning nothing outside these topics will appear, but not all topics are tested every year.",
+      "IIT Bombay explicitly states that the syllabus is exhaustive and indicative, meaning nothing outside these topics will appear, but not all topics are tested every year.",
     s05PartAHeading: "Part A topics",
     s05PartACol1: "Topic area",
     s05PartACol2: "What it actually tests",
@@ -86,7 +86,7 @@ const translations = {
       ],
       [
         "Practical and Scientific Knowledge",
-        "How everyday objects work — mechanisms, materials, physics of daily life. Basic engineering and science intuition, not textbook formulae.",
+        "How everyday objects work, mechanisms, materials, physics of daily life. Basic engineering and science intuition, not textbook formulae.",
       ],
       [
         "Observation and Design Sensitivity",
@@ -115,7 +115,7 @@ const translations = {
     s05PartBRows: [
       [
         "Drawing",
-        "Draw products, people, or scenes in proportion. Tests line quality, composition, perspective, shading, and your ability to communicate visually. Annotation matters — explain what you're drawing and why. A clean, labelled, well-composed drawing will outscore a technically polished one that's poorly explained.",
+        "Draw products, people, or scenes in proportion. Tests line quality, composition, perspective, shading, and your ability to communicate visually. Annotation matters, explain what you're drawing and why. A clean, labelled, well-composed drawing will outscore a technically polished one that's poorly explained.",
       ],
       [
         "Design Aptitude",
@@ -123,10 +123,10 @@ const translations = {
       ],
     ],
 
-    s06Title: "The cutoff system — two walls, not one",
+    s06Title: "The cutoff system, two walls, not one",
     s06Intro:
       "Most students think cutoff means the rank you need to get into an IIT. There are actually two separate cutoffs. Failing the first one means your Part B drawing never even gets evaluated.",
-    s06Wall1Heading: "Wall 1 — Part A qualifying cutoff",
+    s06Wall1Heading: "Wall 1, Part A qualifying cutoff",
     s06Wall1Text:
       "After Part A is scored, IIT Bombay calculates a qualifying cutoff using the mean and standard deviation of all Part A scores. Only candidates who clear this mark have their Part B evaluated and receive a rank.",
     s06Box1Heading:
@@ -137,13 +137,13 @@ const translations = {
     s06Box1Line1SD: "25.77",
     s06Box1Line2:
       "Formula: Cutoff (delta) = mean (mu) + 0.5 x standard deviation (sigma)",
-    s06Box1Line3Pre: "General cutoff — ",
+    s06Box1Line3Pre: "General cutoff, ",
     s06Box1Line3Strong: "83.74 marks",
     s06Box1Line3Post: " out of 200",
     s06Box1Line3b: "OBC-NCL / EWS: 0.9 x delta  |  SC / ST / PwD: 0.5 x delta",
     s06Wall1Text2:
-      "In 2025, approximately 15,986 students appeared, and only around 5,703 — roughly 36% — cleared the Part A cutoff and received a rank. If you don't clear Part A, your Part B answer booklet isn't evaluated and your scorecard only shows Part A marks.",
-    s06Wall2Heading: "Wall 2 — Admission closing ranks",
+      "In 2025, approximately 15,986 students appeared, and only around 5,703, roughly 36%, cleared the Part A cutoff and received a rank. If you don't clear Part A, your Part B answer booklet isn't evaluated and your scorecard only shows Part A marks.",
+    s06Wall2Heading: "Wall 2, Admission closing ranks",
     s06Wall2Text:
       "Getting a rank doesn't guarantee admission. Seats are filled in five counselling rounds based on All India Rank. The table below shows approximate closing ranks (General/Open category) based on 2026 Round 1 data and historical trends.",
     s06TableCol1: "Institute",
@@ -160,7 +160,7 @@ const translations = {
     ],
     s06Box2Strong: "Note:",
     s06Box2Text:
-      " These are General/Open category closing ranks. SC, ST, OBC-NCL, EWS, and PwD candidates have separate rank lists with different cutoffs — generally more accessible. Always plan around your own category rank, not just AIR.",
+      " These are General/Open category closing ranks. SC, ST, OBC-NCL, EWS, and PwD candidates have separate rank lists with different cutoffs, generally more accessible. Always plan around your own category rank, not just AIR.",
     s06GuideHeading: "Score-to-outcome rough guide",
     s06ScoreGuide: [
       {
@@ -185,14 +185,14 @@ const translations = {
       },
     ],
 
-    s07Title: "The seven institutes — what each one actually is",
+    s07Title: "The seven institutes, what each one actually is",
     institutes: [
       {
         name: "IIT Bombay",
         seats: "37 seats",
         dept: "IDC School of Design, Mumbai",
         paras: [
-          "The oldest and most recognised design program in the country. IDC — Industrial Design Centre — has been running since 1969 and has built the strongest alumni network in Indian design. The B.Des program runs eight semesters with heavy project-based learning. In year three, students can choose to shift to a five-year dual-degree B.Des + M.Des.",
+          "The oldest and most recognised design program in the country. IDC, Industrial Design Centre, has been running since 1969 and has built the strongest alumni network in Indian design. The B.Des program runs eight semesters with heavy project-based learning. In year three, students can choose to shift to a five-year dual-degree B.Des + M.Des.",
           "Specialisations available at IDC include Industrial Design, Communication Design, Animation Design, Interaction Design, and Mobility and Vehicle Design.",
         ],
         note: "Stream restriction: All streams eligible · Fees: ~₹8.83 lakhs total (4 years)",
@@ -202,8 +202,8 @@ const translations = {
         seats: "20 seats",
         dept: "Department of Design, New Delhi",
         paras: [
-          "The capital gives IIT Delhi a location advantage no other institute has — direct access to government, policy, and every major consultancy and firm in India. The B.Des program is explicitly human-centred: studio-based learning, multidisciplinary collaborations, and strong industry interface.",
-          "Small intake (20 seats) means intense peer competition and close faculty attention. Open category closes around rank 15-40 consistently — it's the second most competitive design program in India.",
+          "The capital gives IIT Delhi a location advantage no other institute has, direct access to government, policy, and every major consultancy and firm in India. The B.Des program is explicitly human-centred: studio-based learning, multidisciplinary collaborations, and strong industry interface.",
+          "Small intake (20 seats) means intense peer competition and close faculty attention. Open category closes around rank 15-40 consistently, it's the second most competitive design program in India.",
         ],
         note: "Stream restriction: All streams eligible",
       },
@@ -212,17 +212,17 @@ const translations = {
         seats: "56 seats",
         dept: "Department of Design, Guwahati",
         paras: [
-          "The largest seat pool among the participating IITs — 56 seats — which makes it a strong destination for students in the rank range of 50-100. The program focuses on the intersection of technology and experience design, with interdisciplinary research cutting across engineering, design, and social sciences. Located on the Brahmaputra, the campus environment is unlike any urban IIT.",
+          "The largest seat pool among the participating IITs, 56 seats, which makes it a strong destination for students in the rank range of 50-100. The program focuses on the intersection of technology and experience design, with interdisciplinary research cutting across engineering, design, and social sciences. Located on the Brahmaputra, the campus environment is unlike any urban IIT.",
         ],
-        note: "Stream restriction: Physics, Chemistry, Mathematics required — Arts/Commerce students NOT eligible",
+        note: "Stream restriction: Physics, Chemistry, Mathematics required, Arts/Commerce students NOT eligible",
       },
       {
         name: "IIT Hyderabad",
         seats: "30 seats",
         dept: "Department of Design, Hyderabad",
         paras: [
-          "Established in 2014 with an interdisciplinary approach at its core. The B.Des curriculum is structured in four levels — broad foundation in year one to specialisation by year three. Students can specialise in Product Design, Visual Design, Interaction Design, UX Design, or Film and Animation.",
-          "Hyderabad as a city is increasingly relevant for design — strong startup ecosystem, major tech firms, and a growing creative industry.",
+          "Established in 2014 with an interdisciplinary approach at its core. The B.Des curriculum is structured in four levels, broad foundation in year one to specialisation by year three. Students can specialise in Product Design, Visual Design, Interaction Design, UX Design, or Film and Animation.",
+          "Hyderabad as a city is increasingly relevant for design, strong startup ecosystem, major tech firms, and a growing creative industry.",
         ],
         note: "Stream restriction: All streams eligible",
       },
@@ -231,33 +231,33 @@ const translations = {
         seats: "16 seats",
         dept: "School of Innovation, Indore",
         paras: [
-          "The newest program in this list — first batch joined in 2025. IIT Indore frames design through innovation, with four specialisation areas: Urban System Innovation, Educational Technologies, Healthcare Systems, and Sustainable Energy Systems. Less traditional design school, more innovation-focused — which suits students who want to work on large systems problems.",
-          "Only 16 seats makes this a smaller, tighter cohort. Given how new it is, there's limited alumni data on placements — factor this in.",
+          "The newest program in this list, first batch joined in 2025. IIT Indore frames design through innovation, with four specialisation areas: Urban System Innovation, Educational Technologies, Healthcare Systems, and Sustainable Energy Systems. Less traditional design school, more innovation-focused, which suits students who want to work on large systems problems.",
+          "Only 16 seats makes this a smaller, tighter cohort. Given how new it is, there's limited alumni data on placements, factor this in.",
         ],
-        note: "Stream restriction: All streams eligible · Program started 2025 — placement data limited",
+        note: "Stream restriction: All streams eligible · Program started 2025, placement data limited",
       },
       {
         name: "IIT Roorkee",
         seats: "20 seats",
         dept: "Department of Design, Roorkee",
         paras: [
-          "India's oldest technical institution (1847) now offering design. The B.Des curriculum combines design with computing, engineering, and manufacturing — covering product design, user experience, materials, ergonomics, and sustainability. More industrially grounded than most other IIT design programs.",
+          "India's oldest technical institution (1847) now offering design. The B.Des curriculum combines design with computing, engineering, and manufacturing, covering product design, user experience, materials, ergonomics, and sustainability. More industrially grounded than most other IIT design programs.",
         ],
-        note: "Stream restriction: Physics, Chemistry, Mathematics required — Arts/Commerce students NOT eligible",
+        note: "Stream restriction: Physics, Chemistry, Mathematics required, Arts/Commerce students NOT eligible",
       },
       {
         name: "IIITDM Jabalpur",
         seats: "66 seats",
         dept: "Design Discipline, Jabalpur",
         paras: [
-          "The largest seat count of any participating institute — 66 seats — and consistently the most accessible in terms of closing rank (~150-200 for Open category). The curriculum covers multiple design areas in initial semesters before specialising in product, space, or communication design.",
-          "Not an IIT — it's an IIITDM (Indian Institute of Information Technology Design and Manufacturing). The distinction matters when comparing prestige and alumni networks, but the program quality is solid. It also conducts spot admission rounds if seats remain vacant after counselling, unlike the IITs.",
+          "The largest seat count of any participating institute, 66 seats, and consistently the most accessible in terms of closing rank (~150-200 for Open category). The curriculum covers multiple design areas in initial semesters before specialising in product, space, or communication design.",
+          "Not an IIT, it's an IIITDM (Indian Institute of Information Technology Design and Manufacturing). The distinction matters when comparing prestige and alumni networks, but the program quality is solid. It also conducts spot admission rounds if seats remain vacant after counselling, unlike the IITs.",
         ],
         note: "Stream restriction: Physics, Chemistry, Mathematics or Biology required",
       },
     ],
 
-    s08Title: "Seat matrix — category-wise breakdown",
+    s08Title: "Seat matrix, category-wise breakdown",
     s08Intro:
       "245 total seats. The table below is from the UCEED 2026 seat matrix.",
     s08HeaderInstitute: "Institute",
@@ -273,9 +273,9 @@ const translations = {
     ],
     s08TotalRowLabel: "Total",
     s08Footnote:
-      "*PwD seats are horizontal — distributed within each category (Open, EWS, OBC-NCL, SC, ST), not separate from them. EWS certificates issued on or after April 1, 2026 are accepted. OBC-NCL certificates must also be dated April 1, 2026 or later.",
+      "*PwD seats are horizontal, distributed within each category (Open, EWS, OBC-NCL, SC, ST), not separate from them. EWS certificates issued on or after April 1, 2026 are accepted. OBC-NCL certificates must also be dated April 1, 2026 or later.",
 
-    s09Title: "Important dates — UCEED 2026 timeline",
+    s09Title: "Important dates, UCEED 2026 timeline",
     s09Dates: [
       {
         date: "Oct 1, 2025",
@@ -342,13 +342,13 @@ const translations = {
     s09BoxText:
       " UCEED and B.Des admission are two separate processes. Qualifying the exam and getting a rank does not automatically enrol you. You must separately apply for B.Des admission through the IIT Bombay Admissions Portal between March 14 and April 10. Application processing fee: ₹4,000 (non-refundable).",
 
-    s10Title: "Counselling — how seats get allocated",
+    s10Title: "Counselling, how seats get allocated",
     s10Intro:
-      "Five rounds of seat allotment. Based on your AIR, your category, and the order of institutes you listed in your preference. You will receive allotment letters by email. Each round has a payment deadline — missing it cancels your seat.",
+      "Five rounds of seat allotment. Based on your AIR, your category, and the order of institutes you listed in your preference. You will receive allotment letters by email. Each round has a payment deadline, missing it cancels your seat.",
     s10Steps: [
       {
         title: "Apply for admission",
-        desc: "After results, apply separately via the IIT Bombay Admissions Portal (March 14 - April 10). Fill your institute preferences in order. You can edit until the deadline — your final submission is locked.",
+        desc: "After results, apply separately via the IIT Bombay Admissions Portal (March 14 - April 10). Fill your institute preferences in order. You can edit until the deadline, your final submission is locked.",
       },
       {
         title: "Round 1 allotment (April 21)",
@@ -360,7 +360,7 @@ const translations = {
       },
       {
         title: "Pay the Seat Acceptance Fee",
-        desc: "₹60,000 for General/EWS/OBC-NCL. ₹15,000 for SC/ST/PwD. Pay only once — it's adjusted against institute fees at joining. Miss the payment window and your seat is cancelled; you're out of all further rounds.",
+        desc: "₹60,000 for General/EWS/OBC-NCL. ₹15,000 for SC/ST/PwD. Pay only once, it's adjusted against institute fees at joining. Miss the payment window and your seat is cancelled; you're out of all further rounds.",
       },
       {
         title: "Rounds 2-5 (May-July)",
@@ -369,12 +369,12 @@ const translations = {
     ],
     s10BoxStrong: "On withdrawals:",
     s10BoxText:
-      " Candidates who accepted seats in Rounds 1 or 2 can withdraw before the Round 2 withdrawal deadline for a partial refund (₹55,000 back for General; ₹10,000 back for SC/ST/PwD — ₹5,000 cancellation charge is deducted). After the Round 2 withdrawal deadline, fees from Rounds 3-5 are non-refundable.",
+      " Candidates who accepted seats in Rounds 1 or 2 can withdraw before the Round 2 withdrawal deadline for a partial refund (₹55,000 back for General; ₹10,000 back for SC/ST/PwD, ₹5,000 cancellation charge is deducted). After the Round 2 withdrawal deadline, fees from Rounds 3-5 are non-refundable.",
 
-    s11Title: "Exam day — what to bring and expect",
+    s11Title: "Exam day, what to bring and expect",
     s11ReportHeading: "Reporting and entry",
     s11ReportText:
-      "Reporting from 7:00 AM. Exam starts at 9:00 AM sharp — no entry after that. Bring a printed copy of your admit card and an original photo ID. Biometric data (thumb impression, photo) is captured on exam day and may be re-verified at admission.",
+      "Reporting from 7:00 AM. Exam starts at 9:00 AM sharp, no entry after that. Bring a printed copy of your admit card and an original photo ID. Biometric data (thumb impression, photo) is captured on exam day and may be re-verified at admission.",
     s11BringHeading: "What you can bring",
     s11BringList: [
       "Pencils (black shades only) in a transparent packet",
@@ -391,10 +391,10 @@ const translations = {
     ],
     s11PartAHeading: "Part A logistics",
     s11PartAText:
-      "Computer-based. The exam interface is the same system IIT Bombay uses for other CBT exams — practise it beforehand using the official sample interface at uceed.iitb.ac.in. Technical issues are handled by invigilators and time lost to technical problems is automatically compensated. You cannot leave during the exam.",
+      "Computer-based. The exam interface is the same system IIT Bombay uses for other CBT exams, practise it beforehand using the official sample interface at uceed.iitb.ac.in. Technical issues are handled by invigilators and time lost to technical problems is automatically compensated. You cannot leave during the exam.",
     s11PartBHeading: "Part B logistics",
     s11PartBText:
-      "The questions appear on your computer screen. You draw and write answers in the physical answer booklet provided by the invigilator. Booklets are collected at the end of the examination. Do not leave early — you must remain in the hall for the full three hours.",
+      "The questions appear on your computer screen. You draw and write answers in the physical answer booklet provided by the invigilator. Booklets are collected at the end of the examination. Do not leave early, you must remain in the hall for the full three hours.",
     s11BoxStrong: "Exam cities (27 in 2026):",
     s11BoxText:
       " Ahmedabad, Bengaluru, Bhopal, Bhubaneswar, Chandigarh/Mohali, Chennai, Coimbatore, Dehradun, Delhi, Ernakulam, Guwahati, Hubballi, Hyderabad, Jaipur, Kolkata, Kozhikode, Lucknow, Mumbai, Nagpur, Noida, Panaji, Patna, Pune, Raipur, Thiruvananthapuram, Thrissur, Visakhapatnam.",
@@ -402,14 +402,14 @@ const translations = {
       "Pick three cities in preference order at registration. City change requests are not accepted after registration is complete.",
   },
   hi: {
-    pageTitle: "UCEED — yah kya hai",
+    pageTitle: "UCEED, yah kya hai",
     crumbExams: "परीक्षाएं",
     crumbUceed: "UCEED",
     crumbWhatItIs: "यह क्या है",
 
     s01Title: "बुनियादी बातें",
     s01Intro:
-      "UCEED — Undergraduate Common Entrance Exam for Design — हर जनवरी में IIT Bombay द्वारा आयोजित की जाती है। यह एकमात्र मानकीकृत प्रवेश परीक्षा है जो स्नातक स्तर पर IITs में Bachelor of Design (B.Des) कार्यक्रमों का दरवाजा खोलती है। अगर आप किसी IIT में डिज़ाइन पढ़ना चाहते हैं, तो आपको यही एक परीक्षा देनी होती है।",
+      "UCEED, Undergraduate Common Entrance Exam for Design, हर जनवरी में IIT Bombay द्वारा आयोजित की जाती है। यह एकमात्र मानकीकृत प्रवेश परीक्षा है जो स्नातक स्तर पर IITs में Bachelor of Design (B.Des) कार्यक्रमों का दरवाजा खोलती है। अगर आप किसी IIT में डिज़ाइन पढ़ना चाहते हैं, तो आपको यही एक परीक्षा देनी होती है।",
     s01Card1Label: "परीक्षा प्रारूप",
     s01Card1Title: "Part A + Part B",
     s01Card1Value: "कंप्यूटर आधारित + पेन और पेपर",
@@ -418,7 +418,7 @@ const translations = {
     s01Card2Value: "7 भाग लेने वाले संस्थानों में",
     s01BoxStrong: "JEE से अहम अंतर:",
     s01BoxText:
-      "आपका साइंस का छात्र होना ज़रूरी नहीं है। UCEED सभी स्ट्रीम के लिए खुली है — Science, Commerce, और Arts।",
+      "आपका साइंस का छात्र होना ज़रूरी नहीं है। UCEED सभी स्ट्रीम के लिए खुली है, Science, Commerce, और Arts।",
 
     s02Title: "पात्रता",
     s02Intro: "तीन मानदंड। परीक्षा देने के लिए आपको तीनों को पूरा करना होगा।",
@@ -440,7 +440,7 @@ const translations = {
 
     s03Title: "परीक्षा संरचना",
     s03Intro:
-      "एक पेपर। कुल तीन घंटे। 300 अंक। दो अनिवार्य भाग — दोनों का प्रयास करना ज़रूरी है। Part A या Part B में से किसी को छोड़ना कोई विकल्प नहीं है।",
+      "एक पेपर। कुल तीन घंटे। 300 अंक। दो अनिवार्य भाग, दोनों का प्रयास करना ज़रूरी है। Part A या Part B में से किसी को छोड़ना कोई विकल्प नहीं है।",
     s03Card1Label: "Part A (कंप्यूटर आधारित)",
     s03Card1Title: "2 घंटे / 200 अंक",
     s03Card1Value:
@@ -467,9 +467,9 @@ const translations = {
       ["MCQ (मल्टीपल चॉइस)", "+3", "कोई नहीं", "-0.71"],
     ],
 
-    s05Title: "पाठ्यक्रम — असल में क्या आता है",
+    s05Title: "पाठ्यक्रम, असल में क्या आता है",
     s05Intro:
-      "IIT Bombay स्पष्ट रूप से कहता है कि पाठ्यक्रम exhaustive and indicative है — यानी इन विषयों के बाहर कुछ नहीं आएगा, लेकिन हर साल सभी विषय नहीं पूछे जाते।",
+      "IIT Bombay स्पष्ट रूप से कहता है कि पाठ्यक्रम exhaustive and indicative है, यानी इन विषयों के बाहर कुछ नहीं आएगा, लेकिन हर साल सभी विषय नहीं पूछे जाते।",
     s05PartAHeading: "Part A विषय",
     s05PartACol1: "विषय क्षेत्र",
     s05PartACol2: "असल में क्या परखा जाता है",
@@ -480,7 +480,7 @@ const translations = {
       ],
       [
         "Practical and Scientific Knowledge",
-        "रोज़मर्रा की वस्तुएं कैसे काम करती हैं — तंत्र, सामग्री, दैनिक जीवन का भौतिकी। बुनियादी इंजीनियरिंग और विज्ञान की समझ, न कि किताबी सूत्र।",
+        "रोज़मर्रा की वस्तुएं कैसे काम करती हैं, तंत्र, सामग्री, दैनिक जीवन का भौतिकी। बुनियादी इंजीनियरिंग और विज्ञान की समझ, न कि किताबी सूत्र।",
       ],
       [
         "Observation and Design Sensitivity",
@@ -509,7 +509,7 @@ const translations = {
     s05PartBRows: [
       [
         "Drawing",
-        "उत्पादों, लोगों, या दृश्यों को अनुपात में बनाएं। यह रेखा की गुणवत्ता, संयोजन, परिप्रेक्ष्य, शेडिंग, और दृश्य रूप से संप्रेषित करने की आपकी क्षमता परखता है। एनोटेशन मायने रखता है — समझाएं कि आप क्या बना रहे हैं और क्यों। एक साफ, लेबल किया हुआ, अच्छी तरह संयोजित ड्राइंग एक तकनीकी रूप से परिष्कृत लेकिन ठीक से न समझाई गई ड्राइंग से ज़्यादा अंक पाएगी।",
+        "उत्पादों, लोगों, या दृश्यों को अनुपात में बनाएं। यह रेखा की गुणवत्ता, संयोजन, परिप्रेक्ष्य, शेडिंग, और दृश्य रूप से संप्रेषित करने की आपकी क्षमता परखता है। एनोटेशन मायने रखता है, समझाएं कि आप क्या बना रहे हैं और क्यों। एक साफ, लेबल किया हुआ, अच्छी तरह संयोजित ड्राइंग एक तकनीकी रूप से परिष्कृत लेकिन ठीक से न समझाई गई ड्राइंग से ज़्यादा अंक पाएगी।",
       ],
       [
         "Design Aptitude",
@@ -517,10 +517,10 @@ const translations = {
       ],
     ],
 
-    s06Title: "कटऑफ प्रणाली — एक नहीं, दो दीवारें",
+    s06Title: "कटऑफ प्रणाली, एक नहीं, दो दीवारें",
     s06Intro:
       "ज़्यादातर छात्र सोचते हैं कि cutoff का मतलब वह रैंक है जो आपको किसी IIT में जाने के लिए चाहिए। असल में दो अलग-अलग कटऑफ होते हैं। पहली को पार न करने का मतलब है कि आपकी Part B ड्राइंग का मूल्यांकन कभी होता ही नहीं।",
-    s06Wall1Heading: "Wall 1 — Part A अर्हक कटऑफ",
+    s06Wall1Heading: "Wall 1, Part A अर्हक कटऑफ",
     s06Wall1Text:
       "Part A के अंक आने के बाद, IIT Bombay सभी Part A अंकों के माध्य और मानक विचलन का उपयोग करके एक अर्हक कटऑफ निकालता है। केवल वही उम्मीदवार जो यह अंक पार करते हैं, उनके Part B का मूल्यांकन होता है और उन्हें रैंक मिलती है।",
     s06Box1Heading:
@@ -531,13 +531,13 @@ const translations = {
     s06Box1Line1SD: "25.77",
     s06Box1Line2:
       "सूत्र: Cutoff (delta) = माध्य (mu) + 0.5 x मानक विचलन (sigma)",
-    s06Box1Line3Pre: "General कटऑफ — ",
+    s06Box1Line3Pre: "General कटऑफ, ",
     s06Box1Line3Strong: "83.74 अंक",
     s06Box1Line3Post: " 200 में से",
     s06Box1Line3b: "OBC-NCL / EWS: 0.9 x delta  |  SC / ST / PwD: 0.5 x delta",
     s06Wall1Text2:
-      "2025 में, करीब 15,986 छात्र बैठे, और केवल लगभग 5,703 — मोटे तौर पर 36% — ने Part A का कटऑफ पार किया और रैंक पाई। अगर आप Part A पार नहीं करते, तो आपकी Part B उत्तर पुस्तिका का मूल्यांकन नहीं होता और आपके स्कोरकार्ड पर केवल Part A अंक दिखते हैं।",
-    s06Wall2Heading: "Wall 2 — प्रवेश क्लोज़िंग रैंक",
+      "2025 में, करीब 15,986 छात्र बैठे, और केवल लगभग 5,703, मोटे तौर पर 36%, ने Part A का कटऑफ पार किया और रैंक पाई। अगर आप Part A पार नहीं करते, तो आपकी Part B उत्तर पुस्तिका का मूल्यांकन नहीं होता और आपके स्कोरकार्ड पर केवल Part A अंक दिखते हैं।",
+    s06Wall2Heading: "Wall 2, प्रवेश क्लोज़िंग रैंक",
     s06Wall2Text:
       "रैंक मिलने से प्रवेश की गारंटी नहीं मिलती। सीटें All India Rank के आधार पर पांच काउंसलिंग राउंड में भरी जाती हैं। नीचे दी गई तालिका 2026 Round 1 के आंकड़ों और ऐतिहासिक रुझानों के आधार पर अनुमानित क्लोज़िंग रैंक (General/Open श्रेणी) दिखाती है।",
     s06TableCol1: "Institute",
@@ -554,7 +554,7 @@ const translations = {
     ],
     s06Box2Strong: "ध्यान दें:",
     s06Box2Text:
-      " ये General/Open श्रेणी की क्लोज़िंग रैंक हैं। SC, ST, OBC-NCL, EWS, और PwD उम्मीदवारों की अलग रैंक सूचियां होती हैं जिनके कटऑफ अलग होते हैं — आमतौर पर अधिक सुलभ। हमेशा सिर्फ AIR नहीं, बल्कि अपनी श्रेणी रैंक के हिसाब से योजना बनाएं।",
+      " ये General/Open श्रेणी की क्लोज़िंग रैंक हैं। SC, ST, OBC-NCL, EWS, और PwD उम्मीदवारों की अलग रैंक सूचियां होती हैं जिनके कटऑफ अलग होते हैं, आमतौर पर अधिक सुलभ। हमेशा सिर्फ AIR नहीं, बल्कि अपनी श्रेणी रैंक के हिसाब से योजना बनाएं।",
     s06GuideHeading: "स्कोर-से-परिणाम मोटा अनुमान",
     s06ScoreGuide: [
       {
@@ -579,14 +579,14 @@ const translations = {
       },
     ],
 
-    s07Title: "सात संस्थान — हर एक असल में क्या है",
+    s07Title: "सात संस्थान, हर एक असल में क्या है",
     institutes: [
       {
         name: "IIT Bombay",
         seats: "37 सीटें",
         dept: "IDC School of Design, Mumbai",
         paras: [
-          "देश का सबसे पुराना और सबसे मान्यता प्राप्त डिज़ाइन कार्यक्रम। IDC — Industrial Design Centre — 1969 से चल रहा है और इसने भारतीय डिज़ाइन में सबसे मजबूत एल्युमनाई नेटवर्क बनाया है। B.Des कार्यक्रम आठ सेमेस्टर का होता है जिसमें भारी प्रोजेक्ट-आधारित सीख होती है। तीसरे वर्ष में, छात्र पांच-वर्षीय डुअल-डिग्री B.Des + M.Des में जाने का चुनाव कर सकते हैं।",
+          "देश का सबसे पुराना और सबसे मान्यता प्राप्त डिज़ाइन कार्यक्रम। IDC, Industrial Design Centre, 1969 से चल रहा है और इसने भारतीय डिज़ाइन में सबसे मजबूत एल्युमनाई नेटवर्क बनाया है। B.Des कार्यक्रम आठ सेमेस्टर का होता है जिसमें भारी प्रोजेक्ट-आधारित सीख होती है। तीसरे वर्ष में, छात्र पांच-वर्षीय डुअल-डिग्री B.Des + M.Des में जाने का चुनाव कर सकते हैं।",
           "IDC में उपलब्ध विशेषज्ञताओं में Industrial Design, Communication Design, Animation Design, Interaction Design, और Mobility and Vehicle Design शामिल हैं।",
         ],
         note: "स्ट्रीम प्रतिबंध: सभी स्ट्रीम पात्र · फीस: ~₹8.83 लाख कुल (4 वर्ष)",
@@ -596,8 +596,8 @@ const translations = {
         seats: "20 सीटें",
         dept: "Department of Design, New Delhi",
         paras: [
-          "राजधानी होने से IIT Delhi को एक ऐसा स्थान लाभ मिलता है जो किसी और संस्थान के पास नहीं — सरकार, नीति, और भारत की हर बड़ी कंसल्टेंसी व फर्म तक सीधी पहुंच। B.Des कार्यक्रम स्पष्ट रूप से मानव-केंद्रित है: स्टूडियो-आधारित सीख, बहु-विषयक सहयोग, और मजबूत उद्योग संपर्क।",
-          "छोटा प्रवेश (20 सीटें) मतलब तीव्र साथी प्रतिस्पर्धा और करीबी फैकल्टी ध्यान। Open श्रेणी लगातार करीब रैंक 15-40 पर बंद होती है — यह भारत का दूसरा सबसे प्रतिस्पर्धी डिज़ाइन कार्यक्रम है।",
+          "राजधानी होने से IIT Delhi को एक ऐसा स्थान लाभ मिलता है जो किसी और संस्थान के पास नहीं, सरकार, नीति, और भारत की हर बड़ी कंसल्टेंसी व फर्म तक सीधी पहुंच। B.Des कार्यक्रम स्पष्ट रूप से मानव-केंद्रित है: स्टूडियो-आधारित सीख, बहु-विषयक सहयोग, और मजबूत उद्योग संपर्क।",
+          "छोटा प्रवेश (20 सीटें) मतलब तीव्र साथी प्रतिस्पर्धा और करीबी फैकल्टी ध्यान। Open श्रेणी लगातार करीब रैंक 15-40 पर बंद होती है, यह भारत का दूसरा सबसे प्रतिस्पर्धी डिज़ाइन कार्यक्रम है।",
         ],
         note: "स्ट्रीम प्रतिबंध: सभी स्ट्रीम पात्र",
       },
@@ -606,17 +606,17 @@ const translations = {
         seats: "56 सीटें",
         dept: "Department of Design, Guwahati",
         paras: [
-          "भाग लेने वाले IITs में सबसे बड़ी सीट संख्या — 56 सीटें — जो इसे 50-100 के रैंक दायरे वाले छात्रों के लिए एक मजबूत गंतव्य बनाती है। यह कार्यक्रम तकनीक और अनुभव डिज़ाइन के संगम पर केंद्रित है, जिसमें इंजीनियरिंग, डिज़ाइन, और सामाजिक विज्ञान को जोड़ते हुए अंतर-विषयक शोध है। ब्रह्मपुत्र के किनारे स्थित, यह कैंपस माहौल किसी भी शहरी IIT से अलग है।",
+          "भाग लेने वाले IITs में सबसे बड़ी सीट संख्या, 56 सीटें, जो इसे 50-100 के रैंक दायरे वाले छात्रों के लिए एक मजबूत गंतव्य बनाती है। यह कार्यक्रम तकनीक और अनुभव डिज़ाइन के संगम पर केंद्रित है, जिसमें इंजीनियरिंग, डिज़ाइन, और सामाजिक विज्ञान को जोड़ते हुए अंतर-विषयक शोध है। ब्रह्मपुत्र के किनारे स्थित, यह कैंपस माहौल किसी भी शहरी IIT से अलग है।",
         ],
-        note: "स्ट्रीम प्रतिबंध: Physics, Chemistry, Mathematics ज़रूरी — Arts/Commerce छात्र पात्र नहीं",
+        note: "स्ट्रीम प्रतिबंध: Physics, Chemistry, Mathematics ज़रूरी, Arts/Commerce छात्र पात्र नहीं",
       },
       {
         name: "IIT Hyderabad",
         seats: "30 सीटें",
         dept: "Department of Design, Hyderabad",
         paras: [
-          "2014 में एक अंतर-विषयक दृष्टिकोण को मूल में रखकर स्थापित। B.Des पाठ्यक्रम चार स्तरों में संरचित है — पहले वर्ष में व्यापक नींव से लेकर तीसरे वर्ष तक विशेषज्ञता। छात्र Product Design, Visual Design, Interaction Design, UX Design, या Film and Animation में विशेषज्ञता ले सकते हैं।",
-          "एक शहर के रूप में Hyderabad डिज़ाइन के लिए तेज़ी से प्रासंगिक होता जा रहा है — मजबूत स्टार्टअप इकोसिस्टम, बड़ी टेक फर्में, और बढ़ता रचनात्मक उद्योग।",
+          "2014 में एक अंतर-विषयक दृष्टिकोण को मूल में रखकर स्थापित। B.Des पाठ्यक्रम चार स्तरों में संरचित है, पहले वर्ष में व्यापक नींव से लेकर तीसरे वर्ष तक विशेषज्ञता। छात्र Product Design, Visual Design, Interaction Design, UX Design, या Film and Animation में विशेषज्ञता ले सकते हैं।",
+          "एक शहर के रूप में Hyderabad डिज़ाइन के लिए तेज़ी से प्रासंगिक होता जा रहा है, मजबूत स्टार्टअप इकोसिस्टम, बड़ी टेक फर्में, और बढ़ता रचनात्मक उद्योग।",
         ],
         note: "स्ट्रीम प्रतिबंध: सभी स्ट्रीम पात्र",
       },
@@ -625,33 +625,33 @@ const translations = {
         seats: "16 सीटें",
         dept: "School of Innovation, Indore",
         paras: [
-          "इस सूची में सबसे नया कार्यक्रम — पहला बैच 2025 में आया। IIT Indore डिज़ाइन को नवाचार के ज़रिए देखता है, जिसमें चार विशेषज्ञता क्षेत्र हैं: Urban System Innovation, Educational Technologies, Healthcare Systems, और Sustainable Energy Systems। पारंपरिक डिज़ाइन स्कूल से कम, नवाचार-केंद्रित ज़्यादा — जो उन छात्रों को सूट करता है जो बड़ी सिस्टम समस्याओं पर काम करना चाहते हैं।",
-          "सिर्फ 16 सीटें इसे एक छोटा, सघन समूह बनाती हैं। यह कितना नया है इसे देखते हुए, प्लेसमेंट पर सीमित एल्युमनाई डेटा है — इसे ध्यान में रखें।",
+          "इस सूची में सबसे नया कार्यक्रम, पहला बैच 2025 में आया। IIT Indore डिज़ाइन को नवाचार के ज़रिए देखता है, जिसमें चार विशेषज्ञता क्षेत्र हैं: Urban System Innovation, Educational Technologies, Healthcare Systems, और Sustainable Energy Systems। पारंपरिक डिज़ाइन स्कूल से कम, नवाचार-केंद्रित ज़्यादा, जो उन छात्रों को सूट करता है जो बड़ी सिस्टम समस्याओं पर काम करना चाहते हैं।",
+          "सिर्फ 16 सीटें इसे एक छोटा, सघन समूह बनाती हैं। यह कितना नया है इसे देखते हुए, प्लेसमेंट पर सीमित एल्युमनाई डेटा है, इसे ध्यान में रखें।",
         ],
-        note: "स्ट्रीम प्रतिबंध: सभी स्ट्रीम पात्र · कार्यक्रम 2025 में शुरू हुआ — प्लेसमेंट डेटा सीमित",
+        note: "स्ट्रीम प्रतिबंध: सभी स्ट्रीम पात्र · कार्यक्रम 2025 में शुरू हुआ, प्लेसमेंट डेटा सीमित",
       },
       {
         name: "IIT Roorkee",
         seats: "20 सीटें",
         dept: "Department of Design, Roorkee",
         paras: [
-          "भारत की सबसे पुरानी तकनीकी संस्था (1847) अब डिज़ाइन की पेशकश कर रही है। B.Des पाठ्यक्रम डिज़ाइन को कंप्यूटिंग, इंजीनियरिंग, और विनिर्माण के साथ जोड़ता है — product design, user experience, सामग्री, ergonomics, और स्थिरता को कवर करते हुए। ज़्यादातर अन्य IIT डिज़ाइन कार्यक्रमों की तुलना में अधिक औद्योगिक रूप से ज़मीनी।",
+          "भारत की सबसे पुरानी तकनीकी संस्था (1847) अब डिज़ाइन की पेशकश कर रही है। B.Des पाठ्यक्रम डिज़ाइन को कंप्यूटिंग, इंजीनियरिंग, और विनिर्माण के साथ जोड़ता है, product design, user experience, सामग्री, ergonomics, और स्थिरता को कवर करते हुए। ज़्यादातर अन्य IIT डिज़ाइन कार्यक्रमों की तुलना में अधिक औद्योगिक रूप से ज़मीनी।",
         ],
-        note: "स्ट्रीम प्रतिबंध: Physics, Chemistry, Mathematics ज़रूरी — Arts/Commerce छात्र पात्र नहीं",
+        note: "स्ट्रीम प्रतिबंध: Physics, Chemistry, Mathematics ज़रूरी, Arts/Commerce छात्र पात्र नहीं",
       },
       {
         name: "IIITDM Jabalpur",
         seats: "66 सीटें",
         dept: "Design Discipline, Jabalpur",
         paras: [
-          "किसी भी भाग लेने वाले संस्थान की सबसे बड़ी सीट संख्या — 66 सीटें — और क्लोज़िंग रैंक के मामले में लगातार सबसे सुलभ (Open श्रेणी के लिए ~150-200)। पाठ्यक्रम शुरुआती सेमेस्टर में कई डिज़ाइन क्षेत्रों को कवर करता है, फिर product, space, या communication design में विशेषज्ञता।",
-          "यह IIT नहीं है — यह एक IIITDM (Indian Institute of Information Technology Design and Manufacturing) है। प्रतिष्ठा और एल्युमनाई नेटवर्क की तुलना करते समय यह अंतर मायने रखता है, लेकिन कार्यक्रम की गुणवत्ता ठोस है। यह काउंसलिंग के बाद सीटें खाली रहने पर स्पॉट प्रवेश राउंड भी आयोजित करता है, IITs के विपरीत।",
+          "किसी भी भाग लेने वाले संस्थान की सबसे बड़ी सीट संख्या, 66 सीटें, और क्लोज़िंग रैंक के मामले में लगातार सबसे सुलभ (Open श्रेणी के लिए ~150-200)। पाठ्यक्रम शुरुआती सेमेस्टर में कई डिज़ाइन क्षेत्रों को कवर करता है, फिर product, space, या communication design में विशेषज्ञता।",
+          "यह IIT नहीं है, यह एक IIITDM (Indian Institute of Information Technology Design and Manufacturing) है। प्रतिष्ठा और एल्युमनाई नेटवर्क की तुलना करते समय यह अंतर मायने रखता है, लेकिन कार्यक्रम की गुणवत्ता ठोस है। यह काउंसलिंग के बाद सीटें खाली रहने पर स्पॉट प्रवेश राउंड भी आयोजित करता है, IITs के विपरीत।",
         ],
         note: "स्ट्रीम प्रतिबंध: Physics, Chemistry, Mathematics या Biology ज़रूरी",
       },
     ],
 
-    s08Title: "सीट मैट्रिक्स — श्रेणी-वार विभाजन",
+    s08Title: "सीट मैट्रिक्स, श्रेणी-वार विभाजन",
     s08Intro:
       "कुल 245 सीटें। नीचे दी गई तालिका UCEED 2026 सीट मैट्रिक्स से है।",
     s08HeaderInstitute: "Institute",
@@ -667,9 +667,9 @@ const translations = {
     ],
     s08TotalRowLabel: "कुल",
     s08Footnote:
-      "*PwD सीटें क्षैतिज होती हैं — हर श्रेणी (Open, EWS, OBC-NCL, SC, ST) के भीतर वितरित, उनसे अलग नहीं। 1 अप्रैल 2026 को या उसके बाद जारी EWS प्रमाणपत्र स्वीकार्य हैं। OBC-NCL प्रमाणपत्र भी 1 अप्रैल 2026 या उसके बाद की तारीख के होने चाहिए।",
+      "*PwD सीटें क्षैतिज होती हैं, हर श्रेणी (Open, EWS, OBC-NCL, SC, ST) के भीतर वितरित, उनसे अलग नहीं। 1 अप्रैल 2026 को या उसके बाद जारी EWS प्रमाणपत्र स्वीकार्य हैं। OBC-NCL प्रमाणपत्र भी 1 अप्रैल 2026 या उसके बाद की तारीख के होने चाहिए।",
 
-    s09Title: "महत्वपूर्ण तिथियां — UCEED 2026 समयरेखा",
+    s09Title: "महत्वपूर्ण तिथियां, UCEED 2026 समयरेखा",
     s09Dates: [
       {
         date: "Oct 1, 2025",
@@ -736,13 +736,13 @@ const translations = {
     s09BoxText:
       " UCEED और B.Des प्रवेश दो अलग प्रक्रियाएं हैं। परीक्षा पास करना और रैंक पाना आपको अपने आप नामांकित नहीं करता। आपको 14 मार्च से 10 अप्रैल के बीच IIT Bombay Admissions Portal के ज़रिए B.Des प्रवेश के लिए अलग से आवेदन करना होगा। आवेदन प्रसंस्करण शुल्क: ₹4,000 (गैर-वापसी योग्य)।",
 
-    s10Title: "काउंसलिंग — सीटें कैसे आवंटित होती हैं",
+    s10Title: "काउंसलिंग, सीटें कैसे आवंटित होती हैं",
     s10Intro:
-      "सीट आवंटन के पांच राउंड। आपकी AIR, आपकी श्रेणी, और आपकी वरीयता में सूचीबद्ध संस्थानों के क्रम के आधार पर। आपको ईमेल से आवंटन पत्र मिलेंगे। हर राउंड की एक भुगतान समय-सीमा होती है — चूकने पर आपकी सीट रद्द हो जाती है।",
+      "सीट आवंटन के पांच राउंड। आपकी AIR, आपकी श्रेणी, और आपकी वरीयता में सूचीबद्ध संस्थानों के क्रम के आधार पर। आपको ईमेल से आवंटन पत्र मिलेंगे। हर राउंड की एक भुगतान समय-सीमा होती है, चूकने पर आपकी सीट रद्द हो जाती है।",
     s10Steps: [
       {
         title: "प्रवेश के लिए आवेदन करें",
-        desc: "परिणामों के बाद, IIT Bombay Admissions Portal के ज़रिए अलग से आवेदन करें (14 मार्च - 10 अप्रैल)। अपनी संस्थान वरीयताएं क्रम में भरें। आप समय-सीमा तक संपादित कर सकते हैं — आपका अंतिम सबमिशन लॉक हो जाता है।",
+        desc: "परिणामों के बाद, IIT Bombay Admissions Portal के ज़रिए अलग से आवेदन करें (14 मार्च - 10 अप्रैल)। अपनी संस्थान वरीयताएं क्रम में भरें। आप समय-सीमा तक संपादित कर सकते हैं, आपका अंतिम सबमिशन लॉक हो जाता है।",
       },
       {
         title: "Round 1 आवंटन (21 अप्रैल)",
@@ -754,7 +754,7 @@ const translations = {
       },
       {
         title: "Seat Acceptance Fee का भुगतान करें",
-        desc: "General/EWS/OBC-NCL के लिए ₹60,000। SC/ST/PwD के लिए ₹15,000। केवल एक बार भुगतान करें — यह जॉइन करते समय संस्थान फीस के विरुद्ध समायोजित होता है। भुगतान विंडो चूकने पर आपकी सीट रद्द हो जाती है; आप आगे के सभी राउंड से बाहर हो जाते हैं।",
+        desc: "General/EWS/OBC-NCL के लिए ₹60,000। SC/ST/PwD के लिए ₹15,000। केवल एक बार भुगतान करें, यह जॉइन करते समय संस्थान फीस के विरुद्ध समायोजित होता है। भुगतान विंडो चूकने पर आपकी सीट रद्द हो जाती है; आप आगे के सभी राउंड से बाहर हो जाते हैं।",
       },
       {
         title: "Rounds 2-5 (मई-जुलाई)",
@@ -763,12 +763,12 @@ const translations = {
     ],
     s10BoxStrong: "वापसी के बारे में:",
     s10BoxText:
-      " जिन उम्मीदवारों ने Round 1 या 2 में सीटें स्वीकार कीं, वे Round 2 की वापसी समय-सीमा से पहले आंशिक धनवापसी के लिए वापस ले सकते हैं (General के लिए ₹55,000 वापस; SC/ST/PwD के लिए ₹10,000 वापस — ₹5,000 रद्दीकरण शुल्क काटा जाता है)। Round 2 की वापसी समय-सीमा के बाद, Rounds 3-5 की फीस गैर-वापसी योग्य है।",
+      " जिन उम्मीदवारों ने Round 1 या 2 में सीटें स्वीकार कीं, वे Round 2 की वापसी समय-सीमा से पहले आंशिक धनवापसी के लिए वापस ले सकते हैं (General के लिए ₹55,000 वापस; SC/ST/PwD के लिए ₹10,000 वापस, ₹5,000 रद्दीकरण शुल्क काटा जाता है)। Round 2 की वापसी समय-सीमा के बाद, Rounds 3-5 की फीस गैर-वापसी योग्य है।",
 
-    s11Title: "परीक्षा का दिन — क्या लाना है और क्या उम्मीद करें",
+    s11Title: "परीक्षा का दिन, क्या लाना है और क्या उम्मीद करें",
     s11ReportHeading: "रिपोर्टिंग और प्रवेश",
     s11ReportText:
-      "रिपोर्टिंग 7:00 AM से। परीक्षा ठीक 9:00 AM पर शुरू होती है — उसके बाद कोई प्रवेश नहीं। अपने एडमिट कार्ड की एक प्रिंटेड प्रति और एक मूल फोटो ID लाएं। बायोमेट्रिक डेटा (अंगूठे का निशान, फोटो) परीक्षा के दिन लिया जाता है और प्रवेश के समय फिर से सत्यापित किया जा सकता है।",
+      "रिपोर्टिंग 7:00 AM से। परीक्षा ठीक 9:00 AM पर शुरू होती है, उसके बाद कोई प्रवेश नहीं। अपने एडमिट कार्ड की एक प्रिंटेड प्रति और एक मूल फोटो ID लाएं। बायोमेट्रिक डेटा (अंगूठे का निशान, फोटो) परीक्षा के दिन लिया जाता है और प्रवेश के समय फिर से सत्यापित किया जा सकता है।",
     s11BringHeading: "आप क्या ला सकते हैं",
     s11BringList: [
       "पेंसिलें (केवल काले शेड) एक पारदर्शी पैकेट में",
@@ -785,10 +785,10 @@ const translations = {
     ],
     s11PartAHeading: "Part A व्यवस्था",
     s11PartAText:
-      "कंप्यूटर आधारित। परीक्षा इंटरफेस वही सिस्टम है जो IIT Bombay अन्य CBT परीक्षाओं के लिए इस्तेमाल करता है — इसे पहले से uceed.iitb.ac.in पर आधिकारिक सैंपल इंटरफेस का उपयोग करके अभ्यास करें। तकनीकी समस्याओं को निरीक्षक संभालते हैं और तकनीकी समस्याओं में खोया समय अपने आप क्षतिपूर्ति किया जाता है। आप परीक्षा के दौरान बाहर नहीं जा सकते।",
+      "कंप्यूटर आधारित। परीक्षा इंटरफेस वही सिस्टम है जो IIT Bombay अन्य CBT परीक्षाओं के लिए इस्तेमाल करता है, इसे पहले से uceed.iitb.ac.in पर आधिकारिक सैंपल इंटरफेस का उपयोग करके अभ्यास करें। तकनीकी समस्याओं को निरीक्षक संभालते हैं और तकनीकी समस्याओं में खोया समय अपने आप क्षतिपूर्ति किया जाता है। आप परीक्षा के दौरान बाहर नहीं जा सकते।",
     s11PartBHeading: "Part B व्यवस्था",
     s11PartBText:
-      "प्रश्न आपकी कंप्यूटर स्क्रीन पर दिखाई देते हैं। आप निरीक्षक द्वारा दी गई भौतिक उत्तर पुस्तिका में बनाते और उत्तर लिखते हैं। पुस्तिकाएं परीक्षा के अंत में एकत्र की जाती हैं। जल्दी न जाएं — आपको पूरे तीन घंटे हॉल में रहना होगा।",
+      "प्रश्न आपकी कंप्यूटर स्क्रीन पर दिखाई देते हैं। आप निरीक्षक द्वारा दी गई भौतिक उत्तर पुस्तिका में बनाते और उत्तर लिखते हैं। पुस्तिकाएं परीक्षा के अंत में एकत्र की जाती हैं। जल्दी न जाएं, आपको पूरे तीन घंटे हॉल में रहना होगा।",
     s11BoxStrong: "परीक्षा शहर (2026 में 27):",
     s11BoxText:
       " Ahmedabad, Bengaluru, Bhopal, Bhubaneswar, Chandigarh/Mohali, Chennai, Coimbatore, Dehradun, Delhi, Ernakulam, Guwahati, Hubballi, Hyderabad, Jaipur, Kolkata, Kozhikode, Lucknow, Mumbai, Nagpur, Noida, Panaji, Patna, Pune, Raipur, Thiruvananthapuram, Thrissur, Visakhapatnam.",
@@ -924,7 +924,7 @@ export default function UceedWhatItIsPage() {
   const { language } = useLanguage();
   const t = translations[language];
 
-  // Structural style flags (not text) — paired by index with t.institutes
+  // Structural style flags (not text), paired by index with t.institutes
   const instituteFlags = [
     { noteRed: false, accent: false },
     { noteRed: false, accent: false },
@@ -935,7 +935,7 @@ export default function UceedWhatItIsPage() {
     { noteRed: true, accent: true },
   ];
 
-  // Structural dark flag (not text) — paired by index with t.s06ScoreGuide
+  // Structural dark flag (not text), paired by index with t.s06ScoreGuide
   const scoreGuideDark = [false, true, false, true];
 
   // Numeric seat-matrix rows (numbers need no translation); names come from t.s08Names

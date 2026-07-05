@@ -3,7 +3,7 @@ import { ImageResponse } from "next/og";
 // Default social-share card for the whole site. Branded, authored-looking —
 // not a generic auto-card. Kept English-only so the default font renders
 // cleanly (no Devanagari tofu).
-export const alt = "WhatNow — Honest career & exam guidance for India";
+export const alt = "WhatNow, Honest career & exam guidance for India";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -43,7 +43,7 @@ export default function OpengraphImage() {
             <span style={{ color: "#4F46E5" }}>&nbsp;Now what?</span>
           </div>
           <div style={{ display: "flex", fontSize: 30, color: "#5b5b5b", marginTop: "22px", maxWidth: "900px" }}>
-            Honest guides to every course, career &amp; entrance exam — from people who don&rsquo;t earn a cut.
+            Honest guides to every course, career &amp; entrance exam, from people who don&rsquo;t earn a cut.
           </div>
         </div>
 

@@ -28,7 +28,7 @@ export const SEARCH_INDEX: SearchItem[] = [
   {
     title: "Real Voices",
     category: "General",
-    description: "First-person, unfiltered interviews with professionals in non-traditional careers — salaries, daily grinds, steps, and real challenges.",
+    description: "First-person, unfiltered interviews with professionals in non-traditional careers, salaries, daily grinds, steps, and real challenges.",
     href: "/voices",
     keywords: ["real voices", "interviews", "career stories", "abhay singh", "deck cadet", "professionals", "unfiltered", "career experiences"],
     status: "ready"
@@ -52,7 +52,7 @@ export const SEARCH_INDEX: SearchItem[] = [
   {
     title: "Contact",
     category: "General",
-    description: "How to reach WhatNow — email, community Discord, and social channels.",
+    description: "How to reach WhatNow, email, community Discord, and social channels.",
     href: "/contact",
     keywords: ["contact", "email", "reach us", "support", "discord", "get in touch", "help"],
     status: "ready"
@@ -60,7 +60,7 @@ export const SEARCH_INDEX: SearchItem[] = [
   {
     title: "FAQ",
     category: "General",
-    description: "Honest answers to what students ask most — is it free, who's behind it, how accurate is the data.",
+    description: "Honest answers to what students ask most, is it free, who's behind it, how accurate is the data.",
     href: "/faq",
     keywords: ["faq", "questions", "is it free", "who made this", "help", "answers", "frequently asked"],
     status: "ready"
@@ -84,7 +84,7 @@ export const SEARCH_INDEX: SearchItem[] = [
 
   // --- EXAMS ---
   {
-    title: "UCEED — Design at an IIT",
+    title: "UCEED, Design at an IIT",
     category: "Exams",
     description: "Main hub for the UCEED entrance exam for Bachelor of Design (B.Des) programs at IIT Bombay, Delhi, Guwahati, and more.",
     href: "/exams/uceed",
@@ -92,7 +92,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "UCEED — What It Is (Exam Breakdown)",
+    title: "UCEED, What It Is (Exam Breakdown)",
     category: "Exams",
     description: "Detailed guide to UCEED syllabus, Part A & Part B structure, marking scheme, eligibility, and marking rules.",
     href: "/exams/uceed/what-it-is",
@@ -100,7 +100,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "UCEED — Scholarships & Cost",
+    title: "UCEED, Scholarships & Cost",
     category: "Exams",
     description: "Find tuition waivers, Merit-cum-Means (MCM) scholarships, SC/ST/PwD exemptions, and total cost breakdown for design at IITs.",
     href: "/exams/uceed/scholarships",
@@ -108,7 +108,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "UCEED — Is It For You?",
+    title: "UCEED, Is It For You?",
     category: "Exams",
     description: "Honest self-check to see if design at an IIT aligns with your interests, skills, and daily work preferences.",
     href: "/exams/uceed/is-it-for-you",
@@ -116,7 +116,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "UCEED — Resources & Prep Plan",
+    title: "UCEED, Resources & Prep Plan",
     category: "Exams",
     description: "Books worth your money, free mock tests, previous question papers, and self-prep roadmaps without expensive coaching.",
     href: "/exams/uceed/resources",
@@ -124,7 +124,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "UCEED — Convince Your Parents",
+    title: "UCEED, Convince Your Parents",
     category: "Exams",
     description: "Salary packages, placement figures, recruiters, and handling doubts regarding IIT B.Des vs B.Tech.",
     href: "/exams/uceed/convince-parents",
@@ -132,7 +132,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "NID — National Institute of Design",
+    title: "NID, National Institute of Design",
     category: "Exams",
     description: "Guide to the NID DAT (Design Aptitude Test) for B.Des and M.Des programs across NID campuses.",
     href: "/exams/nid",
@@ -140,7 +140,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "coming-soon"
   },
   {
-    title: "NIFT — National Institute of Fashion Technology",
+    title: "NIFT, National Institute of Fashion Technology",
     category: "Exams",
     description: "Fashion design, fashion communication, and apparel production entrance guide.",
     href: "/exams/nift",
@@ -148,7 +148,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "NIFT — What It Is (Exam Breakdown)",
+    title: "NIFT, What It Is (Exam Breakdown)",
     category: "Exams",
     description: "Detailed guide to NIFT CAT & GAT paper patterns, marks weightage, eligibility, and the Situation Test.",
     href: "/exams/nift/what-it-is",
@@ -156,7 +156,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "NIFT — Fees & Scholarships",
+    title: "NIFT, Fees & Scholarships",
     category: "Exams",
     description: "Course fee details for B.Des and B.FTech at NIFT, and the Sarthak Financial Assistance scheme waivers.",
     href: "/exams/nift/scholarships",
@@ -164,7 +164,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "NIFT — Is It For You?",
+    title: "NIFT, Is It For You?",
     category: "Exams",
     description: "Honest self-check to see if studying fashion design, technology, or merchandising at NIFT is the right fit.",
     href: "/exams/nift/is-it-for-you",
@@ -172,7 +172,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "NIFT — Resources & Prep Plan",
+    title: "NIFT, Resources & Prep Plan",
     category: "Exams",
     description: "Curated self-study guides, sample questions, and books to prep for CAT, GAT, and the Situation Test.",
     href: "/exams/nift/resources",
@@ -180,7 +180,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "NIFT — Convince Your Parents",
+    title: "NIFT, Convince Your Parents",
     category: "Exams",
     description: "Equipping students with retail industry placements statistics, career stability metrics, and talking points to align parents on fashion careers.",
     href: "/exams/nift/convince-parents",
@@ -188,7 +188,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "NDA — National Defence Academy",
+    title: "NDA, National Defence Academy",
     category: "Exams",
     description: "Entry exam for army, navy, and air force officers after Class 12. SSB interview and physical standards.",
     href: "/exams/nda",
@@ -196,7 +196,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "coming-soon"
   },
   {
-    title: "CLAT — Common Law Admission Test",
+    title: "CLAT, Common Law Admission Test",
     category: "Exams",
     description: "Entrance for five-year integrated law degrees (BA LLB, BBA LLB) at India's National Law Universities.",
     href: "/exams/clat",
@@ -204,7 +204,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "CLAT — Exam Pattern & Sectional Weightage",
+    title: "CLAT, Exam Pattern & Sectional Weightage",
     category: "Exams",
     description: "Detailed guide to the Common Law Admission Test (CLAT) syllabus, questions distribution, marking scheme, and time management.",
     href: "/exams/clat/what-it-is",
@@ -212,7 +212,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "CLAT — NLU Seat Matrix, Fees & Scholarships",
+    title: "CLAT, NLU Seat Matrix, Fees & Scholarships",
     category: "Exams",
     description: "NLU-by-NLU seat allocation, reservation policies, domicile quotas, and historical opening/closing ranks.",
     href: "/exams/clat/scholarships",
@@ -220,7 +220,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "CLAT — Self-Study Plan & Mock Strategy",
+    title: "CLAT, Self-Study Plan & Mock Strategy",
     category: "Exams",
     description: "Preparation strategy, best books, mock test resources, and planning strategy for self-study candidates.",
     href: "/exams/clat/resources",
@@ -228,7 +228,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "CLAT — Is It For You? & AILET Comparison",
+    title: "CLAT, Is It For You? & AILET Comparison",
     category: "Exams",
     description: "Honest self-check for suitability, NLU Delhi AILET comparison, and corporate desk vs litigation realities.",
     href: "/exams/clat/is-it-for-you",
@@ -236,7 +236,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "CLAT — Convince Your Parents",
+    title: "CLAT, Convince Your Parents",
     category: "Exams",
     description: "Equipping students with corporate law firm placements statistics, career stability metrics, and talking points to align parents on legal careers.",
     href: "/exams/clat/convince-parents",
@@ -244,7 +244,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "IMU CET — Indian Maritime University Common Entrance Test",
+    title: "IMU CET, Indian Maritime University Common Entrance Test",
     category: "Exams",
     description: "Entrance exam for B.Sc Nautical Science, B.Tech Marine Engineering, and Diploma in Nautical Science programs at IMU.",
     href: "/exams/imu-cet",
@@ -252,7 +252,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "IMU CET — Full Exam Breakdown",
+    title: "IMU CET, Full Exam Breakdown",
     category: "Exams",
     description: "Syllabus breakdown, Physics, Chemistry, Maths, English, and Aptitude distribution, registration, and counselling.",
     href: "/exams/imu-cet/what-it-is",
@@ -260,7 +260,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "IMU CET — DNS vs B.Sc vs B.Tech paths",
+    title: "IMU CET, DNS vs B.Sc vs B.Tech paths",
     category: "Exams",
     description: "Duration, fees, sea-time, sponsorships, placements, and earning potential compared across all three maritime paths.",
     href: "/exams/imu-cet/scholarships",
@@ -268,7 +268,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "IMU CET — Preparation Strategy",
+    title: "IMU CET, Preparation Strategy",
     category: "Exams",
     description: "Subject-wise preparation strategy, best books, mock test resources, previous year papers, and study roadmap.",
     href: "/exams/imu-cet/resources",
@@ -276,7 +276,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "IMU CET — Medical Fitness & DG Shipping Norms",
+    title: "IMU CET, Medical Fitness & DG Shipping Norms",
     category: "Exams",
     description: "Complete guide to the mandatory medical fitness test: vision rules (6/6 eye sight), colour blindness, and BMI.",
     href: "/exams/imu-cet/is-it-for-you",
@@ -284,7 +284,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "IMU CET — Convince Your Parents",
+    title: "IMU CET, Convince Your Parents",
     category: "Exams",
     description: "Addressing merchant navy risk concerns, lonely life myths, high USD tax-free salaries, and cadet rotation structures.",
     href: "/exams/imu-cet/convince-parents",
@@ -292,7 +292,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "JEE Main Paper 3 — B.Planning Entrance",
+    title: "JEE Main Paper 3, B.Planning Entrance",
     category: "Exams",
     description: "Exclusive national entrance for B.Plan courses at SPA Delhi, Bhopal, Vijayawada and top NITs.",
     href: "/exams/jee-paper3",
@@ -300,7 +300,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "JEE Main Paper 3 — Exam Pattern & Syllabus",
+    title: "JEE Main Paper 3, Exam Pattern & Syllabus",
     category: "Exams",
     description: "Detailed syllabus breakdown of JEE B.Planning: Mathematics, general aptitude, and planning-specific questions.",
     href: "/exams/jee-paper3/what-it-is",
@@ -308,7 +308,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "JEE Main Paper 3 — SPA Fees, Seats & ROI",
+    title: "JEE Main Paper 3, SPA Fees, Seats & ROI",
     category: "Exams",
     description: "JoSAA seat matrix, reservation policies, tuition fees at School of Planning and Architecture campuses.",
     href: "/exams/jee-paper3/scholarships",
@@ -316,7 +316,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "JEE Main Paper 3 — Study Material & Prep Guides",
+    title: "JEE Main Paper 3, Study Material & Prep Guides",
     category: "Exams",
     description: "Self-prep blueprints, Part III planning guides, free mock resources, and official syllabus guidelines.",
     href: "/exams/jee-paper3/resources",
@@ -324,7 +324,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "JEE Main Paper 3 — B.Plan Suitability",
+    title: "JEE Main Paper 3, B.Plan Suitability",
     category: "Exams",
     description: "Honest check on whether urban planning is the right fit. B.Plan vs B.Arch vs Civil Engineering comparison.",
     href: "/exams/jee-paper3/is-it-for-you",
@@ -332,7 +332,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "JEE Main Paper 3 — Convince Your Parents",
+    title: "JEE Main Paper 3, Convince Your Parents",
     category: "Exams",
     description: "Equipping students with real-world urban planning placement statistics, career stability metrics, and talking points to align parents on B.Plan decisions.",
     href: "/exams/jee-paper3/convince-parents",
@@ -342,7 +342,7 @@ export const SEARCH_INDEX: SearchItem[] = [
 
   // --- CAREERS ---
   {
-    title: "Design — Creative Problem Solving",
+    title: "Design, Creative Problem Solving",
     category: "Careers",
     description: "Design user interfaces, digital products, apps, websites, branding, typography, and illustration.",
     href: "/careers/design",
@@ -350,7 +350,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "Fashion Design — Beyond the Runway",
+    title: "Fashion Design, Beyond the Runway",
     category: "Careers",
     description: "Merchandising, textiles, retail management, and apparel technology starting packages and pathways in India.",
     href: "/careers/fashion-design",
@@ -358,7 +358,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "Law — Advocacy, Corporate & Litigation",
+    title: "Law, Advocacy, Corporate & Litigation",
     category: "Careers",
     description: "High-paying corporate desks vs litigation grinding, National Law School ROI, and integrated LLB routes.",
     href: "/careers/law",
@@ -374,7 +374,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "Merchant Navy — Is It For You? (The Hard Truth)",
+    title: "Merchant Navy, Is It For You? (The Hard Truth)",
     category: "Careers",
     description: "The isolation test, the family cost, the DG medical gate, and a blunt self-check before you commit a year to life at sea.",
     href: "/careers/merchant-navy/is-it-for-you",
@@ -382,9 +382,9 @@ export const SEARCH_INDEX: SearchItem[] = [
     status: "ready"
   },
   {
-    title: "Merchant Navy Entry Routes — DNS vs B.Sc vs B.Tech vs GME vs GPR",
+    title: "Merchant Navy Entry Routes, DNS vs B.Sc vs B.Tech vs GME vs GPR",
     category: "Careers",
-    description: "The ways into the Merchant Navy compared on time, degree and risk — including the GP Rating route and the Mechanical + GME hedge.",
+    description: "The ways into the Merchant Navy compared on time, degree and risk, including the GP Rating route and the Mechanical + GME hedge.",
     href: "/careers/merchant-navy/entry-routes",
     keywords: ["dns", "bsc nautical science", "btech marine engineering", "gme", "gp rating", "gpr", "sponsorship", "imu cet"],
     status: "ready"
@@ -408,7 +408,7 @@ export const SEARCH_INDEX: SearchItem[] = [
   {
     title: "Real Voices: Abhay Singh, Deck Cadet",
     category: "Careers",
-    description: "A serving Deck Cadet answers nine honest questions about life and work in the Merchant Navy — the real version, not the brochure.",
+    description: "A serving Deck Cadet answers nine honest questions about life and work in the Merchant Navy, the real version, not the brochure.",
     href: "/careers/merchant-navy/voices/abhay-singh",
     keywords: ["real voices", "abhay singh", "deck cadet", "merchant navy interview", "seafarer story", "life at sea"],
     status: "ready"

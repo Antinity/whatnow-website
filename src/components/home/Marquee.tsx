@@ -23,7 +23,7 @@ export default function Marquee() {
   const [hovered, setHovered] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
 
-  // Honour the OS "reduce motion" setting — keep the ticker still for those users.
+  // Honour the OS "reduce motion" setting, keep the ticker still for those users.
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
     const update = () => setReducedMotion(mq.matches);

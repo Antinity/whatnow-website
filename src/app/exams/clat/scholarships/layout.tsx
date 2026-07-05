@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "CLAT — NLU Seat Matrix, Fees & Scholarships | WhatNow",
+  title: "CLAT, NLU Seat Matrix, Fees & Scholarships | WhatNow",
   description:
     "Complete guide to fee structures across top NLUs, available Central Sector schemes, Aditya Birla scholarships, and NLU financial waivers.",
   path: "/exams/clat/scholarships",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "CLAT — NLU Seat Matrix, Fees & Scholarships | WhatNow",
+          title: "CLAT, NLU Seat Matrix, Fees & Scholarships | WhatNow",
           description:
             "Complete guide to fee structures across top NLUs, available Central Sector schemes, Aditya Birla scholarships, and NLU financial waivers.",
           path: "/exams/clat/scholarships",

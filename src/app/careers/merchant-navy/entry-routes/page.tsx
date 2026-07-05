@@ -3,8 +3,8 @@ import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Merchant Navy Entry Routes — DNS vs B.Sc vs B.Tech vs GME | WhatNow",
-  description: "Deck or engine? The four ways into the Merchant Navy compared on time, degree and risk — plus the smartest hedge nobody mentions: a regular Mechanical degree + GME.",
+  title: "Merchant Navy Entry Routes, DNS vs B.Sc vs B.Tech vs GME | WhatNow",
+  description: "Deck or engine? The four ways into the Merchant Navy compared on time, degree and risk, plus the smartest hedge nobody mentions: a regular Mechanical degree + GME.",
   path: "/careers/merchant-navy/entry-routes",
 });
 
@@ -99,7 +99,7 @@ const CadetQuote = ({ children }: { children: React.ReactNode }) => (
       {children}
     </blockquote>
     <figcaption className="mt-3 text-sm font-black text-orange-700 dark:text-orange-300 not-italic">
-      — Abhay Singh, Deck Cadet (currently serving)
+     , Abhay Singh, Deck Cadet (currently serving)
     </figcaption>
   </figure>
 );
@@ -108,7 +108,7 @@ export default function MerchantNavyEntryRoutesPage() {
   return (
     <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
       <PageHeader
-        title="Entry Routes — DNS vs B.Sc vs B.Tech vs GME"
+        title="Entry Routes, DNS vs B.Sc vs B.Tech vs GME"
         breadcrumbs={
           <>
             <Link href="/" className="hover:text-orange-600 transition-colors">Home</Link>{" "}
@@ -130,14 +130,14 @@ export default function MerchantNavyEntryRoutesPage() {
           </p>
           <div className="bg-orange-50 dark:bg-orange-950/30 border-l-4 border-orange-500 p-6 rounded-r-xl">
             <p className="text-slate-800 dark:text-slate-300 leading-relaxed font-medium">
-              <strong className="font-black text-orange-700 dark:text-orange-300">The quiet tiebreaker:</strong> The engine side has wider options ashore if you ever want off the ships — a mechanical/technical skillset transfers to far more shore jobs than pure navigation does.
+              <strong className="font-black text-orange-700 dark:text-orange-300">The quiet tiebreaker:</strong> The engine side has wider options ashore if you ever want off the ships, a mechanical/technical skillset transfers to far more shore jobs than pure navigation does.
             </p>
           </div>
         </Section>
 
         <Section number="02" title="The four routes, compared">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-8 font-medium">
-            All four lead to the same officer ranks and the same DG Shipping competency exams. DNS gets you to sea — and to earning — fastest. The degree routes cost more years but leave you with a full degree in hand if you decide the sea isn&apos;t for you.
+            All four lead to the same officer ranks and the same DG Shipping competency exams. DNS gets you to sea, and to earning, fastest. The degree routes cost more years but leave you with a full degree in hand if you decide the sea isn&apos;t for you.
           </p>
 
           <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl">
@@ -192,14 +192,14 @@ export default function MerchantNavyEntryRoutesPage() {
 
         <Section number="03" title="The route nobody tells you about: regular Mechanical + GME">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
-            If you are <em>not</em> certain about the sea — and most 17-year-olds shouldn&apos;t be — the smartest hedge is rarely sold to you, because no maritime academy makes money from it: do a normal <strong>B.Tech in Mechanical Engineering</strong> (not marine) at a good college, then convert with a <strong>1-year GME</strong> if and when you still want the sea.
+            If you are <em>not</em> certain about the sea, and most 17-year-olds shouldn&apos;t be, the smartest hedge is rarely sold to you, because no maritime academy makes money from it: do a normal <strong>B.Tech in Mechanical Engineering</strong> (not marine) at a good college, then convert with a <strong>1-year GME</strong> if and when you still want the sea.
           </p>
 
           <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8 mb-8">
             <h3 className="font-black text-xl text-neutral-dark mb-4">Why it&apos;s the strongest fallback:</h3>
             <ul className="space-y-3">
               {[
-                "You graduate with a full, portable engineering degree — opening core, IT, PSU, and higher-study options that a marine-only degree does not.",
+                "You graduate with a full, portable engineering degree, opening core, IT, PSU, and higher-study options that a marine-only degree does not.",
                 "You can still become a marine engineer through one extra year (GME → MEO Class IV → 4th Engineer).",
                 "You keep the decision open until you're older and actually informed, instead of locking into the sea at 17.",
               ].map((item) => (
@@ -212,17 +212,17 @@ export default function MerchantNavyEntryRoutesPage() {
           </div>
 
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
-            The trade-off vs a marine-only degree: you spend one extra year overall (4+1 vs 4), and a dedicated marine campus gives more hands-on shipboard exposure earlier. Marine-academy life is also closer to a quasi-military setup — uniforms, strict routine, limited social life — which suits some and not others. If you are <strong>certain</strong> about the sea and want the fastest start, DNS or B.Tech Marine is more direct. If you want an exit hatch, Mechanical + GME is hard to beat.
+            The trade-off vs a marine-only degree: you spend one extra year overall (4+1 vs 4), and a dedicated marine campus gives more hands-on shipboard exposure earlier. Marine-academy life is also closer to a quasi-military setup, uniforms, strict routine, limited social life, which suits some and not others. If you are <strong>certain</strong> about the sea and want the fastest start, DNS or B.Tech Marine is more direct. If you want an exit hatch, Mechanical + GME is hard to beat.
           </p>
         </Section>
 
         <Section number="04" title="Sponsorship: what it is, why it matters">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
-            A <strong>company-sponsored cadetship</strong> means a shipping company commits to taking you on board <em>before or at the time of admission</em> — your sea berth (the hard part) is secured up front. For the <strong>DNS route this isn&apos;t optional: a sponsorship is legally required to join.</strong> Some institutes are owned by shipping companies and pre-place every cadet; others run campus recruitment.
+            A <strong>company-sponsored cadetship</strong> means a shipping company commits to taking you on board <em>before or at the time of admission</em>, your sea berth (the hard part) is secured up front. For the <strong>DNS route this isn&apos;t optional: a sponsorship is legally required to join.</strong> Some institutes are owned by shipping companies and pre-place every cadet; others run campus recruitment.
           </p>
           <div className="bg-orange-50 dark:bg-orange-950/30 border-l-4 border-orange-500 p-6 rounded-r-xl">
             <p className="text-slate-800 dark:text-slate-300 leading-relaxed font-medium">
-              <strong className="font-black text-orange-700 dark:text-orange-300">Treat sponsorship as the thing to chase, not the college brochure.</strong> Without sponsorship, you complete the course and then have to find a berth yourself — manageable from a top institute, genuinely risky from a low-tier one. A course completed with no onboard placement is the single most common way this plan fails.
+              <strong className="font-black text-orange-700 dark:text-orange-300">Treat sponsorship as the thing to chase, not the college brochure.</strong> Without sponsorship, you complete the course and then have to find a berth yourself, manageable from a top institute, genuinely risky from a low-tier one. A course completed with no onboard placement is the single most common way this plan fails.
             </p>
           </div>
 
@@ -242,7 +242,7 @@ export default function MerchantNavyEntryRoutesPage() {
 
         <Section number="05" title="Eligibility snapshot">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-8 font-medium">
-            Cut-offs and age limits vary by institute and year — confirm against the IMU CET notification and the institute&apos;s DG-approved prospectus. See the{" "}
+            Cut-offs and age limits vary by institute and year, confirm against the IMU CET notification and the institute&apos;s DG-approved prospectus. See the{" "}
             <Link href="/exams/imu-cet" className="text-orange-600 hover:underline font-bold">IMU CET guide →</Link>{" "}
             for the exam and eligibility detail.
           </p>
@@ -283,21 +283,21 @@ export default function MerchantNavyEntryRoutesPage() {
               The &quot;a marine degree = a marine job&quot; lie
             </div>
             <p className="leading-relaxed font-medium text-slate-200">
-              <strong className="text-white">A marine-only degree from a low-tier academy with no sponsorship can leave you with neither a sea job nor a portable one.</strong>{" "}The degree alone doesn&apos;t place you on a ship — the berth does. If you can&apos;t secure sponsorship or a top institute, a regular engineering degree (Mechanical + GME later) is the safer bet, because at worst you still hold a degree that works on land.
+              <strong className="text-white">A marine-only degree from a low-tier academy with no sponsorship can leave you with neither a sea job nor a portable one.</strong>{" "}The degree alone doesn&apos;t place you on a ship, the berth does. If you can&apos;t secure sponsorship or a top institute, a regular engineering degree (Mechanical + GME later) is the safer bet, because at worst you still hold a degree that works on land.
             </p>
           </div>
         </Section>
 
         <Section number="06" title="The non-officer route: Ratings (GPR)">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
-            Every route above leads to <em>officer</em> rank — and that&apos;s where most guides stop. There&apos;s a fifth way in that needs no PCM and no multi-year degree: joining as a <strong>Rating</strong>. Ratings are the non-officer crew who keep a ship running — deck hands, motormen, engine-room staff.
+            Every route above leads to <em>officer</em> rank, and that&apos;s where most guides stop. There&apos;s a fifth way in that needs no PCM and no multi-year degree: joining as a <strong>Rating</strong>. Ratings are the non-officer crew who keep a ship running, deck hands, motormen, engine-room staff.
           </p>
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-8 font-medium">
-            Entry is a <strong>General Purpose Rating (GPR)</strong> course at a DG Shipping&ndash;approved marine institute — a <strong>6-month residential pre-sea programme</strong>, open after <strong>Class 10</strong> (or Class 12 in any stream). It&apos;s shorter and significantly cheaper than the officer-track degrees, and it gets you to sea sooner. It isn&apos;t a dead end either — experienced Ratings can upgrade to officer rank later through the DG Shipping competency route (detailed below).
+            Entry is a <strong>General Purpose Rating (GPR)</strong> course at a DG Shipping&ndash;approved marine institute, a <strong>6-month residential pre-sea programme</strong>, open after <strong>Class 10</strong> (or Class 12 in any stream). It&apos;s shorter and significantly cheaper than the officer-track degrees, and it gets you to sea sooner. It isn&apos;t a dead end either, experienced Ratings can upgrade to officer rank later through the DG Shipping competency route (detailed below).
           </p>
 
           <CadetQuote>
-            &ldquo;There are three departments — Deck, Engine, and Rating. For Ratings, after Class 12 you do a General Purpose Rating course at a marine college.&rdquo;
+            &ldquo;There are three departments, Deck, Engine, and Rating. For Ratings, after Class 12 you do a General Purpose Rating course at a marine college.&rdquo;
           </CadetQuote>
 
           <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8 space-y-5">
@@ -306,7 +306,7 @@ export default function MerchantNavyEntryRoutesPage() {
             <div>
               <div className="font-black text-neutral-dark mb-1">Duration</div>
               <p className="text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
-                A <strong>6-month</strong> residential pre-sea course, followed by onboard sea service — consistent across DG-approved institutes (e.g.{" "}
+                A <strong>6-month</strong> residential pre-sea course, followed by onboard sea service, consistent across DG-approved institutes (e.g.{" "}
                 <a href="https://www.himtcollege.com/himt_courses/gp-rating/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">HIMT</a>,{" "}
                 <a href="https://imi.edu.in/course/pre-sea-courses/gp-rating/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">IMI</a>,{" "}
                 <a href="https://www.tsrahaman.org/pre-sea-general-purpose-rating-training-course" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">TS Rahaman</a>).
@@ -316,7 +316,7 @@ export default function MerchantNavyEntryRoutesPage() {
             <div>
               <div className="font-black text-neutral-dark mb-1">Eligibility</div>
               <p className="text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
-                <strong>Class 10 pass</strong> with English, Maths &amp; Science (~40% aggregate), <em>or</em> Class 12 in any stream (~40%); English ≥ 40%. Age <strong>17.5&ndash;25</strong>. DG medical including <strong>6/6 unaided eyesight and no colour blindness</strong>. Some institutes set a higher bar — IMI, for instance, asks for 50% and PCM in Class 12 (
+                <strong>Class 10 pass</strong> with English, Maths &amp; Science (~40% aggregate), <em>or</em> Class 12 in any stream (~40%); English ≥ 40%. Age <strong>17.5&ndash;25</strong>. DG medical including <strong>6/6 unaided eyesight and no colour blindness</strong>. Some institutes set a higher bar, IMI, for instance, asks for 50% and PCM in Class 12 (
                 <a href="https://mti.shipindia.com/courses/gp-rating-leading-to-2nd-mate-ncv/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">SCI MTI</a>,{" "}
                 <a href="https://imi.edu.in/course/pre-sea-courses/gp-rating/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">IMI</a>).
               </p>
@@ -325,9 +325,9 @@ export default function MerchantNavyEntryRoutesPage() {
             <div>
               <div className="font-black text-neutral-dark mb-1">Fees</div>
               <p className="text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
-                The standalone pre-sea GPR course commonly runs <strong>₹2.6&ndash;3 lakh</strong> all-in (hostel, mess, uniform, STCW) — e.g. ₹2.65L at{" "}
+                The standalone pre-sea GPR course commonly runs <strong>₹2.6&ndash;3 lakh</strong> all-in (hostel, mess, uniform, STCW), e.g. ₹2.65L at{" "}
                 <a href="https://www.tsrahaman.org/pre-sea-general-purpose-rating-training-course" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">TS Rahaman</a>, ₹2.95L at{" "}
-                <a href="https://www.himtcollege.com/himt_courses/gp-rating/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">HIMT</a> (many institutes give female candidates a concession). Integrated &ldquo;GPR&nbsp;→&nbsp;NCV officer&rdquo; programmes cost more — SCI&apos;s runs ₹3.6&ndash;4.5L.
+                <a href="https://www.himtcollege.com/himt_courses/gp-rating/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">HIMT</a> (many institutes give female candidates a concession). Integrated &ldquo;GPR&nbsp;→&nbsp;NCV officer&rdquo; programmes cost more, SCI&apos;s runs ₹3.6&ndash;4.5L.
               </p>
             </div>
 
@@ -347,7 +347,7 @@ export default function MerchantNavyEntryRoutesPage() {
             </div>
 
             <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed font-medium pt-2 border-t border-slate-200 dark:border-slate-700">
-              Figures are from institute prospectuses (reviewed June 2026) and vary by institute, batch and what&apos;s bundled — always verify the latest fees, eligibility and approval status directly with the institute and DG Shipping before applying.
+              Figures are from institute prospectuses (reviewed June 2026) and vary by institute, batch and what&apos;s bundled, always verify the latest fees, eligibility and approval status directly with the institute and DG Shipping before applying.
             </p>
           </div>
         </Section>

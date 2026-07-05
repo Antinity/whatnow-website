@@ -104,11 +104,11 @@ Our short version: WhatNow is built to be read without signing in. There is no a
         heading: "5. Cookies & Local Storage",
         body: `WhatNow does not set any HTTP cookies.
 
-We use browser localStorage — a client-side storage mechanism that stays on your device and is never sent to our servers — for three purposes:
+We use browser localStorage, a client-side storage mechanism that stays on your device and is never sent to our servers, for three purposes:
 
-• Language preference (key: "language") — remembers whether you prefer EN or हि.
-• Colour theme (key: "whatnow-vibe-theme") — remembers your chosen colour theme.
-• Dismissed notices (key: "whatnow-admin-notices-read") — remembers which site notices you have already seen and dismissed.
+• Language preference (key: "language"), remembers whether you prefer EN or हि.
+• Colour theme (key: "whatnow-vibe-theme"), remembers your chosen colour theme.
+• Dismissed notices (key: "whatnow-admin-notices-read"), remembers which site notices you have already seen and dismissed.
 
 All three items are strictly functional. They exist to make the site work as you expect. None of them are used for tracking, analytics, or advertising.
 
@@ -120,8 +120,8 @@ Third-party links: when you click a link to Discord, YouTube, or Instagram, you 
         heading: "6. Third Parties",
         body: `We rely on a small number of providers to run WhatNow:
 
-• Vercel, Inc. — our hosting and infrastructure provider. Vercel processes server-level technical data (IP addresses, request metadata) as part of providing hosting services. See Vercel's privacy policy for details.
-• next/font (Google Fonts) — we use the Next.js font system, which downloads and self-hosts font files at build time. There is no runtime request from your browser to Google's servers.
+• Vercel, Inc., our hosting and infrastructure provider. Vercel processes server-level technical data (IP addresses, request metadata) as part of providing hosting services. See Vercel's privacy policy for details.
+• next/font (Google Fonts), we use the Next.js font system, which downloads and self-hosts font files at build time. There is no runtime request from your browser to Google's servers.
 
 We link to Discord, YouTube, and Instagram. When you interact with those platforms, your data is handled under their own policies. We do not sell or rent personal data to anyone.`
       },
@@ -135,7 +135,7 @@ We link to Discord, YouTube, and Instagram. When you interact with those platfor
       },
       security: {
         heading: "8. Security",
-        body: "We apply reasonable technical and organisational measures appropriate to the limited data we handle — including HTTPS for all traffic and relying on Vercel's hardened hosting infrastructure. No system is perfectly secure, but we work to protect what we hold. In the event of a personal data breach, we will notify affected individuals and, where required by law, the relevant authorities within 72 hours."
+        body: "We apply reasonable technical and organisational measures appropriate to the limited data we handle, including HTTPS for all traffic and relying on Vercel's hardened hosting infrastructure. No system is perfectly secure, but we work to protect what we hold. In the event of a personal data breach, we will notify affected individuals and, where required by law, the relevant authorities within 72 hours."
       },
       yourRights: {
         heading: "9. Your Rights",
@@ -265,11 +265,11 @@ Address: Hyderabad, Telangana, India`
         heading: "5. कुकीज़ और लोकल स्टोरेज",
         body: `WhatNow कोई HTTP कुकीज़ सेट नहीं करता है।
 
-हम ब्राउज़र localStorage का उपयोग करते हैं — एक क्लाइंट-साइड स्टोरेज तंत्र जो आपके डिवाइस पर रहता है और हमारे सर्वर पर कभी नहीं भेजा जाता है — तीन उद्देश्यों के लिए:
+हम ब्राउज़र localStorage का उपयोग करते हैं, एक क्लाइंट-साइड स्टोरेज तंत्र जो आपके डिवाइस पर रहता है और हमारे सर्वर पर कभी नहीं भेजा जाता है, तीन उद्देश्यों के लिए:
 
-• भाषा प्राथमिकता (कुंजी: "language") — याद रखता है कि आप EN या हि पसंद करते हैं।
-• रंग थीम (कुंजी: "whatnow-vibe-theme") — आपकी चुनी हुई रंग थीम को याद रखता है।
-• खारिज की गई सूचनाएं (कुंजी: "whatnow-admin-notices-read") — याद रखता है कि आपने किन साइट सूचनाओं को पहले ही देख लिया है और खारिज कर दिया है।
+• भाषा प्राथमिकता (कुंजी: "language"), याद रखता है कि आप EN या हि पसंद करते हैं।
+• रंग थीम (कुंजी: "whatnow-vibe-theme"), आपकी चुनी हुई रंग थीम को याद रखता है।
+• खारिज की गई सूचनाएं (कुंजी: "whatnow-admin-notices-read"), याद रखता है कि आपने किन साइट सूचनाओं को पहले ही देख लिया है और खारिज कर दिया है।
 
 तीनों वस्तुएं विशुद्ध रूप से कार्यात्मक हैं। वे साइट को आपकी अपेक्षा के अनुरूप काम करने के लिए मौजूद हैं। इनमें से किसी का भी उपयोग ट्रैकिंग, विश्लेषण या विज्ञापन के लिए नहीं किया जाता है।
 
@@ -281,8 +281,8 @@ Address: Hyderabad, Telangana, India`
         heading: "6. तृतीय पक्ष",
         body: `हम WhatNow को चलाने के लिए सीमित संख्या में प्रदाताओं पर भरोसा करते हैं:
 
-• Vercel, Inc. — हमारा होस्टिंग और बुनियादी ढांचा प्रदाता। वर्सेल होस्टिंग सेवाएं प्रदान करने के हिस्से के रूप में सर्वर-स्तरीय तकनीकी डेटा (आईपी पते, अनुरोध मेटाडेटा) को संसाधित करता है। विवरण के लिए वर्सेल की गोपनीयता नीति देखें।
-• next/font (Google Fonts) — हम नेक्स्ट.जेएस फ़ॉन्ट सिस्टम का उपयोग करते हैं, जो बिल्ड समय पर फ़ॉन्ट फाइलों को डाउनलोड और स्व-होस्ट करता है। आपके ब्राउज़र से Google के सर्वर पर कोई रनटाइम अनुरोध नहीं होता है।
+• Vercel, Inc., हमारा होस्टिंग और बुनियादी ढांचा प्रदाता। वर्सेल होस्टिंग सेवाएं प्रदान करने के हिस्से के रूप में सर्वर-स्तरीय तकनीकी डेटा (आईपी पते, अनुरोध मेटाडेटा) को संसाधित करता है। विवरण के लिए वर्सेल की गोपनीयता नीति देखें।
+• next/font (Google Fonts), हम नेक्स्ट.जेएस फ़ॉन्ट सिस्टम का उपयोग करते हैं, जो बिल्ड समय पर फ़ॉन्ट फाइलों को डाउनलोड और स्व-होस्ट करता है। आपके ब्राउज़र से Google के सर्वर पर कोई रनटाइम अनुरोध नहीं होता है।
 
 हम डिस्कॉर्ड, यूट्यूब और इंस्टाग्राम से जुड़ते हैं। जब आप उन प्लेटफॉर्मों के साथ बातचीत करते हैं, तो आपके डेटा को उनकी अपनी नीतियों के तहत संभाला जाता है। हम किसी को भी व्यक्तिगत डेटा बेचते या किराए पर नहीं देते हैं।`
       },
@@ -296,7 +296,7 @@ Address: Hyderabad, Telangana, India`
       },
       security: {
         heading: "8. सुरक्षा",
-        body: "हम अपने द्वारा संभाले जाने वाले सीमित डेटा के लिए उचित तकनीकी और संगठनात्मक उपाय लागू करते हैं — जिसमें सभी ट्रैफ़िक के लिए HTTPS और वर्सेल के सुरक्षित होस्टिंग बुनियादी ढांचे पर भरोसा करना शामिल है। कोई भी प्रणाली पूरी तरह से सुरक्षित नहीं है, लेकिन हम अपने पास मौजूद डेटा की सुरक्षा के लिए काम करते हैं। व्यक्तिगत डेटा उल्लंघन की स्थिति में, हम प्रभावित व्यक्तियों को और जहां कानून द्वारा आवश्यक हो, संबंधित अधिकारियों को 72 घंटों के भीतर सूचित करेंगे।"
+        body: "हम अपने द्वारा संभाले जाने वाले सीमित डेटा के लिए उचित तकनीकी और संगठनात्मक उपाय लागू करते हैं, जिसमें सभी ट्रैफ़िक के लिए HTTPS और वर्सेल के सुरक्षित होस्टिंग बुनियादी ढांचे पर भरोसा करना शामिल है। कोई भी प्रणाली पूरी तरह से सुरक्षित नहीं है, लेकिन हम अपने पास मौजूद डेटा की सुरक्षा के लिए काम करते हैं। व्यक्तिगत डेटा उल्लंघन की स्थिति में, हम प्रभावित व्यक्तियों को और जहां कानून द्वारा आवश्यक हो, संबंधित अधिकारियों को 72 घंटों के भीतर सूचित करेंगे।"
       },
       yourRights: {
         heading: "9. आपके अधिकार",
@@ -541,7 +541,7 @@ export default function PrivacyPage() {
                         <span className="mt-1.5 h-2 w-2 rounded-full bg-primary shrink-0" />
                         <span className="text-sm md:text-base text-slate-600 dark:text-slate-400 font-semibold leading-relaxed">
                           <strong className="text-slate-900 dark:text-slate-100 font-black">{item.label}</strong>{" "}
-                          — {item.detail}
+                         , {item.detail}
                         </span>
                       </li>
                     ))}

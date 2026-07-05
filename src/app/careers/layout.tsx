@@ -6,23 +6,23 @@ import { SITE_URL } from "@/lib/seo";
 export const metadata: Metadata = {
   title: { absolute: "Careers | WhatNow" },
   description:
-    "Deep-dive guides to non-traditional careers in India — Law, Design, Fashion, Merchant Navy, Urban Planning and more, with entry routes, colleges, salaries and honest reality checks.",
+    "Deep-dive guides to non-traditional careers in India, Law, Design, Fashion, Merchant Navy, Urban Planning and more, with entry routes, colleges, salaries and honest reality checks.",
   alternates: { canonical: "/careers" },
   openGraph: {
     title: "Careers | WhatNow",
     description:
-      "Deep-dive guides to non-traditional careers in India — entry routes, colleges, salaries and honest reality checks.",
+      "Deep-dive guides to non-traditional careers in India, entry routes, colleges, salaries and honest reality checks.",
     url: "https://whatnowindia.vercel.app/careers",
     type: "website",
   },
 };
 
 const CAREERS = [
-  { name: "Law — Careers & Pathways", path: "/careers/law" },
-  { name: "Design — Careers & Pathways", path: "/careers/design" },
-  { name: "Fashion Design — Careers & Pathways", path: "/careers/fashion-design" },
-  { name: "Merchant Navy — Careers & Pathways", path: "/careers/merchant-navy" },
-  { name: "Urban Planning — Careers & Pathways", path: "/careers/urban-planning" },
+  { name: "Law, Careers & Pathways", path: "/careers/law" },
+  { name: "Design, Careers & Pathways", path: "/careers/design" },
+  { name: "Fashion Design, Careers & Pathways", path: "/careers/fashion-design" },
+  { name: "Merchant Navy, Careers & Pathways", path: "/careers/merchant-navy" },
+  { name: "Urban Planning, Careers & Pathways", path: "/careers/urban-planning" },
 ];
 
 const careersJsonLd = {
@@ -32,7 +32,7 @@ const careersJsonLd = {
       "@type": "CollectionPage",
       "@id": `${SITE_URL}/careers`,
       url: `${SITE_URL}/careers`,
-      name: "Career Guides — WhatNow",
+      name: "Career Guides, WhatNow",
       description:
         "Deep-dive, sponsor-free guides to non-traditional careers in India: entry routes, colleges, salaries and honest reality checks.",
       inLanguage: "en-IN",

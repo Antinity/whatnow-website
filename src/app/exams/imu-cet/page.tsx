@@ -24,7 +24,7 @@ const translations = {
   en: {
     crumbExams: "Exams",
     crumbHere: "IMU CET",
-    heroTitlePre: "IMU CET — Your Entry into the ",
+    heroTitlePre: "IMU CET, Your Entry into the ",
     heroTitleEm: "Merchant Navy",
     heroTitlePost: "",
     heroIntro:
@@ -50,11 +50,11 @@ const translations = {
     whatIsP1:
       "IMU CET (Indian Maritime University Common Entrance Test) is a national-level entrance exam conducted by the Indian Maritime University for admission into undergraduate maritime programs. It covers B.Sc Nautical Science (Deck side), B.Tech Marine Engineering (Engine side), and the accelerated DNS (Diploma in Nautical Science) course.",
     whatIsP2:
-      "The exam tests Physics, Chemistry, Mathematics, English, and General Aptitude — all at the Class 12 level. It is a 3-hour computer-based test with 200 objective questions. There is no negative marking, which makes it significantly more forgiving than JEE or NEET. Most candidates who are serious about maritime careers and have a decent PCM foundation can clear IMU CET with 3-4 months of focused preparation.",
+      "The exam tests Physics, Chemistry, Mathematics, English, and General Aptitude, all at the Class 12 level. It is a 3-hour computer-based test with 200 objective questions. There is no negative marking, which makes it significantly more forgiving than JEE or NEET. Most candidates who are serious about maritime careers and have a decent PCM foundation can clear IMU CET with 3-4 months of focused preparation.",
     whatIsP3:
-      "IMU CET scores are accepted by IMU's own campuses (Chennai, Mumbai, Kolkata, Visakhapatnam, Cochin, Navi Mumbai) as well as over 100 DG Shipping-approved private maritime academies and training institutes. Your rank determines which campus and program you get — and the quality difference between top IMU campuses and low-tier private academies is enormous.",
+      "IMU CET scores are accepted by IMU's own campuses (Chennai, Mumbai, Kolkata, Visakhapatnam, Cochin, Navi Mumbai) as well as over 100 DG Shipping-approved private maritime academies and training institutes. Your rank determines which campus and program you get, and the quality difference between top IMU campuses and low-tier private academies is enormous.",
     institutions: [
-      'IMU Chennai — Flagship',
+      'IMU Chennai, Flagship',
       'IMU Mumbai',
       'IMU Kolkata',
       'IMU Visakhapatnam',
@@ -70,29 +70,29 @@ const translations = {
     medicalCalloutBody:
       " Even if you top IMU CET, you cannot join any maritime program without clearing the DG Shipping-mandated medical examination. Requirements include: 6/6 vision without glasses (or corrected to 6/6 with surgery pre-admission), normal colour vision, no chronic conditions, and BMI within range. Get your eyes and medical checked ",
     medicalCalloutEm: "before",
-    medicalCalloutBodyEnd: " you start preparing — not after you get your rank.",
-    guidesHeading: "Everything on IMU CET — WhatNow Guides",
+    medicalCalloutBodyEnd: " you start preparing, not after you get your rank.",
+    guidesHeading: "Everything on IMU CET, WhatNow Guides",
     readyBadge: "Ready to read",
-    card1Title: "What It Is — Full exam breakdown",
+    card1Title: "What It Is, Full exam breakdown",
     card1Desc:
       "Paper pattern, subject-wise mark distribution (Physics, Chemistry, Maths, English, Aptitude), eligibility criteria, age limits, registration process, exam centres, and the complete counselling/allocation process.",
-    card2Title: "DNS vs B.Sc vs B.Tech — Which path?",
+    card2Title: "DNS vs B.Sc vs B.Tech, Which path?",
     card2Desc:
       "Duration, cost, career trajectory, and earning potential compared across all three maritime entry paths. Which is fastest, which pays best long-term, and which suits PCM backgrounds.",
-    card3Title: "Preparation Strategy — Self-study roadmap",
+    card3Title: "Preparation Strategy, Self-study roadmap",
     card3Desc:
-      "Subject-wise preparation strategy, best books, mock test resources, previous year paper analysis, and a 3-month preparation timeline. Coaching is not necessary for IMU CET — here is how to do it yourself.",
+      "Subject-wise preparation strategy, best books, mock test resources, previous year paper analysis, and a 3-month preparation timeline. Coaching is not necessary for IMU CET, here is how to do it yourself.",
     card4Title: "Medical Test & DG Shipping Norms",
     card4Desc:
       "Complete guide to the mandatory medical fitness test: vision requirements (6/6 rule), colour blindness tests, BMI standards, and what disqualifies you.",
-    card5Title: "Convince Your Parents — With actual data",
+    card5Title: "Convince Your Parents, With actual data",
     card5Desc:
       "Merchant Navy pay is tax-free in USD, but parents need to see the safety regulations and company sponsorship placement guarantee details.",
   },
   hi: {
     crumbExams: "परीक्षाएँ",
     crumbHere: "IMU CET",
-    heroTitlePre: "IMU CET — ",
+    heroTitlePre: "IMU CET, ",
     heroTitleEm: "मर्चेंट नेवी",
     heroTitlePost: " में आपका प्रवेश",
     heroIntro:
@@ -118,11 +118,11 @@ const translations = {
     whatIsP1:
       "IMU CET (इंडियन मैरीटाइम यूनिवर्सिटी कॉमन एंट्रेंस टेस्ट) इंडियन मैरीटाइम यूनिवर्सिटी द्वारा स्नातक स्तर के मैरीटाइम कार्यक्रमों में प्रवेश के लिए आयोजित एक राष्ट्रीय स्तर की प्रवेश परीक्षा है। इसमें B.Sc नॉटिकल साइंस (डेक साइड), B.Tech मरीन इंजीनियरिंग (इंजन साइड) और तेज़ DNS (डिप्लोमा इन नॉटिकल साइंस) कोर्स शामिल हैं।",
     whatIsP2:
-      "परीक्षा भौतिकी, रसायन विज्ञान, गणित, अंग्रेज़ी और सामान्य अभिक्षमता को परखती है — सब कुछ कक्षा 12 के स्तर पर। यह 200 वस्तुनिष्ठ प्रश्नों वाली 3 घंटे की कंप्यूटर-आधारित परीक्षा है। इसमें कोई नकारात्मक अंकन नहीं है, जो इसे JEE या NEET की तुलना में काफ़ी अधिक उदार बनाता है। मैरीटाइम करियर को लेकर गंभीर और अच्छी PCM नींव वाले अधिकांश उम्मीदवार 3-4 महीने की केंद्रित तैयारी से IMU CET पास कर सकते हैं।",
+      "परीक्षा भौतिकी, रसायन विज्ञान, गणित, अंग्रेज़ी और सामान्य अभिक्षमता को परखती है, सब कुछ कक्षा 12 के स्तर पर। यह 200 वस्तुनिष्ठ प्रश्नों वाली 3 घंटे की कंप्यूटर-आधारित परीक्षा है। इसमें कोई नकारात्मक अंकन नहीं है, जो इसे JEE या NEET की तुलना में काफ़ी अधिक उदार बनाता है। मैरीटाइम करियर को लेकर गंभीर और अच्छी PCM नींव वाले अधिकांश उम्मीदवार 3-4 महीने की केंद्रित तैयारी से IMU CET पास कर सकते हैं।",
     whatIsP3:
-      "IMU CET स्कोर IMU के अपने कैंपस (चेन्नई, मुंबई, कोलकाता, विशाखापत्तनम, कोचीन, नवी मुंबई) के साथ-साथ 100 से अधिक DG Shipping-अनुमोदित निजी मैरीटाइम अकादमियों और प्रशिक्षण संस्थानों द्वारा स्वीकार किए जाते हैं। आपकी रैंक तय करती है कि आपको कौन-सा कैंपस और कार्यक्रम मिलेगा — और शीर्ष IMU कैंपस तथा निम्न-स्तरीय निजी अकादमियों के बीच गुणवत्ता का अंतर बहुत बड़ा है।",
+      "IMU CET स्कोर IMU के अपने कैंपस (चेन्नई, मुंबई, कोलकाता, विशाखापत्तनम, कोचीन, नवी मुंबई) के साथ-साथ 100 से अधिक DG Shipping-अनुमोदित निजी मैरीटाइम अकादमियों और प्रशिक्षण संस्थानों द्वारा स्वीकार किए जाते हैं। आपकी रैंक तय करती है कि आपको कौन-सा कैंपस और कार्यक्रम मिलेगा, और शीर्ष IMU कैंपस तथा निम्न-स्तरीय निजी अकादमियों के बीच गुणवत्ता का अंतर बहुत बड़ा है।",
     institutions: [
-      'IMU चेन्नई — फ्लैगशिप',
+      'IMU चेन्नई, फ्लैगशिप',
       'IMU मुंबई',
       'IMU कोलकाता',
       'IMU विशाखापत्तनम',
@@ -138,22 +138,22 @@ const translations = {
     medicalCalloutBody:
       " भले ही आप IMU CET में टॉप कर लें, DG Shipping द्वारा अनिवार्य मेडिकल परीक्षा पास किए बिना आप किसी भी मैरीटाइम कार्यक्रम में शामिल नहीं हो सकते। आवश्यकताओं में शामिल हैं: बिना चश्मे के 6/6 दृष्टि (या प्रवेश से पहले सर्जरी द्वारा 6/6 तक ठीक की गई), सामान्य रंग दृष्टि, कोई पुरानी बीमारी नहीं, और BMI सीमा के भीतर। अपनी आँखों और मेडिकल की जाँच ",
     medicalCalloutEm: "पहले",
-    medicalCalloutBodyEnd: " करा लें जब आप तैयारी शुरू करें — रैंक मिलने के बाद नहीं।",
-    guidesHeading: "IMU CET पर सब कुछ — WhatNow गाइड",
+    medicalCalloutBodyEnd: " करा लें जब आप तैयारी शुरू करें, रैंक मिलने के बाद नहीं।",
+    guidesHeading: "IMU CET पर सब कुछ, WhatNow गाइड",
     readyBadge: "पढ़ने के लिए तैयार",
-    card1Title: "यह क्या है — पूरा परीक्षा ब्यौरा",
+    card1Title: "यह क्या है, पूरा परीक्षा ब्यौरा",
     card1Desc:
       "पेपर पैटर्न, विषयवार अंक वितरण (भौतिकी, रसायन, गणित, अंग्रेज़ी, अभिक्षमता), पात्रता मानदंड, आयु सीमा, पंजीकरण प्रक्रिया, परीक्षा केंद्र और पूरी काउंसलिंग/आवंटन प्रक्रिया।",
-    card2Title: "DNS बनाम B.Sc बनाम B.Tech — कौन-सा रास्ता?",
+    card2Title: "DNS बनाम B.Sc बनाम B.Tech, कौन-सा रास्ता?",
     card2Desc:
       "तीनों मैरीटाइम प्रवेश रास्तों की अवधि, लागत, करियर दिशा और कमाई की संभावना की तुलना। कौन-सा सबसे तेज़ है, कौन-सा दीर्घावधि में सबसे अच्छा भुगतान करता है, और कौन-सा PCM पृष्ठभूमि के लिए उपयुक्त है।",
-    card3Title: "तैयारी रणनीति — स्व-अध्ययन रोडमैप",
+    card3Title: "तैयारी रणनीति, स्व-अध्ययन रोडमैप",
     card3Desc:
-      "विषयवार तैयारी रणनीति, सर्वश्रेष्ठ किताबें, मॉक टेस्ट संसाधन, पिछले वर्षों के पेपर का विश्लेषण और 3 महीने की तैयारी समय-सारणी। IMU CET के लिए कोचिंग ज़रूरी नहीं है — इसे खुद कैसे करें यहाँ देखें।",
+      "विषयवार तैयारी रणनीति, सर्वश्रेष्ठ किताबें, मॉक टेस्ट संसाधन, पिछले वर्षों के पेपर का विश्लेषण और 3 महीने की तैयारी समय-सारणी। IMU CET के लिए कोचिंग ज़रूरी नहीं है, इसे खुद कैसे करें यहाँ देखें।",
     card4Title: "मेडिकल टेस्ट और DG Shipping मानदंड",
     card4Desc:
       "अनिवार्य मेडिकल फिटनेस टेस्ट की पूरी गाइड: दृष्टि आवश्यकताएँ (6/6 नियम), रंग अंधता परीक्षण, BMI मानक, और क्या आपको अयोग्य ठहराता है।",
-    card5Title: "अपने माता-पिता को समझाएँ — असली डेटा के साथ",
+    card5Title: "अपने माता-पिता को समझाएँ, असली डेटा के साथ",
     card5Desc:
       "मर्चेंट नेवी की तनख़्वाह USD में टैक्स-फ्री होती है, लेकिन माता-पिता को सुरक्षा नियम और कंपनी स्पॉन्सरशिप प्लेसमेंट गारंटी का ब्यौरा देखना ज़रूरी है।",
   },

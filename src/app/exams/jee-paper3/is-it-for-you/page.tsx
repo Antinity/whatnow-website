@@ -10,7 +10,7 @@ const translations = {
     crumbExams: "Exams",
     crumbJee: "JEE Paper 3",
     crumbHere: "Is It For You?",
-    headerTitle: "JEE Paper 3 — Is It For You?",
+    headerTitle: "JEE Paper 3, Is It For You?",
     sectionLabel: "Section",
     s1Title: "Honest Comparison: Planning vs. Architecture vs. Civil Engineering",
     s1Body:
@@ -68,7 +68,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbJee: "JEE पेपर 3",
     crumbHere: "क्या यह आपके लिए है?",
-    headerTitle: "JEE पेपर 3 — क्या यह आपके लिए है?",
+    headerTitle: "JEE पेपर 3, क्या यह आपके लिए है?",
     sectionLabel: "खंड",
     s1Title: "ईमानदार तुलना: प्लानिंग बनाम आर्किटेक्चर बनाम सिविल इंजीनियरिंग",
     s1Body:

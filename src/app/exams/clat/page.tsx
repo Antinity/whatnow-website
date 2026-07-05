@@ -24,7 +24,7 @@ const translations = {
   en: {
     crumbExams: "Exams",
     crumbClat: "CLAT",
-    headerTitlePre: "CLAT — Gateway to the ",
+    headerTitlePre: "CLAT, Gateway to the ",
     headerTitleEm: "Elite NLUs",
     intro:
       "The Common Law Admission Test is the primary entrance for integrated 5-year law degrees (BA LLB, BBA LLB) at the 24 premier National Law Universities in India. High reading speed, legal reasoning, and mock analysis are key to entering these top institutions.",
@@ -46,12 +46,12 @@ const translations = {
     whatIsP2:
       "CLAT is a 2-hour offline pen-and-paper test comprising 120 multiple-choice questions. The exam heavily tests reading comprehension, analytical reasoning, and critical thinking across five sections: English Language, Current Affairs & General Knowledge, Legal Reasoning, Logical Reasoning, and Quantitative Techniques. Unlike other Indian exams, CLAT does not require rote memorization but demands immense reading speed and comprehension capability.",
     whatIsP3:
-      "Preparation for CLAT revolves around building a habit of reading quality editorials (like The Hindu or Indian Express), mastering logical fallacies, and solving dozens of mock tests to improve speed. There is a negative marking of 0.25 for every incorrect answer. Getting into the top 3 NLUs — NLSIU Bangalore, NALSAR Hyderabad, and NUJS Kolkata — requires a score typically in the top 500 ranks.",
+      "Preparation for CLAT revolves around building a habit of reading quality editorials (like The Hindu or Indian Express), mastering logical fallacies, and solving dozens of mock tests to improve speed. There is a negative marking of 0.25 for every incorrect answer. Getting into the top 3 NLUs, NLSIU Bangalore, NALSAR Hyderabad, and NUJS Kolkata, requires a score typically in the top 500 ranks.",
     instituteTags: ['NLSIU Bangalore', 'NALSAR Hyderabad', 'WBNUJS Kolkata', 'NLU Jodhpur', 'GNLU Gandhinagar', 'NLIU Bhopal', 'HNLU Raipur', 'RMLNLU Lucknow', 'CNLU Patna', 'NLU Odisha', '24 participating NLUs'],
     eligibilityLabel: "Eligibility & Syllabus Focus:",
     eligibilityBody:
       " Candidates must have secured a minimum of 45% marks (40% for SC/ST) in their Class 12 or equivalent examination. There is no upper age limit to sit for CLAT UG. Preparation should focus heavily on the Legal Reasoning section (which carries 25% weightage) and Current Affairs (which carries another 25% weightage). Speed and comprehension are your main assets.",
-    guidesHeading: "Everything on CLAT — WhatNow Guides",
+    guidesHeading: "Everything on CLAT, WhatNow Guides",
     card1Title: "Exam Pattern & Sectional Weightage",
     card1Body:
       "Deep dive into the 120-question format: Sectional breakdowns, sample passage types, marking scheme, and time management strategies for the 2-hour window.",
@@ -62,10 +62,10 @@ const translations = {
     card3Title: "CLAT Self-Study Plan & Mock Strategy",
     card3Body:
       "How to prep without ₹1L coaching packages. Editorial reading list, critical reasoning resources, and how to analyze mocks to cross the 90+ score barrier.",
-    card4Title: "AILET vs CLAT — NLU Delhi entrance",
+    card4Title: "AILET vs CLAT, NLU Delhi entrance",
     card4Body:
       "Why NLU Delhi does not accept CLAT. Comparing AILET pattern, difficulty level, seat matrix, and preparation strategy with the standard CLAT exam.",
-    card5Title: "Convince Your Parents — With actual data",
+    card5Title: "Convince Your Parents, With actual data",
     card5Body:
       "NLU corporate placements are highly secure, but parents need the figures. Access talking points on starting salaries, and how to counter objections.",
     badgeReady: "Ready to read",
@@ -73,7 +73,7 @@ const translations = {
   hi: {
     crumbExams: "परीक्षाएँ",
     crumbClat: "CLAT",
-    headerTitlePre: "CLAT — एलीट ",
+    headerTitlePre: "CLAT, एलीट ",
     headerTitleEm: "NLUs",
     intro:
       "Common Law Admission Test भारत के 24 प्रमुख National Law Universities में इंटीग्रेटेड 5-वर्षीय लॉ डिग्री (BA LLB, BBA LLB) के लिए मुख्य प्रवेश परीक्षा है। तेज़ पठन गति, विधिक तर्क और मॉक विश्लेषण इन शीर्ष संस्थानों में प्रवेश की कुंजी हैं।",
@@ -95,12 +95,12 @@ const translations = {
     whatIsP2:
       "CLAT एक 2-घंटे की ऑफ़लाइन पेन-एंड-पेपर परीक्षा है जिसमें 120 बहुविकल्पीय प्रश्न होते हैं। परीक्षा पाँच खंडों में पठन-समझ, विश्लेषणात्मक तर्क और आलोचनात्मक सोच को गहराई से परखती है: अंग्रेज़ी भाषा, करंट अफेयर्स और सामान्य ज्ञान, विधिक तर्क, तार्किक तर्क और मात्रात्मक तकनीक। अन्य भारतीय परीक्षाओं के विपरीत, CLAT रटने की माँग नहीं करता बल्कि अत्यधिक पठन गति और समझ की क्षमता चाहता है।",
     whatIsP3:
-      "CLAT की तैयारी अच्छे संपादकीय पढ़ने की आदत (जैसे The Hindu या Indian Express), तार्किक भ्रांतियों में महारत और गति सुधारने के लिए दर्जनों मॉक टेस्ट हल करने के इर्द-गिर्द घूमती है। हर गलत उत्तर पर 0.25 की नकारात्मक अंकन है। शीर्ष 3 NLUs — NLSIU बैंगलोर, NALSAR हैदराबाद और NUJS कोलकाता — में प्रवेश के लिए आमतौर पर टॉप 500 रैंक में स्कोर चाहिए।",
+      "CLAT की तैयारी अच्छे संपादकीय पढ़ने की आदत (जैसे The Hindu या Indian Express), तार्किक भ्रांतियों में महारत और गति सुधारने के लिए दर्जनों मॉक टेस्ट हल करने के इर्द-गिर्द घूमती है। हर गलत उत्तर पर 0.25 की नकारात्मक अंकन है। शीर्ष 3 NLUs, NLSIU बैंगलोर, NALSAR हैदराबाद और NUJS कोलकाता, में प्रवेश के लिए आमतौर पर टॉप 500 रैंक में स्कोर चाहिए।",
     instituteTags: ['NLSIU Bangalore', 'NALSAR Hyderabad', 'WBNUJS Kolkata', 'NLU Jodhpur', 'GNLU Gandhinagar', 'NLIU Bhopal', 'HNLU Raipur', 'RMLNLU Lucknow', 'CNLU Patna', 'NLU Odisha', '24 भागीदार NLUs'],
     eligibilityLabel: "पात्रता और सिलेबस फोकस:",
     eligibilityBody:
       " उम्मीदवारों को कक्षा 12 या समकक्ष परीक्षा में न्यूनतम 45% अंक (SC/ST के लिए 40%) प्राप्त होने चाहिए। CLAT UG में बैठने के लिए कोई अधिकतम आयु सीमा नहीं है। तैयारी में विधिक तर्क खंड (जिसका भारांक 25% है) और करंट अफेयर्स (जिसका भारांक अन्य 25% है) पर अधिक ध्यान देना चाहिए। गति और समझ आपकी मुख्य ताकत हैं।",
-    guidesHeading: "CLAT पर सब कुछ — WhatNow गाइड",
+    guidesHeading: "CLAT पर सब कुछ, WhatNow गाइड",
     card1Title: "परीक्षा पैटर्न और खंड-वार भारांक",
     card1Body:
       "120-प्रश्न प्रारूप में गहराई से उतरें: खंड-वार ब्रेकडाउन, नमूना पैसेज प्रकार, अंकन योजना और 2-घंटे की अवधि के लिए समय प्रबंधन रणनीतियाँ।",
@@ -111,10 +111,10 @@ const translations = {
     card3Title: "CLAT स्व-अध्ययन योजना और मॉक रणनीति",
     card3Body:
       "₹1L कोचिंग पैकेज के बिना तैयारी कैसे करें। संपादकीय पठन सूची, क्रिटिकल रीज़निंग संसाधन, और 90+ स्कोर बाधा पार करने के लिए मॉक का विश्लेषण कैसे करें।",
-    card4Title: "AILET बनाम CLAT — NLU दिल्ली प्रवेश",
+    card4Title: "AILET बनाम CLAT, NLU दिल्ली प्रवेश",
     card4Body:
       "NLU दिल्ली CLAT क्यों स्वीकार नहीं करता। AILET पैटर्न, कठिनाई स्तर, सीट मैट्रिक्स और तैयारी रणनीति की मानक CLAT परीक्षा से तुलना।",
-    card5Title: "अपने माता-पिता को मनाएँ — वास्तविक डेटा के साथ",
+    card5Title: "अपने माता-पिता को मनाएँ, वास्तविक डेटा के साथ",
     card5Body:
       "NLU कॉर्पोरेट प्लेसमेंट बहुत सुरक्षित हैं, लेकिन माता-पिता को आँकड़े चाहिए। शुरुआती वेतन पर बात करने के बिंदु, और आपत्तियों का जवाब कैसे दें, जानें।",
     badgeReady: "पढ़ने के लिए तैयार",

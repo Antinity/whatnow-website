@@ -17,7 +17,7 @@ export const SITE_URL = "https://whatnowindia.vercel.app";
  * description instead of inheriting a parent layout's generic card.
  *
  *   export const metadata = pageMeta({
- *     title: "IMU CET — Syllabus, Pattern & Reg Guidelines | WhatNow",
+ *     title: "IMU CET, Syllabus, Pattern & Reg Guidelines | WhatNow",
  *     description: "...",
  *     path: "/exams/imu-cet/what-it-is",
  *   });
@@ -88,7 +88,7 @@ export function guideJsonLd({
 
 /**
  * FAQPage JSON-LD for a page that visibly renders question/answer pairs (for
- * SEO rich results + GEO). Pass the REAL on-page Q&A text verbatim — schema
+ * SEO rich results + GEO). Pass the REAL on-page Q&A text verbatim, schema
  * must mirror what the reader sees. Render the result through <JsonLd>.
  *
  *   <JsonLd data={faqJsonLd({ faqs: [{ q: "...", a: "..." }] })} />

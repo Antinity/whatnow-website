@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Merchant Navy Salary, Ranks & Progression | WhatNow",
-  description: "Rank-by-rank pay in USD and INR, the certification ladder that gates every promotion, a realistic timeline to 4th Engineer, and the macro nobody mentions — flat wages, rising competition, a real shortage at the top.",
+  description: "Rank-by-rank pay in USD and INR, the certification ladder that gates every promotion, a realistic timeline to 4th Engineer, and the macro nobody mentions, flat wages, rising competition, a real shortage at the top.",
   path: "/careers/merchant-navy/salary-ranks",
 });
 
@@ -61,7 +61,7 @@ const PageHeader = ({
         {title}
       </h1>
       <div className="text-sm font-bold text-slate-400 dark:text-slate-400">
-        Figures reviewed June 2026 · Pay in USD; INR equivalents at ~₹85/$. Use as indicative bands — verify current rates with industry sources.
+        Figures reviewed June 2026 · Pay in USD; INR equivalents at ~₹85/$. Use as indicative bands, verify current rates with industry sources.
       </div>
     </div>
   </section>
@@ -99,7 +99,7 @@ const CadetQuote = ({ children }: { children: React.ReactNode }) => (
       {children}
     </blockquote>
     <figcaption className="mt-3 text-sm font-black text-orange-700 dark:text-orange-300 not-italic">
-      — Abhay Singh, Deck Cadet (currently serving)
+     , Abhay Singh, Deck Cadet (currently serving)
     </figcaption>
   </figure>
 );
@@ -126,16 +126,16 @@ export default function MerchantNavySalaryRanksPage() {
 
         <Section number="01" title="How the pay actually works">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
-            Four things to understand before the numbers. <strong>(1)</strong> Officers are paid in <strong>US dollars</strong>, per contract — so the rupee figure you see drifts up over the years mostly because the rupee weakens, not because the real wage rose. <strong>(2)</strong> Food and accommodation on board are free, so your salary is close to pure savings while you&apos;re sailing. <strong>(3)</strong> Leave between contracts is usually <strong>unpaid</strong> — your &apos;annual&apos; pay is really your contract months. <strong>(4)</strong> Pay varies with rank, <strong>ship type</strong> (tanker, LNG, chemical and offshore generally pay more than bulk/container), company, the vessel&apos;s <strong>flag state</strong>, the charterer, and route (international &gt; coastal) — so two officers of the same rank can earn very differently.
+            Four things to understand before the numbers. <strong>(1)</strong> Officers are paid in <strong>US dollars</strong>, per contract, so the rupee figure you see drifts up over the years mostly because the rupee weakens, not because the real wage rose. <strong>(2)</strong> Food and accommodation on board are free, so your salary is close to pure savings while you&apos;re sailing. <strong>(3)</strong> Leave between contracts is usually <strong>unpaid</strong>, your &apos;annual&apos; pay is really your contract months. <strong>(4)</strong> Pay varies with rank, <strong>ship type</strong> (tanker, LNG, chemical and offshore generally pay more than bulk/container), company, the vessel&apos;s <strong>flag state</strong>, the charterer, and route (international &gt; coastal), so two officers of the same rank can earn very differently.
           </p>
 
           <CadetQuote>
-            &ldquo;It is never fixed. It depends not only on rank but on the type of ship, the company, the registered country of the vessel, the charterer, and more. Same rank, different company — completely different salaries.&rdquo;
+            &ldquo;It is never fixed. It depends not only on rank but on the type of ship, the company, the registered country of the vessel, the charterer, and more. Same rank, different company, completely different salaries.&rdquo;
           </CadetQuote>
 
           <div className="bg-orange-50 dark:bg-orange-950/30 border-l-4 border-orange-500 p-6 rounded-r-xl">
             <p className="text-slate-800 dark:text-slate-300 leading-relaxed font-medium">
-              <strong className="font-black text-orange-700 dark:text-orange-300">&quot;Tax-free&quot; — with an asterisk.</strong> A seafarer&apos;s foreign earnings are tax-free in India <em>only</em> if you qualify as a Non-Resident — broadly, by spending more than <strong>182 days</strong> outside India in the financial year under the rules for seafarers. Fall short of the day-count and it becomes taxable, and the status has to be re-established every year. This is general information, not tax advice — check the current Income-Tax position for your year.
+              <strong className="font-black text-orange-700 dark:text-orange-300">&quot;Tax-free&quot;, with an asterisk.</strong> A seafarer&apos;s foreign earnings are tax-free in India <em>only</em> if you qualify as a Non-Resident, broadly, by spending more than <strong>182 days</strong> outside India in the financial year under the rules for seafarers. Fall short of the day-count and it becomes taxable, and the status has to be re-established every year. This is general information, not tax advice, check the current Income-Tax position for your year.
             </p>
           </div>
         </Section>
@@ -182,23 +182,23 @@ export default function MerchantNavySalaryRanksPage() {
           </p>
 
           <CadetQuote>
-            &ldquo;Different field, different rank — there are three departments: Deck, Engine, and Rating, each with its own ladder.&rdquo;
+            &ldquo;Different field, different rank, there are three departments: Deck, Engine, and Rating, each with its own ladder.&rdquo;
           </CadetQuote>
 
           <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8">
             <h3 className="font-black text-lg text-neutral-dark mb-2">The third ladder: Ratings</h3>
             <p className="text-slate-700 dark:text-slate-300 leading-relaxed font-medium mb-4">
-              The table above is the <em>officer</em> track. Ratings — the non-officer crew — run a separate, shorter ladder, broadly:
+              The table above is the <em>officer</em> track. Ratings, the non-officer crew, run a separate, shorter ladder, broadly:
             </p>
             <p className="text-neutral-dark font-black mb-4">
               GP Rating → Able Seaman / Oiler-Motorman → Bosun (deck) or No.&nbsp;1 Oiler &amp; Petty Officer (engine)
             </p>
             <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed font-medium">
-              Ratings earn less than officers at entry, but the route is cheaper and faster to reach — and it isn&apos;t a ceiling. The recognised crossover to officer rank is the{" "}
+              Ratings earn less than officers at entry, but the route is cheaper and faster to reach, and it isn&apos;t a ceiling. The recognised crossover to officer rank is the{" "}
               <strong className="text-slate-700 dark:text-slate-300">Near Coastal Voyage (NWKO)</strong> route: roughly 12 months of onboard sea service with an approved training record, then the DG Shipping NWKO examination for a Certificate of Competency (CoC) as a watchkeeping officer (
               <a href="https://mti.shipindia.com/courses/gp-rating-leading-to-2nd-mate-ncv/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">SCI MTI</a>
               ). On pay, the global reference point is the{" "}
-              <strong className="text-slate-700 dark:text-slate-300">ILO minimum for an Able Seafarer</strong> — <strong className="text-slate-700 dark:text-slate-300">US$690/month from 1 January 2026</strong> (rising to $704 in 2027 and $715 in 2028). An entry GP Rating typically starts below that and climbs toward and past it with experience and on better-paying ships (tanker, LNG, offshore); actual pay varies widely by vessel and company — confirm against your employer&apos;s collective agreement (
+              <strong className="text-slate-700 dark:text-slate-300">ILO minimum for an Able Seafarer</strong>, <strong className="text-slate-700 dark:text-slate-300">US$690/month from 1 January 2026</strong> (rising to $704 in 2027 and $715 in 2028). An entry GP Rating typically starts below that and climbs toward and past it with experience and on better-paying ships (tanker, LNG, offshore); actual pay varies widely by vessel and company, confirm against your employer&apos;s collective agreement (
               <a href="https://www.ilo.org/resource/news/subcommittee-wages-seafarers-reaches-agreement-increase-seafarer-minimum" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">ILO</a>
               ).
             </p>
@@ -207,7 +207,7 @@ export default function MerchantNavySalaryRanksPage() {
 
         <Section number="03" title="The certification ladder (this gates every promotion)">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-8 font-medium">
-            You do not get promoted by time served alone. Each step up requires a <strong>DG Shipping Certificate of Competency (CoC)</strong> — qualifying sea time, then written and oral exams, plus mandatory courses. This is the real spine of the career.
+            You do not get promoted by time served alone. Each step up requires a <strong>DG Shipping Certificate of Competency (CoC)</strong>, qualifying sea time, then written and oral exams, plus mandatory courses. This is the real spine of the career.
           </p>
 
           <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl mb-8">
@@ -221,19 +221,19 @@ export default function MerchantNavySalaryRanksPage() {
               </thead>
               <tbody>
                 <tr>
-                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>MEO Class IV</strong> — Fourth Engineer</td>
-                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>2nd Mate CoC</strong> — Third Officer</td>
+                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>MEO Class IV</strong>, Fourth Engineer</td>
+                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>2nd Mate CoC</strong>, Third Officer</td>
                   <td className="p-4 text-slate-600 dark:text-slate-400 font-medium border-b border-slate-100 dark:border-slate-800">~6 months engine-room watchkeeping (ships ≥750 kW) / structured deck sea time, + exams & courses. GME/B.Tech grads are exempt from Part A of MEO IV.</td>
                 </tr>
                 <tr>
-                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>MEO Class II</strong> — Second Engineer</td>
-                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>Mate (Chief Mate) CoC</strong> — Chief Officer</td>
+                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>MEO Class II</strong>, Second Engineer</td>
+                  <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800"><strong>Mate (Chief Mate) CoC</strong>, Chief Officer</td>
                   <td className="p-4 text-slate-600 dark:text-slate-400 font-medium border-b border-slate-100 dark:border-slate-800">~12 months as an engineer officer after Class IV (with enough propelling time on ships ≥750 kW); plus advanced courses, written & oral.</td>
                 </tr>
                 <tr>
-                  <td className="p-4 font-black text-slate-700 dark:text-slate-300"><strong>MEO Class I</strong> — Chief Engineer</td>
-                  <td className="p-4 font-black text-slate-700 dark:text-slate-300"><strong>Master CoC</strong> — Captain</td>
-                  <td className="p-4 text-slate-600 dark:text-slate-400 font-medium">~12 months as Second Engineer after Class II (ships ≥3000 kW), a ~2-month prep course, plus written & oral — heavy on ship management and maritime law.</td>
+                  <td className="p-4 font-black text-slate-700 dark:text-slate-300"><strong>MEO Class I</strong>, Chief Engineer</td>
+                  <td className="p-4 font-black text-slate-700 dark:text-slate-300"><strong>Master CoC</strong>, Captain</td>
+                  <td className="p-4 text-slate-600 dark:text-slate-400 font-medium">~12 months as Second Engineer after Class II (ships ≥3000 kW), a ~2-month prep course, plus written & oral, heavy on ship management and maritime law.</td>
                 </tr>
               </tbody>
             </table>
@@ -241,7 +241,7 @@ export default function MerchantNavySalaryRanksPage() {
 
           <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6">
             <p className="text-slate-700 dark:text-slate-300 font-medium leading-relaxed text-sm">
-              Before any of this you also need the foundational paperwork: an <strong>INDoS number</strong> (permanent seafarer ID), a <strong>CDC</strong> (Continuous Discharge Certificate — your service record), a passport, the DG medical, and the mandatory <strong>STCW basic safety courses</strong> (personal survival, fire-fighting, first aid, personal safety & social responsibility), with advanced courses layered on as you climb.
+              Before any of this you also need the foundational paperwork: an <strong>INDoS number</strong> (permanent seafarer ID), a <strong>CDC</strong> (Continuous Discharge Certificate, your service record), a passport, the DG medical, and the mandatory <strong>STCW basic safety courses</strong> (personal survival, fire-fighting, first aid, personal safety & social responsibility), with advanced courses layered on as you climb.
             </p>
           </div>
         </Section>
@@ -264,7 +264,7 @@ export default function MerchantNavySalaryRanksPage() {
                   {i + 1}
                 </span>
                 <span className="text-lg leading-relaxed">
-                  <strong>{step}</strong>{detail ? ` — ${detail}` : ""}
+                  <strong>{step}</strong>{detail ? `, ${detail}` : ""}
                 </span>
               </li>
             ))}
@@ -272,7 +272,7 @@ export default function MerchantNavySalaryRanksPage() {
 
           <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8 mb-4">
             <p className="text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
-              Net: roughly <strong>1.5–2 years</strong> from finishing the course to sailing as a 4th Engineer — and to <strong>Captain or Chief Engineer, about 10–15 years.</strong>
+              Net: roughly <strong>1.5–2 years</strong> from finishing the course to sailing as a 4th Engineer, and to <strong>Captain or Chief Engineer, about 10–15 years.</strong>
             </p>
           </div>
 
@@ -299,16 +299,16 @@ export default function MerchantNavySalaryRanksPage() {
           </div>
 
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
-            <strong>Wages have been broadly flat in dollar terms for around 15–20 years.</strong> The bigger rupee numbers Indians quote are largely the rupee weakening, not real raises. <strong>Competition is rising</strong> — India is the third-largest supplier of seafarers (after China and the Philippines), and newer South-East-Asian academies keep adding cheaper labour.
+            <strong>Wages have been broadly flat in dollar terms for around 15–20 years.</strong> The bigger rupee numbers Indians quote are largely the rupee weakening, not real raises. <strong>Competition is rising</strong>, India is the third-largest supplier of seafarers (after China and the Philippines), and newer South-East-Asian academies keep adding cheaper labour.
           </p>
           <p className="text-lg text-slate-600 leading-relaxed font-medium">
-            But it isn&apos;t all downside. The BIMCO/ICS workforce reports flag a genuine, structural <strong>shortage of officers at management level and on specialised ships</strong> — LNG, chemical and offshore in particular. Senior, well-certified officers with specialised-vessel experience stay in demand. And the energy transition (dual-fuel LNG, decarbonisation, more automation) is reshaping engine-room skills — meaning the way to future-proof this career is exactly that: stack certificates and get specialised-vessel time, rather than competing at the bottom.
+            But it isn&apos;t all downside. The BIMCO/ICS workforce reports flag a genuine, structural <strong>shortage of officers at management level and on specialised ships</strong>, LNG, chemical and offshore in particular. Senior, well-certified officers with specialised-vessel experience stay in demand. And the energy transition (dual-fuel LNG, decarbonisation, more automation) is reshaping engine-room skills, meaning the way to future-proof this career is exactly that: stack certificates and get specialised-vessel time, rather than competing at the bottom.
           </p>
         </Section>
 
         <Section number="06" title="Life after sailing (the real safety net)">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
-            The honest answer to &quot;what if I want off the ships?&quot; — and to your parents&apos; biggest fear — is that a sea career converts into a shore career, especially on the engine side.
+            The honest answer to &quot;what if I want off the ships?&quot;, and to your parents&apos; biggest fear, is that a sea career converts into a shore career, especially on the engine side.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
@@ -328,7 +328,7 @@ export default function MerchantNavySalaryRanksPage() {
             ))}
           </div>
           <p className="text-slate-600 dark:text-slate-400 font-medium mt-6 leading-relaxed">
-            Many officers sail to senior rank, bank the savings, and move ashore around 40–45. That option is the reason the engine side&apos;s broader skillset is worth weighing at the very start — see{" "}
+            Many officers sail to senior rank, bank the savings, and move ashore around 40–45. That option is the reason the engine side&apos;s broader skillset is worth weighing at the very start, see{" "}
             <Link href="/careers/merchant-navy/entry-routes" className="text-orange-600 hover:underline font-bold">Entry Routes →</Link>.
           </p>
         </Section>
@@ -339,7 +339,7 @@ export default function MerchantNavySalaryRanksPage() {
           </p>
           <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6">
             <p className="text-slate-700 dark:text-slate-300 font-medium leading-relaxed text-sm">
-              The realities are unchanged: the same medical gate (including eyesight), shipboard facilities that are improving but still uneven, and being one of very few women among a crew of 20–25 for months. Figures vary by source and definition — reviewed Jun 2026. See official MoPSW / DG Shipping releases for the latest numbers.
+              The realities are unchanged: the same medical gate (including eyesight), shipboard facilities that are improving but still uneven, and being one of very few women among a crew of 20–25 for months. Figures vary by source and definition, reviewed Jun 2026. See official MoPSW / DG Shipping releases for the latest numbers.
             </p>
           </div>
 
@@ -348,7 +348,7 @@ export default function MerchantNavySalaryRanksPage() {
               The &quot;crore by 30&quot; lie
             </div>
             <p className="leading-relaxed font-medium text-slate-200">
-              <strong className="text-white">The viral &quot;earn crores in your twenties&quot; pitch quietly ignores unpaid leave, flat real wages, taxability if you don&apos;t clear the NRI day-count, and a promotion timeline that slips.</strong>{" "}The money is genuinely good for your age — but it&apos;s a disciplined-savings career with a real human cost, not a get-rich shortcut.
+              <strong className="text-white">The viral &quot;earn crores in your twenties&quot; pitch quietly ignores unpaid leave, flat real wages, taxability if you don&apos;t clear the NRI day-count, and a promotion timeline that slips.</strong>{" "}The money is genuinely good for your age, but it&apos;s a disciplined-savings career with a real human cost, not a get-rich shortcut.
             </p>
           </div>
         </Section>

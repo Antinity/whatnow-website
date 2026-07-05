@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbJee: "JEE Paper 3",
     crumbHere: "Convince Parents",
-    headerTitle: "JEE Paper 3 — Talking to Your Parents",
+    headerTitle: "JEE Paper 3, Talking to Your Parents",
     sectionLabel: "Section",
     s1Title: "Objection 1: 'What is B.Planning? Is it a sub-degree or a real career?'",
     s1Body:
@@ -51,7 +51,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbJee: "JEE पेपर 3",
     crumbHere: "माता-पिता को मनाएँ",
-    headerTitle: "JEE पेपर 3 — अपने माता-पिता से बात करना",
+    headerTitle: "JEE पेपर 3, अपने माता-पिता से बात करना",
     sectionLabel: "खंड",
     s1Title: "आपत्ति 1: 'B.Planning क्या है? क्या यह कोई उप-डिग्री है या असली करियर?'",
     s1Body:

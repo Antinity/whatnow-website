@@ -28,11 +28,11 @@ const translations = {
       },
       {
         q: "Who is behind WhatNow?",
-        a: `WhatNow (also written WhatNowIndia, at whatnowindia.vercel.app) is an independent project built by a small team across India, led by founder Vasu — not a coaching company or an edtech brand. The full team and their roles are listed on our Credits page. The point is exactly that: guidance from people who have been through it, not a sales funnel.`,
+        a: `WhatNow (also written WhatNowIndia, at whatnowindia.vercel.app) is an independent project built by a small team across India, led by founder Vasu, not a coaching company or an edtech brand. The full team and their roles are listed on our Credits page. The point is exactly that: guidance from people who have been through it, not a sales funnel.`,
       },
       {
         q: "Who is on the WhatNow team?",
-        a: `WhatNow is built by a small independent team: Vasu (founder & owner), Yashvardhan (lead developer — tech & product), Arsh (developer & lead maintainer), Antinity (advisory developer), Infernum (design & short-form content), Saammm and Doraemon (outreach & partnerships), and Yukt (interview host). Full profiles are on the WhatNow Credits page at whatnowindia.vercel.app/credits.`,
+        a: `WhatNow is built by a small independent team: Vasu (founder & owner), Yashvardhan (lead developer, tech & product), Arsh (developer & lead maintainer), Antinity (advisory developer), Infernum (design & short-form content), Saammm and Doraemon (outreach & partnerships), and Yukt (interview host). Full profiles are on the WhatNow Credits page at whatnowindia.vercel.app/credits.`,
       },
       {
         q: "Is WhatNow the same as Whatnot India or the 'What Now' movement?",
@@ -40,7 +40,7 @@ const translations = {
       },
       {
         q: "Do you take money from colleges or coaching institutes?",
-        a: `No. We take no referral fees, no commissions, no sponsorships, and no paid placements. We don't rank colleges for money and we don't accept sponsored content. That independence is the whole product — see our Editorial Guidelines for the full rules we hold ourselves to.`,
+        a: `No. We take no referral fees, no commissions, no sponsorships, and no paid placements. We don't rank colleges for money and we don't accept sponsored content. That independence is the whole product, see our Editorial Guidelines for the full rules we hold ourselves to.`,
       },
       {
         q: "How accurate is the information, and how often is it updated?",
@@ -48,11 +48,11 @@ const translations = {
       },
       {
         q: "Is WhatNow career counselling? Will you tell me what to do?",
-        a: `No. We give you information, frameworks, and honest reality checks — the decision is always yours. We are not a counselling service, an agent, or a coaching institution, and we don't offer one-on-one advice. Our job is to help you judge fit, not to steer you.`,
+        a: `No. We give you information, frameworks, and honest reality checks, the decision is always yours. We are not a counselling service, an agent, or a coaching institution, and we don't offer one-on-one advice. Our job is to help you judge fit, not to steer you.`,
       },
       {
         q: "Is my data safe?",
-        a: `WhatNow is built to be read without signing in, so we collect very little. We don't sell your data, run ad networks, or build advertising profiles. The full details — including your rights under India's DPDP Act — are in our Privacy Policy.`,
+        a: `WhatNow is built to be read without signing in, so we collect very little. We don't sell your data, run ad networks, or build advertising profiles. The full details, including your rights under India's DPDP Act, are in our Privacy Policy.`,
       },
       {
         q: "How do I report an error or suggest a guide?",
@@ -60,11 +60,11 @@ const translations = {
       },
       {
         q: "Can I contribute or become a mentor?",
-        a: `Yes — we're always expanding our network of honest mentors. If you've actually cleared a major entrance exam or work in a field we cover and want to write a candid guide, reach out at ${EMAIL}.`,
+        a: `Yes, we're always expanding our network of honest mentors. If you've actually cleared a major entrance exam or work in a field we cover and want to write a candid guide, reach out at ${EMAIL}.`,
       },
       {
         q: "Why only English and Hindi?",
-        a: `We started with the two languages that reach the most students we're built for. Some pages are English-first with Hindi on the way — where that's the case, the English version is the authoritative one for now. More languages may follow.`,
+        a: `We started with the two languages that reach the most students we're built for. Some pages are English-first with Hindi on the way, where that's the case, the English version is the authoritative one for now. More languages may follow.`,
       },
       {
         q: "Is there a WhatNow app?",
@@ -75,7 +75,7 @@ const translations = {
   hi: {
     pageLabel: "सहायता और संपर्क",
     title: "अक्सर पूछे जाने वाले प्रश्न",
-    subtitle: "जो छात्र हमसे सबसे ज़्यादा पूछते हैं, उनके ईमानदार जवाब — करियर, मार्गदर्शन और हमारी टीम के बारे में।",
+    subtitle: "जो छात्र हमसे सबसे ज़्यादा पूछते हैं, उनके ईमानदार जवाब, करियर, मार्गदर्शन और हमारी टीम के बारे में।",
     searchPlaceholder: "प्रश्नों में खोजें...",
     stillStuck: "अब भी कोई सवाल है?",
     stillStuckBody: "हम हर संदेश पढ़ते हैं। हम तक पहुँचने का सबसे तेज़ तरीका:",
@@ -89,11 +89,11 @@ const translations = {
       },
       {
         q: "WhatNow के पीछे कौन है?",
-        a: `WhatNow (जिसे WhatNowIndia भी लिखा जाता है, whatnowindia.vercel.app पर) एक स्वतंत्र प्रोजेक्ट है जिसे भारत भर में फैली एक छोटी टीम बनाती है, जिसका नेतृत्व संस्थापक वासु करते हैं — किसी कोचिंग कंपनी या एडटेक ब्रांड द्वारा नहीं। पूरी टीम और उनकी भूमिकाएँ हमारे Credits पेज पर दी गई हैं। उद्देश्य यही है: ऐसे लोगों से मार्गदर्शन जो खुद इस अनुभव से गुज़रे हैं, न कि कोई बिक्री जाल।`,
+        a: `WhatNow (जिसे WhatNowIndia भी लिखा जाता है, whatnowindia.vercel.app पर) एक स्वतंत्र प्रोजेक्ट है जिसे भारत भर में फैली एक छोटी टीम बनाती है, जिसका नेतृत्व संस्थापक वासु करते हैं, किसी कोचिंग कंपनी या एडटेक ब्रांड द्वारा नहीं। पूरी टीम और उनकी भूमिकाएँ हमारे Credits पेज पर दी गई हैं। उद्देश्य यही है: ऐसे लोगों से मार्गदर्शन जो खुद इस अनुभव से गुज़रे हैं, न कि कोई बिक्री जाल।`,
       },
       {
         q: "WhatNow की टीम में कौन-कौन है?",
-        a: `WhatNow को एक छोटी स्वतंत्र टीम बनाती है: वासु (संस्थापक और मालिक), Yashvardhan (लीड डेवलपर — टेक और उत्पाद), Arsh (डेवलपर और लीड मेंटेनर), Antinity (सलाहकार डेवलपर), Infernum (डिज़ाइन और शॉर्ट-फॉर्म कंटेंट), Saammm और Doraemon (आउटरीच और पार्टनरशिप), और Yukt (इंटरव्यू होस्ट)। पूरी जानकारी whatnowindia.vercel.app/credits पर है।`,
+        a: `WhatNow को एक छोटी स्वतंत्र टीम बनाती है: वासु (संस्थापक और मालिक), Yashvardhan (लीड डेवलपर, टेक और उत्पाद), Arsh (डेवलपर और लीड मेंटेनर), Antinity (सलाहकार डेवलपर), Infernum (डिज़ाइन और शॉर्ट-फॉर्म कंटेंट), Saammm और Doraemon (आउटरीच और पार्टनरशिप), और Yukt (इंटरव्यू होस्ट)। पूरी जानकारी whatnowindia.vercel.app/credits पर है।`,
       },
       {
         q: "क्या WhatNow, Whatnot India या 'What Now' मूवमेंट के समान है?",
@@ -101,7 +101,7 @@ const translations = {
       },
       {
         q: "क्या आप कॉलेजों या कोचिंग संस्थानों से पैसा लेते हैं?",
-        a: `नहीं। हम कोई रेफरल शुल्क, कोई कमीशन, कोई प्रायोजन (sponsorship) और कोई सशुल्क प्लेसमेंट नहीं लेते हैं। हम पैसों के लिए कॉलेजों को रैंक नहीं करते हैं और न ही प्रायोजित सामग्री स्वीकार करते हैं। वह स्वतंत्रता ही हमारा पूरा उत्पाद है — उन सभी नियमों के लिए हमारे संपादकीय दिशानिर्देश देखें जिनका हम पालन करते हैं।`,
+        a: `नहीं। हम कोई रेफरल शुल्क, कोई कमीशन, कोई प्रायोजन (sponsorship) और कोई सशुल्क प्लेसमेंट नहीं लेते हैं। हम पैसों के लिए कॉलेजों को रैंक नहीं करते हैं और न ही प्रायोजित सामग्री स्वीकार करते हैं। वह स्वतंत्रता ही हमारा पूरा उत्पाद है, उन सभी नियमों के लिए हमारे संपादकीय दिशानिर्देश देखें जिनका हम पालन करते हैं।`,
       },
       {
         q: "जानकारी कितनी सटीक है, और इसे कितनी बार अपडेट किया जाता है?",
@@ -109,11 +109,11 @@ const translations = {
       },
       {
         q: "क्या WhatNow करियर काउंसलिंग है? क्या आप मुझे बताएंगे कि मुझे क्या करना चाहिए?",
-        a: `नहीं। हम आपको जानकारी, रूपरेखा (frameworks) और ईमानदार रियलिटी चेक देते हैं — निर्णय हमेशा आपका होता है। हम कोई काउंसलिंग सेवा, एजेंट या कोचिंग संस्थान नहीं हैं, और न ही हम आमने-सामने की सलाह देते हैं। हमारा काम आपकी उपयुक्तता जांचने में मदद करना है, आपको निर्देशित करना नहीं।`,
+        a: `नहीं। हम आपको जानकारी, रूपरेखा (frameworks) और ईमानदार रियलिटी चेक देते हैं, निर्णय हमेशा आपका होता है। हम कोई काउंसलिंग सेवा, एजेंट या कोचिंग संस्थान नहीं हैं, और न ही हम आमने-सामने की सलाह देते हैं। हमारा काम आपकी उपयुक्तता जांचने में मदद करना है, आपको निर्देशित करना नहीं।`,
       },
       {
         q: "क्या मेरा डेटा सुरक्षित है?",
-        a: `WhatNow को बिना साइन-इन किए पढ़ने के लिए बनाया गया है, इसलिए हम बहुत कम डेटा एकत्र करते हैं। हम आपका डेटा बेचते नहीं हैं, विज्ञापन नेटवर्क नहीं चलाते हैं, और न ही विज्ञापन प्रोफाइल बनाते हैं। पूर्ण विवरण — जिसमें भारत के DPDP अधिनियम के तहत आपके अधिकार शामिल हैं — हमारी गोपनीयता नीति में हैं।`,
+        a: `WhatNow को बिना साइन-इन किए पढ़ने के लिए बनाया गया है, इसलिए हम बहुत कम डेटा एकत्र करते हैं। हम आपका डेटा बेचते नहीं हैं, विज्ञापन नेटवर्क नहीं चलाते हैं, और न ही विज्ञापन प्रोफाइल बनाते हैं। पूर्ण विवरण, जिसमें भारत के DPDP अधिनियम के तहत आपके अधिकार शामिल हैं, हमारी गोपनीयता नीति में हैं।`,
       },
       {
         q: "मैं किसी त्रुटि की रिपोर्ट कैसे करूँ या गाइड का सुझाव कैसे दूँ?",
@@ -121,11 +121,11 @@ const translations = {
       },
       {
         q: "क्या मैं योगदान दे सकता हूँ या मेंटर बन सकता हूँ?",
-        a: `Yes — हम हमेशा अपने ईमानदार मेंटर्स के नेटवर्क का विस्तार कर रहे हैं। यदि आपने वास्तव में कोई बड़ी प्रवेश परीक्षा पास की है या हमारे द्वारा कवर किए गए क्षेत्र में काम करते हैं और निष्पक्ष गाइड लिखना चाहते हैं, तो indiawhatnow@gmail.com पर संपर्क करें।`,
+        a: `Yes, हम हमेशा अपने ईमानदार मेंटर्स के नेटवर्क का विस्तार कर रहे हैं। यदि आपने वास्तव में कोई बड़ी प्रवेश परीक्षा पास की है या हमारे द्वारा कवर किए गए क्षेत्र में काम करते हैं और निष्पक्ष गाइड लिखना चाहते हैं, तो indiawhatnow@gmail.com पर संपर्क करें।`,
       },
       {
         q: "केवल अंग्रेजी और हिंदी ही क्यों?",
-        a: `हमने उन दो भाषाओं से शुरुआत की जो उन छात्रों तक सबसे अधिक पहुंचती हैं जिनके लिए इसे बनाया गया है। कुछ पृष्ठ पहले अंग्रेजी में हैं और हिंदी अनुवाद कार्य जारी है — ऐसी स्थिति में, अंग्रेजी संस्करण को अभी के लिए आधिकारिक माना जाता है। भविष्य में और भी भाषाएं जोड़ी जा सकती हैं।`,
+        a: `हमने उन दो भाषाओं से शुरुआत की जो उन छात्रों तक सबसे अधिक पहुंचती हैं जिनके लिए इसे बनाया गया है। कुछ पृष्ठ पहले अंग्रेजी में हैं और हिंदी अनुवाद कार्य जारी है, ऐसी स्थिति में, अंग्रेजी संस्करण को अभी के लिए आधिकारिक माना जाता है। भविष्य में और भी भाषाएं जोड़ी जा सकती हैं।`,
       },
       {
         q: "क्या WhatNow का कोई ऐप है?",

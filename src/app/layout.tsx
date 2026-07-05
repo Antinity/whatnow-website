@@ -25,7 +25,7 @@ const mukta = Mukta({
   weight: ["300", "400", "500", "600", "700", "800"],
 });
 
-// Display face for English headings — a characterful editorial grotesk, a
+// Display face for English headings, a characterful editorial grotesk, a
 // deliberate pairing against Geist body (not a default). Devanagari headings
 // stay on Mukta via the lang-hi override in globals.css.
 const bricolage = Bricolage_Grotesque({
@@ -36,13 +36,13 @@ const bricolage = Bricolage_Grotesque({
 
 const SITE_URL = "https://whatnowindia.vercel.app";
 const SITE_DESCRIPTION =
-  "Honest guides to every course, career, and entrance exam — from people who don't earn a cut when you choose.";
+  "Honest guides to every course, career, and entrance exam, from people who don't earn a cut when you choose.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     template: "%s | WhatNow",
-    default: "WhatNow — Honest career & exam guidance for India",
+    default: "WhatNow, Honest career & exam guidance for India",
   },
   description: SITE_DESCRIPTION,
   applicationName: "WhatNow",
@@ -57,14 +57,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "WhatNow",
-    title: "WhatNow — Honest career & exam guidance for India",
+    title: "WhatNow, Honest career & exam guidance for India",
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "WhatNow — Honest career & exam guidance for India",
+    title: "WhatNow, Honest career & exam guidance for India",
     description: SITE_DESCRIPTION,
   },
 };
@@ -98,7 +98,7 @@ const orgJsonLd = {
   },
   member: [
     { "@type": "Person", name: "Vasu", jobTitle: "Founder & owner", sameAs: "https://github.com/VasuCoded" },
-    { "@type": "Person", name: "Yashvardhan", jobTitle: "Lead developer — tech & product", sameAs: "https://github.com/Yashvardhan4646" },
+    { "@type": "Person", name: "Yashvardhan", jobTitle: "Lead developer, tech & product", sameAs: "https://github.com/Yashvardhan4646" },
     { "@type": "Person", name: "Arsh", jobTitle: "Developer & lead maintainer", sameAs: "https://github.com/arshnah" },
     { "@type": "Person", name: "Antinity", jobTitle: "Advisory developer", sameAs: "https://github.com/antinity" },
     { "@type": "Person", name: "Infernum", jobTitle: "Design & short-form content" },

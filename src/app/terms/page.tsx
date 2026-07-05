@@ -27,7 +27,7 @@ const translations = {
       "These terms govern your use of WhatNow at whatnowindia.vercel.app, operated by Vasu, Hyderabad, Telangana, India. By using the site you agree to them. If you don't agree, please don't use the site.",
     sections: {
       whatWhatNowIs: {
-        heading: "What WhatNow Is — and Isn't",
+        heading: "What WhatNow Is, and Isn't",
         body: `WhatNow provides free, independent, informational and editorial content about careers, exams, and study paths in India. It is not professional, career, legal, financial, medical, or admissions advice, and we are not a coaching institution, an agent, or a counselling service.
 
 We give you information and frameworks; the decisions are yours.`,
@@ -36,7 +36,7 @@ We give you information and frameworks; the decisions are yours.`,
         heading: "No Guarantees",
         body: `We research carefully, but we do not guarantee that everything is accurate, complete, or current. Exam patterns, eligibility rules, cut-offs, fees, and seat numbers change, and official bodies are the source of truth.
 
-Always verify anything that affects a real decision against the relevant official source — the exam authority, the institution, or the government notification — before acting on it. We are not liable for decisions you make based on our content.`,
+Always verify anything that affects a real decision against the relevant official source, the exam authority, the institution, or the government notification, before acting on it. We are not liable for decisions you make based on our content.`,
       },
       acceptableUse: {
         heading: "Acceptable Use",
@@ -48,7 +48,7 @@ You may share links freely.`,
         heading: "Intellectual Property",
         body: `Unless stated otherwise, the content on WhatNow is owned by Vasu or used with permission, and is provided for your personal, non-commercial use.
 
-Trademarks and logos referenced — exam names, institution names — belong to their respective owners and are used for identification only.`,
+Trademarks and logos referenced, exam names, institution names, belong to their respective owners and are used for identification only.`,
       },
       community: {
         heading: "Community and Third-Party Platforms",
@@ -87,7 +87,7 @@ To the maximum extent permitted by applicable law, Vasu will not be liable for a
     title: "सेवा की शर्तें",
     lastUpdated: "अंतिम अपडेट: 17 जून 2026",
     pendingNotice:
-      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है — अंग्रेज़ी संस्करण आधिकारिक है।",
+      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है, अंग्रेज़ी संस्करण आधिकारिक है।",
     toc: [
       { id: "what-whatnow-is", label: "WhatNow क्या है" },
       { id: "no-guarantees", label: "कोई गारंटी नहीं" },

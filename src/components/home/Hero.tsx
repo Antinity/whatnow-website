@@ -13,7 +13,7 @@ const translations = {
   en: {
     title1: "Boards are over.",
     title2: "Now what?",
-    subtitle: "Honest guides to every course, career, and entrance exam — from people who don't earn a cut when you choose.",
+    subtitle: "Honest guides to every course, career, and entrance exam, from people who don't earn a cut when you choose.",
     explore: "Find Your Path",
     browse: "Browse Careers",
     alt: "Line illustration of a student weighing different career paths",
@@ -21,7 +21,7 @@ const translations = {
   hi: {
     title1: "बोर्ड खत्म हो गए।",
     title2: "अब आगे क्या?",
-    subtitle: "हर कोर्स, करियर और प्रवेश परीक्षा के लिए ईमानदार मार्गदर्शन — उन लोगों से जिन्हें आपके चुनाव पर कोई कमीशन नहीं मिलता।",
+    subtitle: "हर कोर्स, करियर और प्रवेश परीक्षा के लिए ईमानदार मार्गदर्शन, उन लोगों से जिन्हें आपके चुनाव पर कोई कमीशन नहीं मिलता।",
     explore: "अपना रास्ता खोजें",
     browse: "करियर खोजें",
     alt: "अलग-अलग करियर विकल्पों पर विचार करते छात्र का चित्रण",

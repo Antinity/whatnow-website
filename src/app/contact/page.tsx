@@ -12,7 +12,7 @@ const translations = {
     pageLabel: "Company",
     title: "Contact",
     subtitle:
-      "WhatNow is a small, independent project. Email is the surest way to reach us — we read everything that comes in.",
+      "WhatNow is a small, independent project. Email is the surest way to reach us, we read everything that comes in.",
     pendingNotice: null as string | null,
     methodsHeading: "Ways to reach us",
     expectHeading: "What to expect",
@@ -20,7 +20,7 @@ const translations = {
       "We're one person, not a support desk, so give us a few days to reply.",
       "Email is best for corrections, contributions, partnership or advisor enquiries, and anything about your data.",
       "For quick questions and chatting with other students, the community Discord is faster.",
-      "We're not a counselling service or an agent — we don't give one-on-one career advice. Many common questions are answered on our FAQ.",
+      "We're not a counselling service or an agent, we don't give one-on-one career advice. Many common questions are answered on our FAQ.",
     ],
     privacyNote:
       "For privacy requests or to raise a grievance under the DPDP Act, our Grievance Officer is reachable via the Privacy Policy.",
@@ -30,9 +30,9 @@ const translations = {
     pageLabel: "कंपनी",
     title: "संपर्क करें",
     subtitle:
-      "WhatNow एक छोटा, स्वतंत्र प्रोजेक्ट है। हम तक पहुँचने का सबसे पक्का तरीका ईमेल है — हम हर संदेश पढ़ते हैं।",
+      "WhatNow एक छोटा, स्वतंत्र प्रोजेक्ट है। हम तक पहुँचने का सबसे पक्का तरीका ईमेल है, हम हर संदेश पढ़ते हैं।",
     pendingNotice:
-      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है — अंग्रेज़ी संस्करण आधिकारिक है।",
+      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है, अंग्रेज़ी संस्करण आधिकारिक है।",
     methodsHeading: "हम तक पहुँचने के तरीके",
     expectHeading: "क्या उम्मीद करें",
     expect: null,

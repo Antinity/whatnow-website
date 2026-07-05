@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbNift: "NIFT",
     crumbHere: "Fees & Scholarships",
-    headerTitle: "NIFT — Fees, Scholarships & ROI",
+    headerTitle: "NIFT, Fees, Scholarships & ROI",
     sectionLabel: "Section",
     s1Title: "What does NIFT actually cost?",
     s1Body:
@@ -59,7 +59,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbNift: "NIFT",
     crumbHere: "फ़ीस और स्कॉलरशिप",
-    headerTitle: "NIFT — फ़ीस, स्कॉलरशिप और ROI",
+    headerTitle: "NIFT, फ़ीस, स्कॉलरशिप और ROI",
     sectionLabel: "खंड",
     s1Title: "NIFT पर असल में कितना खर्च आता है?",
     s1Body:

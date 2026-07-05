@@ -26,8 +26,8 @@ const teamData = [
   { 
     id: "yawwsh",
     name: "Yashvardhan",
-    roleEn: "Lead developer — tech & product", 
-    roleHi: "लीड डेवलपर — टेक और उत्पाद", 
+    roleEn: "Lead developer, tech & product", 
+    roleHi: "लीड डेवलपर, टेक और उत्पाद", 
     url: "https://github.com/Yashvardhan4646",
   },
   { 
@@ -118,24 +118,24 @@ const builtWithData = [
 const typefacesData = [
   {
     name: "Geist",
-    byEn: "Vercel — body text",
-    byHi: "वर्सेल — बॉडी टेक्स्ट",
+    byEn: "Vercel, body text",
+    byHi: "वर्सेल, बॉडी टेक्स्ट",
     url: "https://vercel.com/font",
     fontClass: "font-sans",
     previewText: "Aa Bb Cc Dd Ee Ff 123",
   },
   {
     name: "Bricolage Grotesque",
-    byEn: "Mathieu Triay — headings",
-    byHi: "मैथ्यू ट्रियाए — हेडिंग्स",
+    byEn: "Mathieu Triay, headings",
+    byHi: "मैथ्यू ट्रियाए, हेडिंग्स",
     url: "https://fonts.google.com/specimen/Bricolage+Grotesque",
     fontClass: "font-heading",
     previewText: "Bricolage 0123 &!?",
   },
   {
     name: "Mukta",
-    byEn: "Ek Type — Devanagari (Hindi)",
-    byHi: "एक टाइप — देवनागरी (हिंदी)",
+    byEn: "Ek Type, Devanagari (Hindi)",
+    byHi: "एक टाइप, देवनागरी (हिंदी)",
     url: "https://fonts.google.com/specimen/Mukta",
     fontClass: "font-mukta",
     previewText: "मुक्ता देवनागरी अ आ इ ई",
@@ -164,7 +164,7 @@ const translations = {
     pageLabel: "Colophon",
     title: "Credits & Colophon",
     subtitle:
-      "WhatNow is a small, independent project. Here is who builds it — and the open-source architecture it stands on.",
+      "WhatNow is a small, independent project. Here is who builds it, and the open-source architecture it stands on.",
     teamTitle: "The Team",
     teamSubtitle: "Swipe, drag, or click the cards to meet the members building WhatNow. Vasu leads the project, supported by a dedicated technical and creative team.",
     builtWithTitle: "Built With",
@@ -177,7 +177,7 @@ const translations = {
     pageLabel: "कोलोफ़ोन",
     title: "श्रेय और कोलोफ़ोन",
     subtitle:
-      "WhatNow एक छोटा, स्वतंत्र प्रोजेक्ट है। यहाँ बताया गया है कि इसे कौन बनाता है — और यह किस ओपन-सोर्स आर्किटेक्चर पर आधारित है।",
+      "WhatNow एक छोटा, स्वतंत्र प्रोजेक्ट है। यहाँ बताया गया है कि इसे कौन बनाता है, और यह किस ओपन-सोर्स आर्किटेक्चर पर आधारित है।",
     teamTitle: "हमारी टीम",
     teamSubtitle: "WhatNow बनाने वाले सदस्यों से मिलने के लिए कार्डों को स्वाइप करें या क्लिक करें। वासु परियोजना का नेतृत्व करते हैं, जो एक समर्पित तकनीकी और रचनात्मक टीम द्वारा समर्थित है।",
     builtWithTitle: "इनके द्वारा निर्मित",
@@ -565,7 +565,7 @@ export default function CreditsPage() {
               <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed font-medium">
                 {language === "hi" ? (
                   <>
-                    हमारे गाइड उन छात्रों और पेशेवरों के प्रत्यक्ष अनुभवों पर आधारित हैं जिन्होंने वास्तव में इन रास्तों को तय किया है — यह हमारा संपादकीय नेटवर्क है। यदि आपने कोई बड़ी प्रवेश परीक्षा उत्तीर्ण की है या किसी ऐसे क्षेत्र में काम करते हैं जिसे हम कवर करते हैं और एक निष्पक्ष गाइड का योगदान करना चाहते हैं, तो हमें{" "}
+                    हमारे गाइड उन छात्रों और पेशेवरों के प्रत्यक्ष अनुभवों पर आधारित हैं जिन्होंने वास्तव में इन रास्तों को तय किया है, यह हमारा संपादकीय नेटवर्क है। यदि आपने कोई बड़ी प्रवेश परीक्षा उत्तीर्ण की है या किसी ऐसे क्षेत्र में काम करते हैं जिसे हम कवर करते हैं और एक निष्पक्ष गाइड का योगदान करना चाहते हैं, तो हमें{" "}
                     <a href={`mailto:${EMAIL}`} className="text-[#5563ED] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
                       {EMAIL}
                     </a>{" "}
@@ -578,7 +578,7 @@ export default function CreditsPage() {
                 ) : (
                   <>
                     The guides draw on first-hand accounts from students and professionals who have actually
-                    walked these paths — our editorial network. If you have cleared a major entrance exam or
+                    walked these paths, our editorial network. If you have cleared a major entrance exam or
                     work in a field we cover and want to contribute a candid guide, write to{" "}
                     <a href={`mailto:${EMAIL}`} className="text-[#5563ED] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
                       {EMAIL}

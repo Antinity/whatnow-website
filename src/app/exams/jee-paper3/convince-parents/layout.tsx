@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd, faqJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "JEE Main Paper 3 — Convince Parents | WhatNow",
+  title: "JEE Main Paper 3, Convince Parents | WhatNow",
   description:
     "Equipping students with real-world urban planning placement statistics, career stability metrics, and logical talking points to align parents on B.Plan decisions.",
   path: "/exams/jee-paper3/convince-parents",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "JEE Main Paper 3 — Convince Parents | WhatNow",
+          title: "JEE Main Paper 3, Convince Parents | WhatNow",
           description:
             "Equipping students with real-world urban planning placement statistics, career stability metrics, and logical talking points to align parents on B.Plan decisions.",
           path: "/exams/jee-paper3/convince-parents",

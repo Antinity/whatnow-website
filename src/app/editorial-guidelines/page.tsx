@@ -30,28 +30,28 @@ WhatNow is free, and it stays free.`,
       },
       noAgenda: {
         heading: "No Agenda",
-        body: `We are not pushing IIT, IIM, or any single track. Our job is to help you judge fit — what a path actually demands and what it's like to live — not to steer you toward whatever is prestigious or profitable for us.
+        body: `We are not pushing IIT, IIM, or any single track. Our job is to help you judge fit, what a path actually demands and what it's like to live, not to steer you toward whatever is prestigious or profitable for us.
 
 We do not dictate choices. Career paths are deeply personal, and the final call is always yours.`,
       },
       research: {
         heading: "How We Research",
-        body: `Our guides are built from primary sources — official notifications and exam authorities — and from first-hand accounts of people who have actually completed the exam or worked in the field.
+        body: `Our guides are built from primary sources, official notifications and exam authorities, and from first-hand accounts of people who have actually completed the exam or worked in the field.
 
-Where we state a fact (a cut-off, a fee, a seat count), it should be traceable to an official source, and we link to it so you can verify. Official sources always override us — we say so on every guide that matters.`,
+Where we state a fact (a cut-off, a fee, a seat count), it should be traceable to an official source, and we link to it so you can verify. Official sources always override us, we say so on every guide that matters.`,
       },
       accuracy: {
         heading: "Accuracy and Corrections",
         body: `We try hard to be right, and we will be wrong sometimes. Eligibility rules and exam patterns change. If you spot an error, tell us at indiawhatnow@gmail.com and we will fix it.
 
-Material corrections are noted on the affected page so readers who bookmarked an older version know something changed. Official sources always override us — we say so on every guide that matters.`,
+Material corrections are noted on the affected page so readers who bookmarked an older version know something changed. Official sources always override us, we say so on every guide that matters.`,
       },
       whatWeDontDo: {
         heading: "What We Don't Do",
         items: [
           "We don't publish coaching shortcuts or sell mock tests.",
           "We don't rank colleges for money.",
-          "We don't make your decision for you — we outline paths and let you choose.",
+          "We don't make your decision for you, we outline paths and let you choose.",
           "We don't accept sponsored content or editorial placement fees.",
           "We don't hide eligibility or cost information that might discourage you from a path. Complete information is the point.",
         ],
@@ -64,7 +64,7 @@ Material corrections are noted on the affected page so readers who bookmarked an
         heading: "Feedback and Contributions",
         body: `Suggestions, corrections, and contributor or advisor enquiries are welcome at indiawhatnow@gmail.com or our community Discord.
 
-If you have successfully cleared a major entrance exam and want to contribute a candid guide, reach out — we are always expanding our network of honest mentors.`,
+If you have successfully cleared a major entrance exam and want to contribute a candid guide, reach out, we are always expanding our network of honest mentors.`,
       },
     },
   },
@@ -73,7 +73,7 @@ If you have successfully cleared a major entrance exam and want to contribute a 
     title: "संपादकीय दिशानिर्देश",
     lastUpdated: "अंतिम अपडेट: 17 जून 2026",
     pendingNotice:
-      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है — अंग्रेज़ी संस्करण आधिकारिक है।",
+      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है, अंग्रेज़ी संस्करण आधिकारिक है।",
     toc: [
       { id: "independence", label: "स्वतंत्रता" },
       { id: "no-agenda", label: "कोई एजेंडा नहीं" },

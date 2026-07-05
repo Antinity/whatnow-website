@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbNift: "NIFT",
     crumbHere: "Resources & Prep",
-    headerTitle: "NIFT — Prep Roadmap & Resources",
+    headerTitle: "NIFT, Prep Roadmap & Resources",
     sectionLabel: "Section",
     s1Title: "Syllabus Breakdown: CAT & GAT",
     s1Body:
@@ -43,7 +43,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbNift: "NIFT",
     crumbHere: "संसाधन और तैयारी",
-    headerTitle: "NIFT — तैयारी रोडमैप और संसाधन",
+    headerTitle: "NIFT, तैयारी रोडमैप और संसाधन",
     sectionLabel: "खंड",
     s1Title: "सिलेबस ब्रेकडाउन: CAT और GAT",
     s1Body:

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "IMU CET — Resources & Prep Materials | WhatNow",
+  title: "IMU CET, Resources & Prep Materials | WhatNow",
   description: "The study materials worth your time for IMU CET: recommended books, previous-year papers, mock tests and free online resources, plus what to skip.",
   path: "/exams/imu-cet/resources",
 });
@@ -86,7 +86,7 @@ export default function ImuCetResourcesPage() {
   return (
     <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
       <PageHeader
-        title="IMU CET — Prep Materials"
+        title="IMU CET, Prep Materials"
         breadcrumbs={
           <>
             <Link href="/exams" className="hover:text-orange-600 transition-colors">

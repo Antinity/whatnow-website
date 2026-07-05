@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbJee: "JEE Paper 3",
     crumbHere: "Fees & Seats",
-    headerTitle: "JEE Paper 3 — SPA Fees & Seats",
+    headerTitle: "JEE Paper 3, SPA Fees & Seats",
     sectionLabel: "Section",
     s1Title: "Subsidized SPA Fee Structure",
     s1Body:
@@ -56,7 +56,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbJee: "JEE पेपर 3",
     crumbHere: "फीस और सीटें",
-    headerTitle: "JEE पेपर 3 — SPA फीस और सीटें",
+    headerTitle: "JEE पेपर 3, SPA फीस और सीटें",
     sectionLabel: "खंड",
     s1Title: "रियायती SPA फीस संरचना",
     s1Body:

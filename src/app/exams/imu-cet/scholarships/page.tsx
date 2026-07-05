@@ -3,7 +3,7 @@ import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "IMU CET — Path Costs & Placements | WhatNow",
+  title: "IMU CET, Path Costs & Placements | WhatNow",
   description: "What DNS, B.Sc Nautical Science and B.Tech Marine Engineering actually cost, and how their fees, sponsorship and placement outcomes compare.",
   path: "/exams/imu-cet/scholarships",
 });
@@ -120,7 +120,7 @@ export default function ImuCetScholarshipsPage() {
   return (
     <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
       <PageHeader
-        title="IMU CET — Path Costs & Placements"
+        title="IMU CET, Path Costs & Placements"
         breadcrumbs={
           <>
             <Link href="/exams" className="hover:text-orange-600 transition-colors">

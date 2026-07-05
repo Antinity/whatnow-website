@@ -10,7 +10,7 @@ const translations = {
     crumbExams: "Exams",
     crumbJee: "JEE Paper 3",
     crumbHere: "Resources",
-    headerTitle: "JEE Paper 3 — Resources & Study Plan",
+    headerTitle: "JEE Paper 3, Resources & Study Plan",
     sectionLabel: "Section",
     s1Title: "Recommended Books & Preparation Guides",
     s1Body:
@@ -62,7 +62,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbJee: "JEE पेपर 3",
     crumbHere: "संसाधन",
-    headerTitle: "JEE पेपर 3 — संसाधन और अध्ययन योजना",
+    headerTitle: "JEE पेपर 3, संसाधन और अध्ययन योजना",
     sectionLabel: "खंड",
     s1Title: "अनुशंसित किताबें और तैयारी गाइड",
     s1Body:

@@ -15,7 +15,7 @@ export default function CookiesRedirect() {
       <p className="text-slate-500 dark:text-slate-400 text-sm font-semibold">
         Redirecting to{" "}
         <a href="/privacy#cookies" className="text-[#5563ED] underline">
-          Privacy Policy — Cookies section
+          Privacy Policy, Cookies section
         </a>
         …
       </p>

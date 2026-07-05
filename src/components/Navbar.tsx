@@ -520,7 +520,7 @@ export default function Navbar() {
                 </kbd>
               </button>
 
-              {/* Language Toggle — Desktop */}
+              {/* Language Toggle, Desktop */}
               <button
                 onClick={() => setLanguage(language === "en" ? "hi" : "en")}
                 className="flex items-center h-9 rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden text-[11px] font-black tracking-tight shadow-sm hover:border-primary/40 transition-all duration-200 cursor-pointer"
@@ -534,7 +534,7 @@ export default function Navbar() {
                 }`}>हि</span>
               </button>
 
-              {/* Dark Mode Toggle — Desktop (sliding switch) */}
+              {/* Dark Mode Toggle, Desktop (sliding switch) */}
               <button
                 onClick={toggleTheme}
                 role="switch"
@@ -894,7 +894,7 @@ export default function Navbar() {
                     <span>{t.about}</span>
                   </Link>
 
-                  {/* Language Toggle — Mobile */}
+                  {/* Language Toggle, Mobile */}
                   <div className="border-t border-slate-100 dark:border-slate-800 pt-5 mt-4">
                     <span className="px-2 text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-3">
                       {language === "en" ? "Language" : "भाषा"}
@@ -923,7 +923,7 @@ export default function Navbar() {
                     </div>
                   </div>
 
-                  {/* Dark Mode Toggle — Mobile */}
+                  {/* Dark Mode Toggle, Mobile */}
                   <div className="border-t border-slate-100 dark:border-slate-800 dark:border-slate-800 pt-5 mt-4">
                     <span className="px-2 text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-3">
                       {language === "en" ? "Appearance" : "दिखावट"}

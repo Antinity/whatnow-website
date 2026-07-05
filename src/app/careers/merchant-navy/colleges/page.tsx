@@ -61,7 +61,7 @@ const PageHeader = ({
         {title}
       </h1>
       <div className="text-sm font-bold text-slate-400 dark:text-slate-400">
-        Last reviewed: June 2026 · Researched from first-hand accounts of serving and trainee mariners, plus DG Shipping &amp; BIMCO/ICS data. Institutes listed as examples, not endorsements — verify on DG Shipping.
+        Last reviewed: June 2026 · Researched from first-hand accounts of serving and trainee mariners, plus DG Shipping &amp; BIMCO/ICS data. Institutes listed as examples, not endorsements, verify on DG Shipping.
       </div>
     </div>
   </section>
@@ -118,7 +118,7 @@ export default function MerchantNavyCollegesPage() {
           </p>
           <div className="bg-orange-50 dark:bg-orange-950/30 border-l-4 border-orange-500 p-6 rounded-r-xl">
             <p className="text-slate-800 dark:text-slate-300 leading-relaxed font-medium">
-              <strong className="font-black text-orange-700 dark:text-orange-300">Approval is granted course-by-course.</strong> An institute can be approved for one programme and not another — so verify <em>both</em> the institute and the exact course, every time. An institute cagey about its approval number or status? Treat that as the answer.
+              <strong className="font-black text-orange-700 dark:text-orange-300">Approval is granted course-by-course.</strong> An institute can be approved for one programme and not another, so verify <em>both</em> the institute and the exact course, every time. An institute cagey about its approval number or status? Treat that as the answer.
             </p>
           </div>
         </Section>
@@ -128,7 +128,7 @@ export default function MerchantNavyCollegesPage() {
             Indian maritime education runs from world-class to predatory. Roughly:
           </p>
           <p className="text-xs text-slate-400 dark:text-slate-400 font-medium mb-4 italic">
-            This is orientation, not endorsement. WhatNow doesn&apos;t rank colleges or take referrals — always confirm current status yourself on DG Shipping.
+            This is orientation, not endorsement. WhatNow doesn&apos;t rank colleges or take referrals, always confirm current status yourself on DG Shipping.
           </p>
 
           <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl">
@@ -144,13 +144,13 @@ export default function MerchantNavyCollegesPage() {
               <tbody>
                 <tr>
                   <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800">Govt (IMU)</td>
-                  <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">Indian Maritime University — public, lowest fees, strong brand, merit via IMU CET</td>
+                  <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">Indian Maritime University, public, lowest fees, strong brand, merit via IMU CET</td>
                   <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">IMU Chennai (flagship), IMU Mumbai / Navi Mumbai, Kolkata, Visakhapatnam, Cochin; TS Chanakya</td>
                   <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">Competitive entry; you still arrange your own berth unless sponsored</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-black text-slate-700 dark:text-slate-300 border-b border-slate-100 dark:border-slate-800">Company-owned</td>
-                  <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">Academies run by shipping companies that pre-place their own cadets — the safest route to an actual job</td>
+                  <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">Academies run by shipping companies that pre-place their own cadets, the safest route to an actual job</td>
                   <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">Anglo-Eastern Maritime Academy (Karjat); Samundra / SIMS (Lonavala); Tolani / TMI (Pune); SCI&apos;s training institute</td>
                   <td className="p-4 text-slate-600 dark:text-slate-400 border-b border-slate-100 dark:border-slate-800 font-medium">Selective; often bonded to the sponsoring company</td>
                 </tr>
@@ -175,7 +175,7 @@ export default function MerchantNavyCollegesPage() {
           <ol className="space-y-4">
             {[
               <>Go to the DG Shipping website (<a href="https://www.dgshipping.gov.in" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline font-bold">dgshipping.gov.in</a>) and open the list of approved Maritime Training Institutes.</>,
-              "Find the institute and the exact course (DNS, B.Sc Nautical Science, B.Tech Marine Engineering, GME, ETO, GP Rating) — each carries a separate approval number.",
+              "Find the institute and the exact course (DNS, B.Sc Nautical Science, B.Tech Marine Engineering, GME, ETO, GP Rating), each carries a separate approval number.",
               "Confirm the approval is current, not lapsed, and that intake/seats match what the institute is advertising.",
               "Separately confirm any STCW short-courses you'll need are DG-approved at that centre.",
             ].map((step, i) => (
@@ -207,12 +207,12 @@ export default function MerchantNavyCollegesPage() {
             ].map(({ label, detail }) => (
               <li key={label} className="flex items-start gap-3 text-slate-700 dark:text-slate-300 font-medium">
                 <span className="text-orange-500 font-black mt-0.5 flex-shrink-0">›</span>
-                <span><strong className="text-slate-900 dark:text-slate-100">{label}</strong> — {detail}</span>
+                <span><strong className="text-slate-900 dark:text-slate-100">{label}</strong>, {detail}</span>
               </li>
             ))}
           </ul>
           <p className="text-slate-600 dark:text-slate-400 font-medium mt-6 text-base">
-            Company-sponsored seats can be subsidised — sometimes with a service bond in return.
+            Company-sponsored seats can be subsidised, sometimes with a service bond in return.
           </p>
 
           <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 md:p-8 mt-10">
@@ -220,7 +220,7 @@ export default function MerchantNavyCollegesPage() {
               The &quot;100% placement&quot; lie
             </div>
             <p className="leading-relaxed font-medium text-slate-200">
-              <strong className="text-white">&quot;100% placement&quot; on a low-tier academy&apos;s banner usually means something narrower than a guaranteed sea job.</strong> The number to ask for is onboard cadet placements with named companies — and ideally sponsorship secured before the course. A company-owned academy that pre-places cadets is worth more than a glossy campus that places almost no one.
+              <strong className="text-white">&quot;100% placement&quot; on a low-tier academy&apos;s banner usually means something narrower than a guaranteed sea job.</strong> The number to ask for is onboard cadet placements with named companies, and ideally sponsorship secured before the course. A company-owned academy that pre-places cadets is worth more than a glossy campus that places almost no one.
             </p>
           </div>
         </Section>

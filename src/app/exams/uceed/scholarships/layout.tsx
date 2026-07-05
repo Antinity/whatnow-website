@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "UCEED — Scholarships | WhatNow",
+  title: "UCEED, Scholarships | WhatNow",
   description:
     "What a B.Des degree at an IIT actually costs, which fees are waiveable, and the scholarships and fee-waiver options that make studying design at an IIT affordable.",
   path: "/exams/uceed/scholarships",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "UCEED — Scholarships | WhatNow",
+          title: "UCEED, Scholarships | WhatNow",
           description:
             "What a B.Des degree at an IIT actually costs, which fees are waiveable, and the scholarships and fee-waiver options that make studying design at an IIT affordable.",
           path: "/exams/uceed/scholarships",

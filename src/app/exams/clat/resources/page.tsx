@@ -10,7 +10,7 @@ const translations = {
     crumbClat: "CLAT",
     crumbHere: "Resources & Prep",
     sectionLabel: "Section",
-    headerTitle: "CLAT — Self-Study Blueprint",
+    headerTitle: "CLAT, Self-Study Blueprint",
     s1Title: "Self-Prep Books Worth Buying",
     s1Intro:
       "Instead of spending ₹1L on corporate coaching packages, you can build legal reasoning and analytical speed using standard publications:",
@@ -53,7 +53,7 @@ const translations = {
     crumbClat: "CLAT",
     crumbHere: "संसाधन और तैयारी",
     sectionLabel: "खंड",
-    headerTitle: "CLAT — स्व-अध्ययन ब्लूप्रिंट",
+    headerTitle: "CLAT, स्व-अध्ययन ब्लूप्रिंट",
     s1Title: "खरीदने लायक स्व-तैयारी की किताबें",
     s1Intro:
       "कॉर्पोरेट कोचिंग पैकेज पर ₹1L खर्च करने के बजाय, आप मानक प्रकाशनों का उपयोग करके विधिक तर्क और विश्लेषणात्मक गति बना सकते हैं:",

@@ -24,7 +24,7 @@ const translations = {
   en: {
     crumbExams: "Exams",
     crumbHere: "JEE Paper 3 (B.Planning)",
-    heroTitlePre: "JEE Paper 3 — Entry into ",
+    heroTitlePre: "JEE Paper 3, Entry into ",
     heroTitleEm: "Top Planning Schools",
     heroBody:
       "JEE Main Paper 3 is the exclusive national-level entrance exam for Bachelor of Planning (B.Plan) programs at the prestigious School of Planning and Architecture (SPAs) and select NITs. If you want to design sustainable city spaces, transit routes, and policy infrastructure, this is your primary gateway.",
@@ -55,7 +55,7 @@ const translations = {
     streamFlexPre: " Unlike traditional B.Tech streams that strictly require Chemistry and Physics, candidates from any stream (Science, Commerce, or Arts) who have studied ",
     streamFlexBold: "Mathematics in Class XII",
     streamFlexPost: " are eligible to write JEE Main Paper 3 and qualify for JoSAA seat allocation.",
-    guidesHeading: "Everything on JEE Paper 3 — WhatNow Guides",
+    guidesHeading: "Everything on JEE Paper 3, WhatNow Guides",
     ready: "Ready to read",
     card1Title: "Exam Pattern & Syllabus Breakdown",
     card1Body:
@@ -69,14 +69,14 @@ const translations = {
     card4Title: "B.Plan Suitability & Self-Assessment",
     card4Body:
       "Should you write JEE Paper 3? Honest comparison of B.Plan vs B.Arch vs Civil Engineering. Exit paths, salaries, and career realities in urban growth.",
-    card5Title: "Convince Your Parents — With actual data",
+    card5Title: "Convince Your Parents, With actual data",
     card5Body:
       "Planning is a critical infrastructure career in a rapidly urbanizing India. Equip yourself with placement facts, fee/ROI comparisons, and how to handle stability worries.",
   },
   hi: {
     crumbExams: "परीक्षाएँ",
     crumbHere: "JEE पेपर 3 (B.Planning)",
-    heroTitlePre: "JEE पेपर 3 — प्रवेश ",
+    heroTitlePre: "JEE पेपर 3, प्रवेश ",
     heroTitleEm: "टॉप प्लानिंग स्कूलों में",
     heroBody:
       "JEE Main पेपर 3 प्रतिष्ठित School of Planning and Architecture (SPA) और चुनिंदा NIT में Bachelor of Planning (B.Plan) कार्यक्रमों के लिए विशेष राष्ट्रीय-स्तरीय प्रवेश परीक्षा है। अगर आप टिकाऊ शहरी स्थान, ट्रांज़िट रूट और पॉलिसी इन्फ्रास्ट्रक्चर डिज़ाइन करना चाहते हैं, तो यही आपका मुख्य द्वार है।",
@@ -101,13 +101,13 @@ const translations = {
     whatP2:
       "यह परीक्षा 3 घंटे का कंप्यूटर-आधारित टेस्ट है जिसमें तीन खंड होते हैं: गणित (भाग I), एप्टीट्यूड टेस्ट (भाग II), और प्लानिंग-आधारित प्रश्न (भाग III)। इसमें कुल 105 प्रश्न होते हैं, जो 400 अंकों के होते हैं। भाग III बेहद विशिष्ट है और विकास के सामाजिक, आर्थिक व राजनीतिक पहलुओं, पर्यावरणीय मुद्दों, शहरी योजना तत्वों और बुनियादी मानचित्र पठन की सामान्य जागरूकता पर केंद्रित है।",
     whatP3:
-      "प्रमुख सरकारी प्लानिंग स्कूलों — जैसे Schools of Planning and Architecture (SPA Delhi, SPA Bhopal, SPA Vijayawada) — के साथ-साथ केंद्र और राज्य द्वारा वित्तपोषित संस्थानों में प्रवेश JoSAA (Joint Seat Allocation Authority) काउंसलिंग के ज़रिए, पूरी तरह JEE पेपर 3 रैंक के आधार पर दिया जाता है।",
+      "प्रमुख सरकारी प्लानिंग स्कूलों, जैसे Schools of Planning and Architecture (SPA Delhi, SPA Bhopal, SPA Vijayawada), के साथ-साथ केंद्र और राज्य द्वारा वित्तपोषित संस्थानों में प्रवेश JoSAA (Joint Seat Allocation Authority) काउंसलिंग के ज़रिए, पूरी तरह JEE पेपर 3 रैंक के आधार पर दिया जाता है।",
     institutes: ['SPA Delhi', 'SPA Bhopal', 'SPA Vijayawada', 'CEPT University Ahmedabad', 'NIT Bhopal', 'MANIT Bhopal', 'Amity School of Planning', 'JoSAA Counselling'],
     streamFlexLabel: "स्ट्रीम लचीलापन:",
     streamFlexPre: " पारंपरिक B.Tech स्ट्रीम के विपरीत जिनमें केमिस्ट्री और फिज़िक्स अनिवार्य हैं, किसी भी स्ट्रीम (साइंस, कॉमर्स या आर्ट्स) के वे अभ्यर्थी जिन्होंने ",
     streamFlexBold: "कक्षा 12 में गणित",
     streamFlexPost: " पढ़ा है, JEE Main पेपर 3 देने और JoSAA सीट आवंटन के लिए पात्र हैं।",
-    guidesHeading: "JEE पेपर 3 पर सब कुछ — WhatNow गाइड",
+    guidesHeading: "JEE पेपर 3 पर सब कुछ, WhatNow गाइड",
     ready: "पढ़ने के लिए तैयार",
     card1Title: "परीक्षा पैटर्न और सिलेबस ब्रेकडाउन",
     card1Body:
@@ -121,7 +121,7 @@ const translations = {
     card4Title: "B.Plan उपयुक्तता और स्व-मूल्यांकन",
     card4Body:
       "क्या आपको JEE पेपर 3 देना चाहिए? B.Plan बनाम B.Arch बनाम सिविल इंजीनियरिंग की ईमानदार तुलना। शहरी विकास में निकास मार्ग, वेतन और करियर की हकीकत।",
-    card5Title: "अपने माता-पिता को मनाएँ — असली डेटा के साथ",
+    card5Title: "अपने माता-पिता को मनाएँ, असली डेटा के साथ",
     card5Body:
       "तेज़ी से शहरीकरण कर रहे भारत में प्लानिंग एक अहम इन्फ्रास्ट्रक्चर करियर है। प्लेसमेंट तथ्यों, फीस/ROI तुलना, और स्थिरता की चिंताओं से निपटने के तरीकों से खुद को लैस करें।",
   },

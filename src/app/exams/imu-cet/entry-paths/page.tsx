@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbImuCet: "IMU CET",
     crumbHere: "Entry Paths",
-    headerTitle: "IMU CET — Entry Paths Compared",
+    headerTitle: "IMU CET, Entry Paths Compared",
     sectionLabel: "Section",
     s1Title: "DNS vs B.Sc vs B.Tech: Duration, Fees & Sea-Time",
     s1Body:
@@ -83,7 +83,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbImuCet: "IMU CET",
     crumbHere: "प्रवेश रास्ते",
-    headerTitle: "IMU CET — प्रवेश रास्तों की तुलना",
+    headerTitle: "IMU CET, प्रवेश रास्तों की तुलना",
     sectionLabel: "खंड",
     s1Title: "DNS बनाम B.Sc बनाम B.Tech: अवधि, फीस और सी-टाइम",
     s1Body:

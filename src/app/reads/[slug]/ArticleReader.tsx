@@ -33,7 +33,7 @@ const articlesContentData: Record<string, Record<"en" | "hi", ArticleContent>> =
         {
           title: "1. The Math of ROI: Gap Year Cost vs. Lifetime Gain",
           content: "Let's look at the financial return on investment. If you transition from a local college with a starting salary of ₹4L/yr to an IIT with a starting package of ₹16L/yr, the gap year pays for itself in the first year of employment. However, if you already have a seat at a top-tier NIT, IIIT, or BITS, the opportunity cost is one year of lost income and career progression. A drop year also carries a heavy risk of rank dilution due to the unpredictable nature of JEE Advanced.",
-          quote: "A gap year is not just 'one year of study'—it is the loss of your first year of senior-level salary at the end of your career."
+          quote: "A gap year is not just 'one year of study'. It is the loss of your first year of senior-level salary at the end of your career."
         },
         {
           title: "2. The Silent Mental Toll",
@@ -61,7 +61,7 @@ const articlesContentData: Record<string, Record<"en" | "hi", ArticleContent>> =
         {
           title: "1. रिटर्न ऑन इन्वेस्टमेंट (ROI) का गणित",
           content: "यदि आप किसी स्थानीय कॉलेज से शुरुआत करते हैं जहाँ औसत वेतन ₹4 लाख/वर्ष है, और ड्रॉप लेकर IIT में प्रवेश पाते हैं जहाँ औसत वेतन ₹16 लाख/वर्ष है, तो आपका गैप ईयर करियर के पहले ही साल में अपनी लागत वसूल कर लेता है। लेकिन, यदि आपके पास पहले से ही किसी शीर्ष NIT, IIIT या BITS में सीट है, तो ड्रॉप करने का मतलब है अपने करियर के एक वर्ष के वेतन का नुकसान। इसके अलावा, JEE Advanced की अनिश्चितता के कारण रैंक बिगड़ने का भी खतरा रहता है।",
-          quote: "एक गैप ईयर केवल 'एक साल की पढ़ाई' नहीं है—यह आपके करियर के अंत में मिलने वाले वरिष्ठ स्तर के एक साल के वेतन का नुकसान है।"
+          quote: "एक गैप ईयर केवल 'एक साल की पढ़ाई' नहीं है। यह आपके करियर के अंत में मिलने वाले वरिष्ठ स्तर के एक साल के वेतन का नुकसान है।"
         },
         {
           title: "2. मानसिक स्वास्थ्य पर असर",
@@ -86,7 +86,7 @@ const articlesContentData: Record<string, Record<"en" | "hi", ArticleContent>> =
       readTime: "9 min read",
       author: "WhatNow Editorial",
       date: "May 2026",
-      introduction: "Telling parents who have spent their lives in traditional sectors that you want to study Design, Fashion, or Planning can feel like a recipe for conflict. They aren't trying to stifle your talent—they are simply afraid of financial instability. Here is a communication guide to bridge the gap.",
+      introduction: "Telling parents who have spent their lives in traditional sectors that you want to study Design, Fashion, or Planning can feel like a recipe for conflict. They aren't trying to stifle your talent. They are simply afraid of financial instability. Here is a communication guide to bridge the gap.",
       sections: [
         {
           title: "1. Lead with Empathy, Not Anger",
@@ -114,7 +114,7 @@ const articlesContentData: Record<string, Record<"en" | "hi", ArticleContent>> =
       readTime: "9 मिनट पाठ",
       author: "व्हाटनाव संपादकीय",
       date: "मई 2026",
-      introduction: "पारंपरिक क्षेत्रों में जीवन बिताने वाले माता-पिता को यह बताना कि आप डिज़ाइन, फ़ैशन या प्लानिंग पढ़ना चाहते हैं, घर में तनाव का कारण बन सकता है। वे आपकी प्रतिभा को दबाना नहीं चाहते—वे बस आपकी वित्तीय सुरक्षा को लेकर डरे हुए हैं। यहाँ इस अंतर को पाटने के लिए एक संचार रणनीति दी गई है।",
+      introduction: "पारंपरिक क्षेत्रों में जीवन बिताने वाले माता-पिता को यह बताना कि आप डिज़ाइन, फ़ैशन या प्लानिंग पढ़ना चाहते हैं, घर में तनाव का कारण बन सकता है। वे आपकी प्रतिभा को दबाना नहीं चाहते। वे बस आपकी वित्तीय सुरक्षा को लेकर डरे हुए हैं। यहाँ इस अंतर को पाटने के लिए एक संचार रणनीति दी गई है।",
       sections: [
         {
           title: "1. गुस्से के बजाय सहानुभूति से शुरुआत करें",

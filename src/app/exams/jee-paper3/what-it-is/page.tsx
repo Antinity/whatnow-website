@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbJee: "JEE Paper 3",
     crumbHere: "What It Is",
-    headerTitle: "JEE Paper 3 — Exam Structure & Syllabus",
+    headerTitle: "JEE Paper 3, Exam Structure & Syllabus",
     sectionLabel: "Section",
     s1Title: "Exam Structure & Question Distribution",
     s1Body:
@@ -77,11 +77,11 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbJee: "JEE पेपर 3",
     crumbHere: "यह क्या है",
-    headerTitle: "JEE पेपर 3 — परीक्षा संरचना और सिलेबस",
+    headerTitle: "JEE पेपर 3, परीक्षा संरचना और सिलेबस",
     sectionLabel: "खंड",
     s1Title: "परीक्षा संरचना और प्रश्न वितरण",
     s1Body:
-      "JEE Main पेपर 3 एक 3 घंटे का Computer-Based Test (CBT) है जिसमें 105 प्रश्न होते हैं, कुल 400 अंक। परीक्षा संरचना वैज्ञानिक विश्लेषणात्मक सोच और अर्बन प्लानिंग के लिए उपयुक्त विशेष रचनात्मक कौशल — दोनों परखती है।",
+      "JEE Main पेपर 3 एक 3 घंटे का Computer-Based Test (CBT) है जिसमें 105 प्रश्न होते हैं, कुल 400 अंक। परीक्षा संरचना वैज्ञानिक विश्लेषणात्मक सोच और अर्बन प्लानिंग के लिए उपयुक्त विशेष रचनात्मक कौशल, दोनों परखती है।",
     partILabel: "भाग I",
     partITitle: "गणित",
     partIBody: "30 प्रश्न (20 MCQ + 10 Numerical Value प्रश्न, जिनमें से 5 करने होते हैं)।",

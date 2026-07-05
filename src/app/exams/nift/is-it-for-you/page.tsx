@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbNift: "NIFT",
     crumbHere: "Is It For You?",
-    headerTitle: "NIFT — Is Fashion For You?",
+    headerTitle: "NIFT, Is Fashion For You?",
     sectionLabel: "Section",
     s1Title: "Runway Glamour vs Industrial Realities",
     s1Body:
@@ -39,7 +39,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbNift: "NIFT",
     crumbHere: "क्या यह आपके लिए है?",
-    headerTitle: "NIFT — क्या फ़ैशन आपके लिए है?",
+    headerTitle: "NIFT, क्या फ़ैशन आपके लिए है?",
     sectionLabel: "खंड",
     s1Title: "रैंप का ग्लैमर बनाम औद्योगिक हकीकत",
     s1Body:

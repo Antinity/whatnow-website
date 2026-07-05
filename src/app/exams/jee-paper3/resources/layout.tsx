@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "JEE Main Paper 3 — Study Material & Prep Guides | WhatNow",
+  title: "JEE Main Paper 3, Study Material & Prep Guides | WhatNow",
   description:
     "Free preparation strategies for B.Planning entrance, syllabus guides, general geography maps, and previous mock tests.",
   path: "/exams/jee-paper3/resources",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "JEE Main Paper 3 — Study Material & Prep Guides | WhatNow",
+          title: "JEE Main Paper 3, Study Material & Prep Guides | WhatNow",
           description:
             "Free preparation strategies for B.Planning entrance, syllabus guides, general geography maps, and previous mock tests.",
           path: "/exams/jee-paper3/resources",

@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "CLAT — Preparation Strategy & Recommended Books | WhatNow",
+  title: "CLAT, Preparation Strategy & Recommended Books | WhatNow",
   description:
     "Curated self-study roadmap, legal reasoning guides, mock analysis plans, and recommended books for CLAT aspirants.",
   path: "/exams/clat/resources",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "CLAT — Preparation Strategy & Recommended Books | WhatNow",
+          title: "CLAT, Preparation Strategy & Recommended Books | WhatNow",
           description:
             "Curated self-study roadmap, legal reasoning guides, mock analysis plans, and recommended books for CLAT aspirants.",
           path: "/exams/clat/resources",

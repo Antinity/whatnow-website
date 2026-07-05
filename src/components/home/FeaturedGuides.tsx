@@ -147,7 +147,7 @@ const GUIDES_DATA = {
   en: [
     {
       category: "Design",
-      title: <>UCEED — Cracking it<br className="hidden lg:block" /> without coaching</>,
+      title: <>UCEED, Cracking it<br className="hidden lg:block" /> without coaching</>,
       description: "What the entrance actually tests, how seniors prepped at home, and which prep books are honestly worth your money.",
       badgeClass: "bg-indigo-50/80 text-indigo-600 border-indigo-100/50",
       status: "ready" as const,
@@ -155,7 +155,7 @@ const GUIDES_DATA = {
     },
     {
       category: "Law",
-      title: <>CLAT — Law school without<br className="hidden lg:block" /> the coaching trap</>,
+      title: <>CLAT, Law school without<br className="hidden lg:block" /> the coaching trap</>,
       description: "What CLAT actually tests, how toppers prepped without ₹2-lakh coaching, and which NLUs are genuinely worth it.",
       badgeClass: "bg-rose-50/80 text-rose-600 border-rose-100/50",
       status: "ready" as const,
@@ -163,7 +163,7 @@ const GUIDES_DATA = {
     },
     {
       category: "Maritime",
-      title: <>Merchant Navy — Salary, sea time & reality</>,
+      title: <>Merchant Navy, Salary, sea time & reality</>,
       description: "From DG Shipping to your first contract. What cadets earn, what they don't tell you, and how to actually break in.",
       badgeClass: "bg-orange-50/80 text-orange-600 border-orange-100/50",
       status: "ready" as const,
@@ -173,7 +173,7 @@ const GUIDES_DATA = {
   hi: [
     {
       category: "Design",
-      title: <>UCEED — बिना कोचिंग के<br className="hidden lg:block" /> क्रैक करना</>,
+      title: <>UCEED, बिना कोचिंग के<br className="hidden lg:block" /> क्रैक करना</>,
       description: "प्रवेश परीक्षा वास्तव में क्या परीक्षण करती है, सीनियर छात्रों ने घर पर कैसे तैयारी की, और कौन सी तैयारी की किताबें वास्तव में आपके पैसे के लायक हैं।",
       badgeClass: "bg-indigo-50/80 text-indigo-600 border-indigo-100/50",
       status: "ready" as const,
@@ -181,7 +181,7 @@ const GUIDES_DATA = {
     },
     {
       category: "Law",
-      title: <>CLAT — बिना कोचिंग जाल के<br className="hidden lg:block" /> लॉ स्कूल</>,
+      title: <>CLAT, बिना कोचिंग जाल के<br className="hidden lg:block" /> लॉ स्कूल</>,
       description: "CLAT वास्तव में क्या परखता है, टॉपर्स ने बिना ₹2 लाख की कोचिंग के कैसे तैयारी की, और कौन से NLU वाकई इसके लायक हैं।",
       badgeClass: "bg-rose-50/80 text-rose-600 border-rose-100/50",
       status: "ready" as const,
@@ -189,7 +189,7 @@ const GUIDES_DATA = {
     },
     {
       category: "Maritime",
-      title: <>मर्चेंट नेवी — वेतन, समुद्री समय और वास्तविकता</>,
+      title: <>मर्चेंट नेवी, वेतन, समुद्री समय और वास्तविकता</>,
       description: "डीजी शिपिंग से लेकर आपके पहले अनुबंध तक। कैडेट्स क्या कमाते हैं, वे आपको क्या नहीं बताते हैं, और वास्तव में प्रवेश कैसे करें।",
       badgeClass: "bg-orange-50/80 text-orange-600 border-orange-100/50",
       status: "ready" as const,

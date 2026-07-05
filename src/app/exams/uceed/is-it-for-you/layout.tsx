@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "UCEED — Is It For You? | WhatNow",
+  title: "UCEED, Is It For You? | WhatNow",
   description:
     "An honest suitability assessment and check to see if pursuing a B.Des degree at an IIT aligns with your interest, skills, and daily work preferences.",
   path: "/exams/uceed/is-it-for-you",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "UCEED — Is It For You? | WhatNow",
+          title: "UCEED, Is It For You? | WhatNow",
           description:
             "An honest suitability assessment and check to see if pursuing a B.Des degree at an IIT aligns with your interest, skills, and daily work preferences.",
           path: "/exams/uceed/is-it-for-you",

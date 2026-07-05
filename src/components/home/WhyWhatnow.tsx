@@ -10,14 +10,14 @@ const translations = {
     sectionTitle: "Why WhatNow",
     headlineMain: "Built like a senior,",
     headlineSub: "not like a brand.",
-    description: "We made the thing we needed when we were 17 and confused. Three things make us different — and we're stubborn about all of them.",
+    description: "We made the thing we needed when we were 17 and confused. Three things make us different, and we're stubborn about all of them.",
     card1Title: "Actually free",
     card1Desc: "No paywall, no email gate, no upsell. Every guide stays free because the next student behind you deserves the same head start.",
-    card1Desc2: "There's no ‘premium’ version with the good parts locked away, no account to create, and nothing to cancel later. What you see is the whole thing — and it stays that way.",
+    card1Desc2: "There's no ‘premium’ version with the good parts locked away, no account to create, and nothing to cancel later. What you see is the whole thing, and it stays that way.",
     card2Title: "No coaching agenda",
     card2Desc: "We don't sell courses or get kickbacks. We're not pushing IIT or IIM. Just honest reads on what each path actually demands.",
     card3Title: "Careers nobody covers",
-    card3Desc: "Urban planner, animator, agronomist, naval architect. The careers your career counselor forgot — written by people doing them.",
+    card3Desc: "Urban planner, animator, agronomist, naval architect. The careers your career counselor forgot, written by people doing them.",
   },
   hi: {
     sectionTitle: "व्हाटनाव क्यों?",
@@ -26,11 +26,11 @@ const translations = {
     description: "हमने वह चीज़ बनाई जिसकी ज़रूरत हमें 17 साल की उम्र में थी जब हम असमंजस में थे। तीन बातें हमें अलग बनाती हैं - और हम उन सभी को लेकर अडिग हैं।",
     card1Title: "वास्तव में मुफ़्त",
     card1Desc: "कोई पेवॉल नहीं, कोई ईमेल गेट नहीं, कोई अपसेल नहीं। हर गाइड मुफ़्त रहती है क्योंकि आपके बाद आने वाले छात्र भी एक समान शुरुआत के हकदार हैं।",
-    card1Desc2: "कोई ‘प्रीमियम’ वर्शन नहीं जिसमें काम की चीज़ें छिपी हों, कोई अकाउंट नहीं बनाना, और बाद में कुछ कैंसिल नहीं करना। जो दिख रहा है, वही पूरा है — और वैसा ही रहेगा।",
+    card1Desc2: "कोई ‘प्रीमियम’ वर्शन नहीं जिसमें काम की चीज़ें छिपी हों, कोई अकाउंट नहीं बनाना, और बाद में कुछ कैंसिल नहीं करना। जो दिख रहा है, वही पूरा है, और वैसा ही रहेगा।",
     card2Title: "कोई कोचिंग एजेंडा नहीं",
     card2Desc: "हम कोई कोर्स नहीं बेचते या कमीशन नहीं लेते। हम IIT या IIM में जाने का कोई दबाव नहीं डाल रहे। बस प्रत्येक मार्ग की वास्तविक आवश्यकताओं के बारे में ईमानदार विश्लेषण देते हैं।",
     card3Title: "ऐसे करियर जिन्हें कोई नहीं बताता",
-    card3Desc: "अर्बन प्लानर, एनिमेटर, एग्रोनोमिस्ट, नेवल आर्किटेक्ट। वे करियर जिन्हें आपके करियर काउंसलर भूल गए — उन्हें उन लोगों द्वारा लिखा गया है जो वास्तव में ये काम कर रहे हैं।",
+    card3Desc: "अर्बन प्लानर, एनिमेटर, एग्रोनोमिस्ट, नेवल आर्किटेक्ट। वे करियर जिन्हें आपके करियर काउंसलर भूल गए, उन्हें उन लोगों द्वारा लिखा गया है जो वास्तव में ये काम कर रहे हैं।",
   }
 };
 
@@ -109,7 +109,7 @@ export default function WhyWhatnow() {
 
         {/* Asymmetric bento: the lead value gets a big tile; 02 + 03 stack smaller. */}
         <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-8 items-stretch" style={{ perspective: 1200 }}>
-          {/* Card 1 — lead tile */}
+          {/* Card 1, lead tile */}
           <TiltCard className="relative bg-white dark:bg-slate-800/50 dark:hover:from-slate-800 dark:hover:to-slate-800 hover:bg-gradient-to-b hover:from-white hover:to-green-50/10 rounded-[2.5rem] p-10 lg:p-14 border border-slate-200/85 dark:border-slate-700/70 hover:border-green-500/30 dark:hover:border-green-500/40 shadow-[0_8px_30px_rgb(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(34,197,94,0.07)] transition-all duration-300 overflow-hidden group cursor-default flex flex-col justify-center min-h-[22rem]">
             <div className="absolute -top-12 -right-12 opacity-[0.03] rotate-12 transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-[24deg] select-none pointer-events-none z-0">
               <Icon icon="solar:lock-unlocked-bold-duotone" className="w-80 h-80 text-green-600" />
@@ -129,7 +129,7 @@ export default function WhyWhatnow() {
             </p>
           </TiltCard>
 
-          {/* Cards 02 + 03 — stacked, secondary */}
+          {/* Cards 02 + 03, stacked, secondary */}
           <div className="flex flex-col gap-8">
             {/* Card 2 */}
             <TiltCard className="relative flex-1 bg-white dark:bg-slate-800/50 dark:hover:from-slate-800 dark:hover:to-slate-800 hover:bg-gradient-to-b hover:from-white hover:to-orange-50/10 rounded-[2.5rem] p-8 lg:p-10 border border-slate-200/85 dark:border-slate-700/70 hover:border-orange-500/30 dark:hover:border-orange-500/40 shadow-[0_8px_30px_rgb(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(249,115,22,0.07)] transition-all duration-300 overflow-hidden group cursor-default">

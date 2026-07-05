@@ -24,10 +24,10 @@ const translations = {
   en: {
     crumbExams: "Exams",
     crumbNift: "NIFT",
-    headerTitlePre: "NIFT Entrance — Fashion Design at ",
+    headerTitlePre: "NIFT Entrance, Fashion Design at ",
     headerTitleEm: "India's Premier Institutes",
     headerLede:
-      "The gateway into Bachelor of Design (B.Des) and Bachelor of Fashion Technology (B.FTech) programs across all 16 NIFT campuses. ~20,000 aspirants. Two stages: Creative Ability Test (CAT) and General Ability Test (GAT). This is everything you need — no coaching centre bias.",
+      "The gateway into Bachelor of Design (B.Des) and Bachelor of Fashion Technology (B.FTech) programs across all 16 NIFT campuses. ~20,000 aspirants. Two stages: Creative Ability Test (CAT) and General Ability Test (GAT). This is everything you need, no coaching centre bias.",
     lastReviewed: "Last reviewed: May 2026 · Based on NIFT 2026 official prospectus",
     statExamWindow: "Exam Window",
     statExamWindowPre: "Feb",
@@ -44,40 +44,40 @@ const translations = {
     whatIsP1:
       "The NIFT Entrance Exam is India's most recognized gateway into fashion and textile education. Conducted by the National Institute of Fashion Technology every February, it opens doors to B.Des (Fashion Design, Textile Design, Knitwear Design, Leather Design, Accessory Design) and B.FTech (Apparel Production) programs across 16 campuses nationwide.",
     whatIsP2:
-      "The exam has two distinct papers: the Creative Ability Test (CAT) — which evaluates your drawing, spatial sense, colour understanding, and design thinking — and the General Ability Test (GAT), covering quantitative ability, communication, English, and general knowledge. For B.Des, both scores matter. For B.FTech, only GAT is considered.",
+      "The exam has two distinct papers: the Creative Ability Test (CAT), which evaluates your drawing, spatial sense, colour understanding, and design thinking, and the General Ability Test (GAT), covering quantitative ability, communication, English, and general knowledge. For B.Des, both scores matter. For B.FTech, only GAT is considered.",
     whatIsP3:
-      "Unlike engineering entrances, NIFT rewards creative portfolios and visual thinking. However, the GAT is no walkover — most aspirants underestimate its weightage and lose out. Coaching centres push CAT prep heavily but often neglect GAT strategy, which costs candidates real ranks.",
+      "Unlike engineering entrances, NIFT rewards creative portfolios and visual thinking. However, the GAT is no walkover, most aspirants underestimate its weightage and lose out. Coaching centres push CAT prep heavily but often neglect GAT strategy, which costs candidates real ranks.",
     campuses: [
-      'NIFT Delhi — Flagship Campus', 'NIFT Mumbai — 280 seats', 'NIFT Bengaluru', 'NIFT Hyderabad', 'NIFT Chennai', 'NIFT Kolkata', 'NIFT Gandhinagar', 'NIFT Patna', 'NIFT Raebareli', 'NIFT Shillong', 'NIFT Bhopal', 'NIFT Jodhpur', 'NIFT Kangra', 'NIFT Kannur', 'NIFT Srinagar', 'NIFT Daman'
+      'NIFT Delhi, Flagship Campus', 'NIFT Mumbai, 280 seats', 'NIFT Bengaluru', 'NIFT Hyderabad', 'NIFT Chennai', 'NIFT Kolkata', 'NIFT Gandhinagar', 'NIFT Patna', 'NIFT Raebareli', 'NIFT Shillong', 'NIFT Bhopal', 'NIFT Jodhpur', 'NIFT Kangra', 'NIFT Kannur', 'NIFT Srinagar', 'NIFT Daman'
     ],
     situationLabel: "Situation test alert:",
     situationBody:
-      " Shortlisted B.Des candidates are called for a Situation Test — a hands-on studio test where you build models from materials provided. This is conducted at NIFT campuses and is a make-or-break stage that coaching centres rarely prepare you for. Your material handling, 3D thinking, and time management under pressure matter more than drawing skill here.",
-    guidesHeading: "Everything on NIFT — WhatNow Guides",
+      " Shortlisted B.Des candidates are called for a Situation Test, a hands-on studio test where you build models from materials provided. This is conducted at NIFT campuses and is a make-or-break stage that coaching centres rarely prepare you for. Your material handling, 3D thinking, and time management under pressure matter more than drawing skill here.",
+    guidesHeading: "Everything on NIFT, WhatNow Guides",
     readyToRead: "✓ Ready to read",
-    card1Title: "What It Is — The complete breakdown",
+    card1Title: "What It Is, The complete breakdown",
     card1Body:
       "Everything about the NIFT entrance: CAT and GAT paper patterns, marking scheme, eligibility criteria (age limits, stream requirements), all 16 campus profiles, seat matrix by category, counselling process, and what closing ranks actually look like.",
-    card2Title: "Is It For You — Suitability Check",
+    card2Title: "Is It For You, Suitability Check",
     card2Body:
       "Should you actually target NIFT? What kind of students thrive here versus regret it? The reality of fashion industry jobs, salary expectations, and whether the investment makes sense for your financial background. Honest self-assessment before you commit.",
-    card3Title: "Resources — CAT, GAT & Situation Test Prep",
+    card3Title: "Resources, CAT, GAT & Situation Test Prep",
     card3Body:
       "Detailed syllabus breakdowns for CAT (drawing, colour theory, spatial reasoning) and GAT (quant, verbal, GK). Past papers, mock tests, coaching vs. self-study analysis, and a practical week-by-week preparation roadmap. Plus: how to actually prepare for the Situation Test.",
     card4Title: "Fees, Scholarships & ROI",
     card4Body:
       "Complete fee structures across all 16 campuses, government scholarship schemes, category-wise fee waivers, education loan options, and an honest return-on-investment analysis: what a NIFT graduate actually earns in years 1, 3, and 5 across different specialisations.",
-    card5Title: "Convince Your Parents — With actual data",
+    card5Title: "Convince Your Parents, With actual data",
     card5Body:
-      "Fashion isn't a gamble — but you need to show them the math. This guide equips you with placement stats, buying house starting packages, and how to handle objections about job stability.",
+      "Fashion isn't a gamble, but you need to show them the math. This guide equips you with placement stats, buying house starting packages, and how to handle objections about job stability.",
   },
   hi: {
     crumbExams: "परीक्षाएँ",
     crumbNift: "NIFT",
-    headerTitlePre: "NIFT प्रवेश परीक्षा — फ़ैशन डिज़ाइन ",
+    headerTitlePre: "NIFT प्रवेश परीक्षा, फ़ैशन डिज़ाइन ",
     headerTitleEm: "भारत के प्रमुख संस्थानों में",
     headerLede:
-      "सभी 16 NIFT कैंपसों में बैचलर ऑफ़ डिज़ाइन (B.Des) और बैचलर ऑफ़ फ़ैशन टेक्नोलॉजी (B.FTech) कार्यक्रमों का प्रवेश-द्वार। ~20,000 अभ्यर्थी। दो चरण: क्रिएटिव एबिलिटी टेस्ट (CAT) और जनरल एबिलिटी टेस्ट (GAT)। आपको जो कुछ चाहिए, सब यहीं है — किसी कोचिंग सेंटर के पक्षपात के बिना।",
+      "सभी 16 NIFT कैंपसों में बैचलर ऑफ़ डिज़ाइन (B.Des) और बैचलर ऑफ़ फ़ैशन टेक्नोलॉजी (B.FTech) कार्यक्रमों का प्रवेश-द्वार। ~20,000 अभ्यर्थी। दो चरण: क्रिएटिव एबिलिटी टेस्ट (CAT) और जनरल एबिलिटी टेस्ट (GAT)। आपको जो कुछ चाहिए, सब यहीं है, किसी कोचिंग सेंटर के पक्षपात के बिना।",
     lastReviewed: "अंतिम समीक्षा: मई 2026 · NIFT 2026 आधिकारिक प्रॉस्पेक्टस पर आधारित",
     statExamWindow: "परीक्षा अवधि",
     statExamWindowPre: "फ़र",
@@ -94,32 +94,32 @@ const translations = {
     whatIsP1:
       "NIFT प्रवेश परीक्षा भारत में फ़ैशन और टेक्सटाइल शिक्षा का सबसे प्रतिष्ठित प्रवेश-द्वार है। नेशनल इंस्टीट्यूट ऑफ़ फ़ैशन टेक्नोलॉजी द्वारा हर फ़रवरी में आयोजित यह परीक्षा देशभर के 16 कैंपसों में B.Des (फ़ैशन डिज़ाइन, टेक्सटाइल डिज़ाइन, निटवियर डिज़ाइन, लेदर डिज़ाइन, एक्सेसरी डिज़ाइन) और B.FTech (अपैरल प्रोडक्शन) कार्यक्रमों के द्वार खोलती है।",
     whatIsP2:
-      "परीक्षा में दो अलग-अलग पेपर होते हैं: क्रिएटिव एबिलिटी टेस्ट (CAT) — जो आपकी ड्रॉइंग, स्थानिक समझ, रंगों की समझ और डिज़ाइन सोच को परखता है — और जनरल एबिलिटी टेस्ट (GAT), जो मात्रात्मक योग्यता, संचार, अंग्रेज़ी और सामान्य ज्ञान को कवर करता है। B.Des के लिए दोनों स्कोर मायने रखते हैं। B.FTech के लिए केवल GAT पर विचार किया जाता है।",
+      "परीक्षा में दो अलग-अलग पेपर होते हैं: क्रिएटिव एबिलिटी टेस्ट (CAT), जो आपकी ड्रॉइंग, स्थानिक समझ, रंगों की समझ और डिज़ाइन सोच को परखता है, और जनरल एबिलिटी टेस्ट (GAT), जो मात्रात्मक योग्यता, संचार, अंग्रेज़ी और सामान्य ज्ञान को कवर करता है। B.Des के लिए दोनों स्कोर मायने रखते हैं। B.FTech के लिए केवल GAT पर विचार किया जाता है।",
     whatIsP3:
-      "इंजीनियरिंग प्रवेश परीक्षाओं के विपरीत, NIFT रचनात्मक पोर्टफ़ोलियो और विज़ुअल सोच को महत्व देता है। हालाँकि GAT आसान नहीं है — अधिकांश अभ्यर्थी इसके भारांक को कम आँकते हैं और पिछड़ जाते हैं। कोचिंग सेंटर CAT की तैयारी पर ज़्यादा ज़ोर देते हैं पर अक्सर GAT रणनीति की अनदेखी करते हैं, जिससे अभ्यर्थियों की असली रैंक गिर जाती है।",
+      "इंजीनियरिंग प्रवेश परीक्षाओं के विपरीत, NIFT रचनात्मक पोर्टफ़ोलियो और विज़ुअल सोच को महत्व देता है। हालाँकि GAT आसान नहीं है, अधिकांश अभ्यर्थी इसके भारांक को कम आँकते हैं और पिछड़ जाते हैं। कोचिंग सेंटर CAT की तैयारी पर ज़्यादा ज़ोर देते हैं पर अक्सर GAT रणनीति की अनदेखी करते हैं, जिससे अभ्यर्थियों की असली रैंक गिर जाती है।",
     campuses: [
-      'NIFT दिल्ली — फ़्लैगशिप कैंपस', 'NIFT मुंबई — 280 सीटें', 'NIFT बेंगलुरु', 'NIFT हैदराबाद', 'NIFT चेन्नई', 'NIFT कोलकाता', 'NIFT गांधीनगर', 'NIFT पटना', 'NIFT रायबरेली', 'NIFT शिलॉन्ग', 'NIFT भोपाल', 'NIFT जोधपुर', 'NIFT कांगड़ा', 'NIFT कन्नूर', 'NIFT श्रीनगर', 'NIFT दमन'
+      'NIFT दिल्ली, फ़्लैगशिप कैंपस', 'NIFT मुंबई, 280 सीटें', 'NIFT बेंगलुरु', 'NIFT हैदराबाद', 'NIFT चेन्नई', 'NIFT कोलकाता', 'NIFT गांधीनगर', 'NIFT पटना', 'NIFT रायबरेली', 'NIFT शिलॉन्ग', 'NIFT भोपाल', 'NIFT जोधपुर', 'NIFT कांगड़ा', 'NIFT कन्नूर', 'NIFT श्रीनगर', 'NIFT दमन'
     ],
     situationLabel: "सिचुएशन टेस्ट चेतावनी:",
     situationBody:
-      " शॉर्टलिस्ट हुए B.Des अभ्यर्थियों को सिचुएशन टेस्ट के लिए बुलाया जाता है — एक प्रैक्टिकल स्टूडियो टेस्ट जिसमें आप दी गई सामग्री से मॉडल बनाते हैं। यह NIFT कैंपसों में होता है और एक निर्णायक चरण है जिसके लिए कोचिंग सेंटर शायद ही तैयारी कराते हैं। यहाँ ड्रॉइंग कौशल से ज़्यादा आपकी सामग्री संभालने की क्षमता, 3D सोच और दबाव में समय प्रबंधन मायने रखता है।",
-    guidesHeading: "NIFT पर सब कुछ — WhatNow गाइड्स",
+      " शॉर्टलिस्ट हुए B.Des अभ्यर्थियों को सिचुएशन टेस्ट के लिए बुलाया जाता है, एक प्रैक्टिकल स्टूडियो टेस्ट जिसमें आप दी गई सामग्री से मॉडल बनाते हैं। यह NIFT कैंपसों में होता है और एक निर्णायक चरण है जिसके लिए कोचिंग सेंटर शायद ही तैयारी कराते हैं। यहाँ ड्रॉइंग कौशल से ज़्यादा आपकी सामग्री संभालने की क्षमता, 3D सोच और दबाव में समय प्रबंधन मायने रखता है।",
+    guidesHeading: "NIFT पर सब कुछ, WhatNow गाइड्स",
     readyToRead: "✓ पढ़ने के लिए तैयार",
-    card1Title: "यह क्या है — पूरा ब्यौरा",
+    card1Title: "यह क्या है, पूरा ब्यौरा",
     card1Body:
       "NIFT प्रवेश परीक्षा के बारे में सब कुछ: CAT और GAT पेपर पैटर्न, अंकन योजना, पात्रता मानदंड (आयु सीमा, स्ट्रीम आवश्यकताएँ), सभी 16 कैंपस प्रोफ़ाइल, श्रेणी-वार सीट मैट्रिक्स, काउंसलिंग प्रक्रिया, और क्लोज़िंग रैंक असल में कैसी दिखती हैं।",
-    card2Title: "क्या यह आपके लिए है — उपयुक्तता जाँच",
+    card2Title: "क्या यह आपके लिए है, उपयुक्तता जाँच",
     card2Body:
       "क्या आपको वाकई NIFT का लक्ष्य रखना चाहिए? यहाँ किस तरह के छात्र फलते-फूलते हैं और किन्हें पछतावा होता है? फ़ैशन इंडस्ट्री की नौकरियों की हकीकत, वेतन की उम्मीदें, और क्या यह निवेश आपकी आर्थिक पृष्ठभूमि के लिए सही है। प्रतिबद्ध होने से पहले एक ईमानदार आत्म-मूल्यांकन।",
-    card3Title: "संसाधन — CAT, GAT और सिचुएशन टेस्ट तैयारी",
+    card3Title: "संसाधन, CAT, GAT और सिचुएशन टेस्ट तैयारी",
     card3Body:
       "CAT (ड्रॉइंग, रंग सिद्धांत, स्थानिक तर्क) और GAT (मात्रात्मक, मौखिक, सामान्य ज्ञान) के लिए विस्तृत सिलेबस ब्रेकडाउन। पिछले पेपर, मॉक टेस्ट, कोचिंग बनाम सेल्फ़-स्टडी विश्लेषण, और एक व्यावहारिक सप्ताह-दर-सप्ताह तैयारी रोडमैप। साथ ही: सिचुएशन टेस्ट की असल तैयारी कैसे करें।",
     card4Title: "फ़ीस, स्कॉलरशिप और ROI",
     card4Body:
       "सभी 16 कैंपसों की पूरी फ़ीस संरचना, सरकारी स्कॉलरशिप योजनाएँ, श्रेणी-वार फ़ीस छूट, एजुकेशन लोन विकल्प, और एक ईमानदार रिटर्न-ऑन-इन्वेस्टमेंट विश्लेषण: एक NIFT स्नातक विभिन्न विशेषज्ञताओं में 1, 3 और 5 साल में असल में कितना कमाता है।",
-    card5Title: "अपने माता-पिता को मनाएँ — असली डेटा के साथ",
+    card5Title: "अपने माता-पिता को मनाएँ, असली डेटा के साथ",
     card5Body:
-      "फ़ैशन कोई जुआ नहीं है — पर आपको उन्हें गणित दिखाना होगा। यह गाइड आपको प्लेसमेंट आँकड़े, बाइंग हाउस के शुरुआती पैकेज, और नौकरी की स्थिरता पर आपत्तियों को संभालने का तरीका देती है।",
+      "फ़ैशन कोई जुआ नहीं है, पर आपको उन्हें गणित दिखाना होगा। यह गाइड आपको प्लेसमेंट आँकड़े, बाइंग हाउस के शुरुआती पैकेज, और नौकरी की स्थिरता पर आपत्तियों को संभालने का तरीका देती है।",
   },
 } as const;
 

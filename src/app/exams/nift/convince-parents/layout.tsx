@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd, faqJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "NIFT — Convince Parents | WhatNow",
+  title: "NIFT, Convince Parents | WhatNow",
   description:
     "Equipping students with retail industry placements statistics, career stability metrics, and logical talking points to align parents on fashion careers.",
   path: "/exams/nift/convince-parents",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "NIFT — Convince Parents | WhatNow",
+          title: "NIFT, Convince Parents | WhatNow",
           description:
             "Equipping students with retail industry placements statistics, career stability metrics, and logical talking points to align parents on fashion careers.",
           path: "/exams/nift/convince-parents",

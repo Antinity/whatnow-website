@@ -21,7 +21,7 @@ export async function generateMetadata({
   if (!v) return {};
   const draft = v.status !== "published" || !v.consent;
   const path = `/careers/${VERTICAL}/voices/${slug}`;
-  const title = `${v.name} — ${v.rank} | Real Voices`;
+  const title = `${v.name}, ${v.rank} | Real Voices`;
   const ogTitle = `Real Voices: ${v.name}, ${v.rank}`;
   return {
     title,

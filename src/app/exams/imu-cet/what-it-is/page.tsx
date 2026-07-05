@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbImuCet: "IMU CET",
     crumbHere: "What It Is",
-    headerTitle: "IMU CET — The Maritime Entrance",
+    headerTitle: "IMU CET, The Maritime Entrance",
     sectionLabel: "Section",
     s1Title: "The 200-Question CBT Pattern",
     s1Body:
@@ -34,7 +34,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbImuCet: "IMU CET",
     crumbHere: "यह क्या है",
-    headerTitle: "IMU CET — मैरीटाइम प्रवेश परीक्षा",
+    headerTitle: "IMU CET, मैरीटाइम प्रवेश परीक्षा",
     sectionLabel: "खंड",
     s1Title: "200 प्रश्नों वाला CBT प्रारूप",
     s1Body:

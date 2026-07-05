@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbNift: "NIFT",
     crumbHere: "What It Is",
-    headerTitle: "NIFT Entrance — What It Is",
+    headerTitle: "NIFT Entrance, What It Is",
     sectionLabel: "Section",
     s1Title: "The basics",
     s1Body:
@@ -59,7 +59,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbNift: "NIFT",
     crumbHere: "यह क्या है",
-    headerTitle: "NIFT प्रवेश परीक्षा — यह क्या है",
+    headerTitle: "NIFT प्रवेश परीक्षा, यह क्या है",
     sectionLabel: "खंड",
     s1Title: "मूल बातें",
     s1Body:

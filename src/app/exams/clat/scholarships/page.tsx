@@ -11,7 +11,7 @@ const translations = {
     crumbHere: "Fees & Scholarships",
     sectionLabel: "Section",
     noteLabel: "Note:",
-    headerTitle: "CLAT — NLU Fees & Scholarships",
+    headerTitle: "CLAT, NLU Fees & Scholarships",
     s1Title: "What does studying at an NLU cost?",
     s1Intro:
       "National Law Universities (NLUs) are autonomous public institutions, but they receive minimal state funding compared to IITs. Consequently, NLU fee structures are relatively high, averaging ₹2.5L to ₹3.5L annually. This covers tuition, library access, residential facilities, and university utilities.",
@@ -58,7 +58,7 @@ const translations = {
     crumbHere: "फीस और छात्रवृत्ति",
     sectionLabel: "खंड",
     noteLabel: "नोट:",
-    headerTitle: "CLAT — NLU फीस और छात्रवृत्ति",
+    headerTitle: "CLAT, NLU फीस और छात्रवृत्ति",
     s1Title: "NLU में पढ़ाई का खर्च कितना है?",
     s1Intro:
       "National Law Universities (NLUs) स्वायत्त सार्वजनिक संस्थान हैं, लेकिन IITs की तुलना में इन्हें बहुत कम राज्य अनुदान मिलता है। इसके परिणामस्वरूप NLU की फीस अपेक्षाकृत अधिक है, औसतन सालाना ₹2.5L से ₹3.5L। इसमें ट्यूशन, लाइब्रेरी एक्सेस, आवासीय सुविधाएँ और विश्वविद्यालय की सुविधाएँ शामिल हैं।",

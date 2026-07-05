@@ -33,16 +33,16 @@ const translations = {
       {
         id: "scope",
         heading: "Scope",
-        body: `This Content Policy covers everything published on whatnowindia.vercel.app — guides, articles, exam and career data, and the copy across the site — as well as content shared in community spaces we run, such as our Discord.
+        body: `This Content Policy covers everything published on whatnowindia.vercel.app, guides, articles, exam and career data, and the copy across the site, as well as content shared in community spaces we run, such as our Discord.
 
 WhatNow is operated by Vasu, an individual based in Hyderabad, Telangana, India. WhatNow is free, independent, and informational. It is not professional, career, legal, financial, or admissions advice.`,
       },
       {
         id: "our-content",
         heading: "Our Content",
-        body: `Our guides are written to be honest, complete, and useful to a confused 17-year-old — not to sell a course, a college, or a career path. We publish entry routes, eligibility, costs, salaries, and "is this for you?" reality checks, including the parts that might talk you out of a path.
+        body: `Our guides are written to be honest, complete, and useful to a confused 17-year-old, not to sell a course, a college, or a career path. We publish entry routes, eligibility, costs, salaries, and "is this for you?" reality checks, including the parts that might talk you out of a path.
 
-Where we state a fact — a cut-off, a fee, a seat count, an exam pattern — it should be traceable to an official source, and we link to it where we can. Official sources are always the source of truth and override anything on WhatNow.`,
+Where we state a fact, a cut-off, a fee, a seat count, an exam pattern, it should be traceable to an official source, and we link to it where we can. Official sources are always the source of truth and override anything on WhatNow.`,
       },
       {
         id: "accuracy",
@@ -54,7 +54,7 @@ If you spot an error, tell us at ${EMAIL} and we will review and fix it. Materia
       {
         id: "community",
         heading: "Community Content",
-        body: `In community spaces we run — primarily our Discord — you are responsible for what you post. To keep these spaces useful and safe, especially for the students and minors who use them, the following are not allowed:`,
+        body: `In community spaces we run, primarily our Discord, you are responsible for what you post. To keep these spaces useful and safe, especially for the students and minors who use them, the following are not allowed:`,
       },
       {
         id: "community-rules",
@@ -71,7 +71,7 @@ If you spot an error, tell us at ${EMAIL} and we will review and fix it. Materia
       {
         id: "community-action",
         heading: "",
-        body: `We may remove content, and restrict or remove members, that breaks these rules — usually without notice where the content is harmful. Community content reflects the views of whoever posted it, not WhatNow.`,
+        body: `We may remove content, and restrict or remove members, that breaks these rules, usually without notice where the content is harmful. Community content reflects the views of whoever posted it, not WhatNow.`,
       },
       {
         id: "ip",
@@ -85,14 +85,14 @@ Do not republish whole guides, scrape the site at scale, or pass our work off as
         heading: "Use of AI",
         body: `We use software tools, which may include AI assistants, to help with drafting, research, and code. We do not publish unreviewed machine-generated guidance. A human decides what goes live, checks facts against official sources, and is accountable for it.
 
-Our standard is simple: WhatNow should read like a real person made it for you — because one did.`,
+Our standard is simple: WhatNow should read like a real person made it for you, because one did.`,
       },
       {
         id: "reporting",
         heading: "Reporting and Takedown",
         body: `To report content that is inaccurate, harmful, infringing, or otherwise breaks this policy, email ${EMAIL}. Tell us the page or message, what the problem is, and (for copyright) proof that you hold the rights.
 
-We review reports within a reasonable time and act where the report is valid — correcting, adding context, or removing the content.`,
+We review reports within a reasonable time and act where the report is valid, correcting, adding context, or removing the content.`,
       },
       {
         id: "changes",
@@ -111,7 +111,7 @@ We review reports within a reasonable time and act where the report is valid —
     title: "सामग्री नीति",
     lastUpdated: "अंतिम अपडेट: 18 जून 2026",
     pendingNotice:
-      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है — अंग्रेज़ी संस्करण आधिकारिक है।",
+      "यह पृष्ठ अंग्रेज़ी में है। हिंदी अनुवाद शीघ्र आ रहा है, अंग्रेज़ी संस्करण आधिकारिक है।",
     intro: null as string | null,
     toc: [
       { id: "scope", label: "दायरा" },

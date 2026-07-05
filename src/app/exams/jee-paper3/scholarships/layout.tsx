@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "JEE Main Paper 3 — SPA Fees, Seat Matrix & ROI | WhatNow",
+  title: "JEE Main Paper 3, SPA Fees, Seat Matrix & ROI | WhatNow",
   description:
     "Seat distribution across SPA Delhi, Bhopal, Vijayawada, fee guidelines, and financial support schemes.",
   path: "/exams/jee-paper3/scholarships",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "JEE Main Paper 3 — SPA Fees, Seat Matrix & ROI | WhatNow",
+          title: "JEE Main Paper 3, SPA Fees, Seat Matrix & ROI | WhatNow",
           description:
             "Seat distribution across SPA Delhi, Bhopal, Vijayawada, fee guidelines, and financial support schemes.",
           path: "/exams/jee-paper3/scholarships",

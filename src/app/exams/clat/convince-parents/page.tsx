@@ -10,7 +10,7 @@ const translations = {
     crumbClat: "CLAT",
     crumbHere: "Convince Parents",
     sectionLabel: "Section",
-    headerTitle: "CLAT — Talking to Your Parents",
+    headerTitle: "CLAT, Talking to Your Parents",
     s1Title: "Objection 1: 'Lawyers only succeed if they have family connections'",
     s1Intro:
       "This is true for traditional courtroom practice, but entirely false for Corporate Law Firms.",
@@ -43,7 +43,7 @@ const translations = {
     crumbClat: "CLAT",
     crumbHere: "माता-पिता को मनाएँ",
     sectionLabel: "खंड",
-    headerTitle: "CLAT — अपने माता-पिता से बात करना",
+    headerTitle: "CLAT, अपने माता-पिता से बात करना",
     s1Title: "आपत्ति 1: 'वकील केवल तभी सफल होते हैं जब उनके पारिवारिक संबंध हों'",
     s1Intro:
       "यह पारंपरिक कोर्टरूम प्रैक्टिस के लिए सच है, लेकिन कॉर्पोरेट लॉ फर्मों के लिए पूरी तरह गलत है।",

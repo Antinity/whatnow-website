@@ -10,7 +10,7 @@ const translations = {
     crumbClat: "CLAT",
     crumbHere: "Is It For You?",
     sectionLabel: "Section",
-    headerTitle: "CLAT — Is Law the Right Choice?",
+    headerTitle: "CLAT, Is Law the Right Choice?",
     s1Title: "Corporate Desk vs Courtroom Litigation",
     s1Intro:
       "Indian legal professions are divided into two distinct lifestyles. Ensure you understand what you are targeting before enrolling:",
@@ -39,7 +39,7 @@ const translations = {
     crumbClat: "CLAT",
     crumbHere: "क्या यह आपके लिए है?",
     sectionLabel: "खंड",
-    headerTitle: "CLAT — क्या लॉ सही विकल्प है?",
+    headerTitle: "CLAT, क्या लॉ सही विकल्प है?",
     s1Title: "कॉर्पोरेट डेस्क बनाम कोर्टरूम लिटिगेशन",
     s1Intro:
       "भारतीय विधिक पेशे दो अलग-अलग जीवनशैलियों में बँटे हैं। दाखिले से पहले सुनिश्चित करें कि आप किसे लक्ष्य बना रहे हैं:",

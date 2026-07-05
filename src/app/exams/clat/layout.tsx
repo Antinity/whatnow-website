@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "CLAT — Law Entrance Exam | WhatNow",
+  title: "CLAT, Law Entrance Exam | WhatNow",
   description:
     "Common Law Admission Test for admission to 5-year integrated BA LLB and BBA LLB programs across 24 premium National Law Universities (NLUs) in India.",
   path: "/exams/clat",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "CLAT — Law Entrance Exam | WhatNow",
+          title: "CLAT, Law Entrance Exam | WhatNow",
           description:
             "Common Law Admission Test for admission to 5-year integrated BA LLB and BBA LLB programs across 24 premium National Law Universities (NLUs) in India.",
           path: "/exams/clat",

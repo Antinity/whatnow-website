@@ -3,7 +3,7 @@ import { pageMeta, guideJsonLd, faqJsonLd } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
 export const metadata = pageMeta({
-  title: "UCEED — Convince Parents | WhatNow",
+  title: "UCEED, Convince Parents | WhatNow",
   description:
     "Equipping students with real IIT placement statistics, average starting packages, and logical arguments to convince parents about design careers.",
   path: "/exams/uceed/convince-parents",
@@ -14,7 +14,7 @@ export default function Layout({ children }: { children: ReactNode }) {
     <>
       <JsonLd
         data={guideJsonLd({
-          title: "UCEED — Convince Parents | WhatNow",
+          title: "UCEED, Convince Parents | WhatNow",
           description:
             "Equipping students with real IIT placement statistics, average starting packages, and logical arguments to convince parents about design careers.",
           path: "/exams/uceed/convince-parents",

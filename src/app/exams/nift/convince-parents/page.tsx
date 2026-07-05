@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbNift: "NIFT",
     crumbHere: "Convince Parents",
-    headerTitle: "NIFT — Talking to Your Parents",
+    headerTitle: "NIFT, Talking to Your Parents",
     sectionLabel: "Section",
     s1Title: "Objection 1: 'Fashion has no job security'",
     s1Body:
@@ -38,7 +38,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbNift: "NIFT",
     crumbHere: "माता-पिता को मनाएँ",
-    headerTitle: "NIFT — अपने माता-पिता से बात करना",
+    headerTitle: "NIFT, अपने माता-पिता से बात करना",
     sectionLabel: "खंड",
     s1Title: "आपत्ति 1: 'फ़ैशन में नौकरी की कोई सुरक्षा नहीं'",
     s1Body:

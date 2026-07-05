@@ -4,10 +4,10 @@ import type { MetadataRoute } from "next";
 // and linked from <head>. Improves mobile install + is a minor SEO/quality signal.
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "WhatNow — Honest career & exam guidance for India",
+    name: "WhatNow, Honest career & exam guidance for India",
     short_name: "WhatNow",
     description:
-      "Honest guides to every course, career, and entrance exam — from people who don't earn a cut when you choose.",
+      "Honest guides to every course, career, and entrance exam, from people who don't earn a cut when you choose.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

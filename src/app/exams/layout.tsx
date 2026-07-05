@@ -6,23 +6,23 @@ import { SITE_URL } from "@/lib/seo";
 export const metadata: Metadata = {
   title: { absolute: "Exams | WhatNow" },
   description:
-    "Structured guides to entrance exams in India — CLAT, UCEED, NIFT, IMU-CET and JEE Paper 3 — covering pattern, prep resources, fees, scholarships and how to convince your parents.",
+    "Structured guides to entrance exams in India, CLAT, UCEED, NIFT, IMU-CET and JEE Paper 3, covering pattern, prep resources, fees, scholarships and how to convince your parents.",
   alternates: { canonical: "/exams" },
   openGraph: {
     title: "Exams | WhatNow",
     description:
-      "Structured guides to entrance exams in India — pattern, prep, fees, scholarships and more.",
+      "Structured guides to entrance exams in India, pattern, prep, fees, scholarships and more.",
     url: "https://whatnowindia.vercel.app/exams",
     type: "website",
   },
 };
 
 const EXAMS = [
-  { name: "CLAT — Common Law Admission Test", path: "/exams/clat" },
-  { name: "IMU CET — Merchant Navy Entrance Exam", path: "/exams/imu-cet" },
-  { name: "JEE Paper 3 (B.Plan) — Planning Entrance", path: "/exams/jee-paper3" },
-  { name: "NIFT Entrance Exam — Fashion & Design", path: "/exams/nift" },
-  { name: "UCEED — Design Aptitude Test", path: "/exams/uceed" },
+  { name: "CLAT, Common Law Admission Test", path: "/exams/clat" },
+  { name: "IMU CET, Merchant Navy Entrance Exam", path: "/exams/imu-cet" },
+  { name: "JEE Paper 3 (B.Plan), Planning Entrance", path: "/exams/jee-paper3" },
+  { name: "NIFT Entrance Exam, Fashion & Design", path: "/exams/nift" },
+  { name: "UCEED, Design Aptitude Test", path: "/exams/uceed" },
 ];
 
 const examsJsonLd = {
@@ -32,7 +32,7 @@ const examsJsonLd = {
       "@type": "CollectionPage",
       "@id": `${SITE_URL}/exams`,
       url: `${SITE_URL}/exams`,
-      name: "Entrance Exam Guides — WhatNow",
+      name: "Entrance Exam Guides, WhatNow",
       description:
         "Structured, sponsor-free guides to entrance exams in India: pattern, prep, fees, scholarships and more.",
       inLanguage: "en-IN",

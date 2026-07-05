@@ -9,7 +9,7 @@ const translations = {
     crumbExams: "Exams",
     crumbImuCet: "IMU CET",
     crumbHere: "Prep",
-    headerTitle: "IMU CET — Preparation Strategy",
+    headerTitle: "IMU CET, Preparation Strategy",
     sectionLabel: "Section",
     s1Title: "Core Academic Preparation (Class 11 & 12 NCERT)",
     s1Body:
@@ -33,7 +33,7 @@ const translations = {
     ],
     s2Title: "Shipping Company Sponsorship Interview Preparation",
     s2Body:
-      "Securing a sponsorship requires clearing the shipping company's own online test and interview. The exam rank alone is not enough — most serious candidates pursue sponsorship in parallel with their IMU CET prep.",
+      "Securing a sponsorship requires clearing the shipping company's own online test and interview. The exam rank alone is not enough, most serious candidates pursue sponsorship in parallel with their IMU CET prep.",
     s2Heading: "Interview Key Areas:",
     s2BoxBody:
       "Prepare for basic physics/machinery questions (e.g. how a 4-stroke engine works, buoyancy principles, gears, and pulley systems). The interviewer will evaluate your communication skills, physical discipline, and suitability for long isolation onboard cargo ships. Show confidence, clear speech, and solid posture.",
@@ -49,7 +49,7 @@ const translations = {
     crumbExams: "परीक्षाएँ",
     crumbImuCet: "IMU CET",
     crumbHere: "तैयारी",
-    headerTitle: "IMU CET — तैयारी रणनीति",
+    headerTitle: "IMU CET, तैयारी रणनीति",
     sectionLabel: "खंड",
     s1Title: "मूल शैक्षणिक तैयारी (कक्षा 11 और 12 NCERT)",
     s1Body:
@@ -73,7 +73,7 @@ const translations = {
     ],
     s2Title: "शिपिंग कंपनी स्पॉन्सरशिप साक्षात्कार की तैयारी",
     s2Body:
-      "स्पॉन्सरशिप हासिल करने के लिए शिपिंग कंपनी की अपनी ऑनलाइन परीक्षा और साक्षात्कार पास करना आवश्यक है। अकेले परीक्षा रैंक पर्याप्त नहीं है — अधिकांश गंभीर उम्मीदवार अपनी IMU CET तैयारी के साथ-साथ स्पॉन्सरशिप का प्रयास करते हैं।",
+      "स्पॉन्सरशिप हासिल करने के लिए शिपिंग कंपनी की अपनी ऑनलाइन परीक्षा और साक्षात्कार पास करना आवश्यक है। अकेले परीक्षा रैंक पर्याप्त नहीं है, अधिकांश गंभीर उम्मीदवार अपनी IMU CET तैयारी के साथ-साथ स्पॉन्सरशिप का प्रयास करते हैं।",
     s2Heading: "साक्षात्कार के मुख्य क्षेत्र:",
     s2BoxBody:
       "बुनियादी भौतिकी/मशीनरी प्रश्नों के लिए तैयारी करें (जैसे 4-स्ट्रोक इंजन कैसे काम करता है, उत्प्लावन सिद्धांत, गियर और पुली सिस्टम)। साक्षात्कारकर्ता आपके संचार कौशल, शारीरिक अनुशासन और कार्गो जहाज़ों पर लंबे अकेलेपन के लिए उपयुक्तता का मूल्यांकन करेगा। आत्मविश्वास, स्पष्ट वाणी और मज़बूत मुद्रा दिखाएँ।",
