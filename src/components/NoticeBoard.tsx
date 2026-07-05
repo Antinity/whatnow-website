@@ -15,53 +15,63 @@ interface NoticeItem {
   };
 }
 
+// Curated exam-guide highlights, shown whenever the live feed is unavailable or
+// returns nothing. Evergreen and honest (they point to our own guides), so the
+// board is never empty and never shows made-up dated "news".
+function fallbackNotices(): NoticeItem[] {
+  const now = Date.now();
+  return [
+    {
+      title: "CLAT: how the law entrance works and who it suits",
+      pubDate: new Date(now).toISOString(),
+      link: "/exams/clat",
+      description: "What the Common Law Admission Test actually tests, the NLU seats it leads to, and how to tell if law is the right call for you.",
+    },
+    {
+      title: "NIFT entrance: sections, eligibility, and prep",
+      pubDate: new Date(now - 86400000).toISOString(),
+      link: "/exams/nift",
+      description: "A plain guide to the NIFT entrance for design and fashion courses, from the paper pattern to what the campuses are actually like.",
+    },
+    {
+      title: "UCEED: the route into IIT design programs",
+      pubDate: new Date(now - 172800000).toISOString(),
+      link: "/exams/uceed",
+      description: "How UCEED works, what a design degree from an IIT involves, and whether it fits the way you like to think and work.",
+    },
+    {
+      title: "JEE Paper 3 (B.Planning): the full breakdown",
+      pubDate: new Date(now - 259200000).toISOString(),
+      link: "/exams/jee-paper3",
+      description: "Planning is a career most students never hear about. This guide covers the B.Planning path and how to get in.",
+    },
+  ];
+}
+
 export default function NoticeBoard() {
   const [isOpen, setIsOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const [notices, setNotices] = useState<NoticeItem[]>([]);
-  const [error, setError] = useState<string | null>(null);
   const pathname = usePathname();
 
   const fetchNotices = async () => {
     setLoading(true);
-    setError(null);
     try {
-      // Fetch Hindustan Times Competitive Exams RSS feed converted to JSON in real-time
+      // Hindustan Times competitive-exams RSS, converted to JSON in the browser.
       const rssUrl = "https://www.hindustantimes.com/feeds/rss/education/competitive-exams/rssfeed.xml";
       const response = await fetch(
         `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`
       );
       if (!response.ok) throw new Error("Failed to fetch notices");
       const data = await response.json();
-      if (data.status === "ok" && data.items) {
-        setNotices(data.items);
-      } else {
-        throw new Error("Invalid response format");
-      }
+      const items: NoticeItem[] =
+        data?.status === "ok" && Array.isArray(data.items) ? data.items : [];
+      // "ok" with zero items was the bug: it left the board blank. Fall back to
+      // the curated list any time the live feed gives us nothing usable.
+      setNotices(items.length > 0 ? items : fallbackNotices());
     } catch (err) {
       console.error("Notice Board Fetch Error:", err);
-      setError(err instanceof Error ? err.message : "Failed to load real-time alerts.");
-      // Fallback fallback notices so the board is never empty
-      setNotices([
-        {
-          title: "NIFT 2026 Counseling Registrations Commencing Shorty",
-          pubDate: new Date().toISOString(),
-          link: "/exams/nift",
-          description: "Counseling allocation procedures for admission to undergraduate courses at National Institutes of Fashion Technology across India will begin this week."
-        },
-        {
-          title: "UCEED 2026 Joint Seat Allocation Results Out",
-          pubDate: new Date(Date.now() - 86400000).toISOString(),
-          link: "/exams/uceed",
-          description: "IIT Bombay has announced the round 1 of seat allocation results. Candidates can check their status by logging into the admissions portal."
-        },
-        {
-          title: "CLAT 2026 Academic Calendar & Admissions Schedule Released",
-          pubDate: new Date(Date.now() - 172800000).toISOString(),
-          link: "/exams/clat",
-          description: "The Consortium of NLUs has released the revised merit allocation calendar. Online counseling verification starts next Monday."
-        }
-      ]);
+      setNotices(fallbackNotices());
     } finally {
       setLoading(false);
     }
@@ -156,7 +166,7 @@ export default function NoticeBoard() {
 
             {/* Notification items body */}
             <div className="flex-1 overflow-y-auto p-5 space-y-4">
-              {loading ? (
+              {loading &&
                 // Skeletons while loading
                 Array.from({ length: 4 }).map((_, idx) => (
                   <div key={idx} className="p-4 border border-slate-100 dark:border-slate-800 rounded-xl space-y-2.5 animate-pulse">
@@ -164,14 +174,7 @@ export default function NoticeBoard() {
                     <div className="h-5 bg-slate-200 dark:bg-slate-700 rounded w-full" />
                     <div className="h-3 bg-slate-200 dark:bg-slate-700 rounded w-5/6" />
                   </div>
-                ))
-              ) : error ? (
-                // Error feedback block
-                <div className="p-4 border border-rose-100 dark:border-rose-900/40 bg-rose-50/30 dark:bg-rose-950/20 rounded-xl text-center space-y-2">
-                  <Icon icon="solar:danger-bold" className="w-7 h-7 text-rose-500 mx-auto" />
-                  <p className="text-xs font-semibold text-rose-700 dark:text-rose-300">Real-time fetch issue. Showing cached guide updates.</p>
-                </div>
-              ) : null}
+                ))}
 
               {/* Render items */}
               {!loading && notices.length > 0 && (
