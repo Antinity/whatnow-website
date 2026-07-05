@@ -48,7 +48,7 @@ export const VOICES: Voice[] = [
       },
       {
         q: "What are the steps from Class 12 to your first contract?",
-        a: "There are three departments, Deck, Engine, and Rating. For Deck and Engine you go through IMU CET or a DG Shipping–approved college (DNS, B.Sc Nautical Science, or B.Tech Marine Engineering). For Ratings, after Class 12 you do a General Purpose Rating (GPR) course at a marine college.",
+        a: "There are three departments: Deck, Engine, and Rating. For Deck and Engine you go through IMU CET or a DG Shipping–approved college (DNS, B.Sc Nautical Science, or B.Tech Marine Engineering). For Ratings, after Class 12 you do a General Purpose Rating (GPR) course at a marine college.",
       },
       {
         q: "IMU CET or the private-college route, how should someone think about it?",

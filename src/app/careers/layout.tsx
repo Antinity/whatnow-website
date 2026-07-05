@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Careers | WhatNow",
     description:
-      "Deep-dive guides to non-traditional careers in India, entry routes, colleges, salaries and honest reality checks.",
+      "Deep-dive guides to non-traditional careers in India: entry routes, colleges, salaries and honest reality checks.",
     url: "https://whatnowindia.vercel.app/careers",
     type: "website",
   },

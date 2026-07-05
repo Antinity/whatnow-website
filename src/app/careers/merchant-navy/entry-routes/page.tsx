@@ -297,7 +297,7 @@ export default function MerchantNavyEntryRoutesPage() {
           </p>
 
           <CadetQuote>
-            &ldquo;There are three departments, Deck, Engine, and Rating. For Ratings, after Class 12 you do a General Purpose Rating course at a marine college.&rdquo;
+            &ldquo;There are three departments: Deck, Engine, and Rating. For Ratings, after Class 12 you do a General Purpose Rating course at a marine college.&rdquo;
           </CadetQuote>
 
           <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8 space-y-5">
@@ -316,7 +316,7 @@ export default function MerchantNavyEntryRoutesPage() {
             <div>
               <div className="font-black text-neutral-dark mb-1">Eligibility</div>
               <p className="text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
-                <strong>Class 10 pass</strong> with English, Maths &amp; Science (~40% aggregate), <em>or</em> Class 12 in any stream (~40%); English ≥ 40%. Age <strong>17.5&ndash;25</strong>. DG medical including <strong>6/6 unaided eyesight and no colour blindness</strong>. Some institutes set a higher bar, IMI, for instance, asks for 50% and PCM in Class 12 (
+                <strong>Class 10 pass</strong> with English, Maths &amp; Science (~40% aggregate), <em>or</em> Class 12 in any stream (~40%); English ≥ 40%. Age <strong>17.5&ndash;25</strong>. DG medical including <strong>6/6 unaided eyesight and no colour blindness</strong>. Some institutes set a higher bar: IMI, for instance, asks for 50% and PCM in Class 12 (
                 <a href="https://mti.shipindia.com/courses/gp-rating-leading-to-2nd-mate-ncv/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">SCI MTI</a>,{" "}
                 <a href="https://imi.edu.in/course/pre-sea-courses/gp-rating/" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">IMI</a>).
               </p>

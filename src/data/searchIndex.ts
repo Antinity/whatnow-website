@@ -28,7 +28,7 @@ export const SEARCH_INDEX: SearchItem[] = [
   {
     title: "Real Voices",
     category: "General",
-    description: "First-person, unfiltered interviews with professionals in non-traditional careers, salaries, daily grinds, steps, and real challenges.",
+    description: "First-person, unfiltered interviews with professionals in non-traditional careers: salaries, daily grinds, steps, and real challenges.",
     href: "/voices",
     keywords: ["real voices", "interviews", "career stories", "abhay singh", "deck cadet", "professionals", "unfiltered", "career experiences"],
     status: "ready"

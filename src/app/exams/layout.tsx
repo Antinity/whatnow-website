@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Exams | WhatNow",
     description:
-      "Structured guides to entrance exams in India, pattern, prep, fees, scholarships and more.",
+      "Structured guides to entrance exams in India: pattern, prep, fees, scholarships and more.",
     url: "https://whatnowindia.vercel.app/exams",
     type: "website",
   },

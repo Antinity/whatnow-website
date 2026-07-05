@@ -27,7 +27,7 @@ const translations = {
     relatedCta: "View Career",
     whatIsHeading: "What is UCEED",
     whatIsP1: "UCEED, Undergraduate Common Entrance Exam for Design, is conducted by IIT Bombay every January. Clear it, and you're in the running for a Bachelor of Design seat at one of seven IITs and IIITDM Jabalpur. It's the only route into IIT design programs at the undergraduate level.",
-    whatIsP2: "Unlike JEE, UCEED is open to students from any stream, Science, Commerce, Arts and Humanities. The exam tests visual thinking, spatial reasoning, design sensitivity, and drawing, not Physics or Chemistry. If you've spent years wondering whether design is where you belong, this is the exam you're looking for.",
+    whatIsP2: "Unlike JEE, UCEED is open to students from any stream: Science, Commerce, Arts and Humanities. The exam tests visual thinking, spatial reasoning, design sensitivity, and drawing, not Physics or Chemistry. If you've spent years wondering whether design is where you belong, this is the exam you're looking for.",
     whatIsP3: "The catch: 245 seats. Around 15,000 aspirants. Only about 36% even clear the first-round cutoff to have their Part B (drawing) evaluated. This guide exists to make sure you understand the system before you walk in.",
     institutes: [
       "IIT Bombay, 37 seats",

@@ -8,7 +8,7 @@ const CONTENT = `# WhatNow
 > Free, honest, non-sponsored career and entrance-exam guidance for Indian students after Class 10/12. Bilingual (English / हिन्दी). No coaching agenda and no affiliate links, the guidance comes from people who don't earn a cut when a student chooses. Every factual claim is meant to be traceable to an official source.
 
 ## Exams
-- [Exams overview](${BASE}/exams): Structured guides to Indian entrance exams, pattern, prep, fees, scholarships, and how to convince parents.
+- [Exams overview](${BASE}/exams): Structured guides to Indian entrance exams: pattern, prep, fees, scholarships, and how to convince parents.
 - [CLAT, Law entrance](${BASE}/exams/clat): The Common Law Admission Test for the National Law Universities (NLUs); 5-year integrated BA/BBA LLB.
 - [CLAT, exam pattern & syllabus](${BASE}/exams/clat/what-it-is): 120 questions in 2 hours, section weightage, marking scheme, eligibility.
 - [CLAT, is it for you? (vs AILET)](${BASE}/exams/clat/is-it-for-you): Suitability for law, corporate vs litigation lifestyle, CLAT vs AILET.

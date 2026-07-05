@@ -11,7 +11,7 @@ const translations = {
     sectionLabel: "Section",
     headerTitle: "UCEED, Scholarships",
     s1Title: "What does B.Des at an IIT actually cost?",
-    s1Intro: "The fee structure varies by institute. Here's a rough overview. The most important thing to understand: the tuition fee is the waiveable part, hostel, mess, and activity fees are separate and not typically waived.",
+    s1Intro: "The fee structure varies by institute. Here's a rough overview. The most important thing to understand: the tuition fee is the waiveable part: hostel, mess, and activity fees are separate and not typically waived.",
     thInstitute: "Institute",
     thTotalFees: "Approx. total fees (4 years)",
     thScFees: "SC/ST/PwD fees",

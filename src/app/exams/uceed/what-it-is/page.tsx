@@ -86,7 +86,7 @@ const translations = {
       ],
       [
         "Practical and Scientific Knowledge",
-        "How everyday objects work, mechanisms, materials, physics of daily life. Basic engineering and science intuition, not textbook formulae.",
+        "How everyday objects work: mechanisms, materials, physics of daily life. Basic engineering and science intuition, not textbook formulae.",
       ],
       [
         "Observation and Design Sensitivity",
@@ -202,7 +202,7 @@ const translations = {
         seats: "20 seats",
         dept: "Department of Design, New Delhi",
         paras: [
-          "The capital gives IIT Delhi a location advantage no other institute has, direct access to government, policy, and every major consultancy and firm in India. The B.Des program is explicitly human-centred: studio-based learning, multidisciplinary collaborations, and strong industry interface.",
+          "The capital gives IIT Delhi a location advantage no other institute has: direct access to government, policy, and every major consultancy and firm in India. The B.Des program is explicitly human-centred: studio-based learning, multidisciplinary collaborations, and strong industry interface.",
           "Small intake (20 seats) means intense peer competition and close faculty attention. Open category closes around rank 15-40 consistently, it's the second most competitive design program in India.",
         ],
         note: "Stream restriction: All streams eligible",
