@@ -125,7 +125,7 @@ export default function MerchantNavyCollegesPage() {
 
         <Section number="02" title="The tier map (honest)">
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-8 font-medium">
-            Indian maritime education runs from world-class to predatory. Roughly:
+            Indian maritime education runs from top-tier to predatory. Roughly:
           </p>
           <p className="text-xs text-slate-400 dark:text-slate-400 font-medium mb-4 italic">
             This is orientation, not endorsement. WhatNow doesn&apos;t rank colleges or take referrals, always confirm current status yourself on DG Shipping.

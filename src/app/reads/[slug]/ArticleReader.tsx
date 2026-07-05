@@ -103,7 +103,7 @@ const articlesContentData: Record<string, Record<"en" | "hi", ArticleContent>> =
           ]
         },
         {
-          title: "3. Leverage the Institutional Shield",
+          title: "3. Use the Institutional Shield",
           content: "Show them that the institutions you are targeting are not private, uncredited centers. NIFT was established by an Act of Parliament under the Ministry of Textiles. NID is an Institute of National Importance under the Ministry of Commerce and Industry. SPA Delhi is funded directly by the Ministry of Education. Having the government stamp of approval immediately eases parental anxiety."
         }
       ]
