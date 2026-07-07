@@ -9,6 +9,7 @@ import { Geist, Mukta, Bricolage_Grotesque } from "next/font/google";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { ThemeProvider } from "@/context/ThemeContext";
 import MotionProvider from "@/components/MotionProvider";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 // Runs before paint. Light is the default; only apply dark when the user has explicitly chosen it.
@@ -156,6 +157,7 @@ export default function RootLayout({
             </LanguageProvider>
           </ThemeProvider>
         </MotionProvider>
+        <Analytics />
       </body>
     </html>
   );
