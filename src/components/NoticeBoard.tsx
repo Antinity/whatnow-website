@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -89,21 +89,8 @@ export default function NoticeBoard() {
     };
   }, []);
 
-  // Auto-open on landing (homepage) once per session
-  useEffect(() => {
-    if (pathname === "/") {
-      const hasAutoOpened = sessionStorage.getItem("whatnow-notice-auto-opened");
-      if (!hasAutoOpened) {
-        // Delay open slightly for a smooth transition after initial load
-        const timer = setTimeout(() => {
-          setIsOpen(true);
-          fetchNotices();
-          sessionStorage.setItem("whatnow-notice-auto-opened", "true");
-        }, 1800);
-        return () => clearTimeout(timer);
-      }
-    }
-  }, [pathname]);
+  // NoticeBoard now opens cleanly on demand from the Navbar bell button so it
+  // never interrupts the initial hero view on load.
 
   const timeAgo = (dateStr: string) => {
     try {
@@ -134,7 +121,7 @@ export default function NoticeBoard() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setIsOpen(false)}
-            className="fixed inset-0 bg-slate-900/30 backdrop-blur-xs z-50"
+            className="fixed inset-0 bg-slate-900/35 backdrop-blur-md z-50"
           />
 
           {/* Side Drawer Panel */}
@@ -143,16 +130,16 @@ export default function NoticeBoard() {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "spring", damping: 28, stiffness: 240 }}
-            className="fixed top-0 right-0 bottom-0 w-full max-w-[24rem] bg-white dark:bg-slate-900 shadow-2xl z-50 flex flex-col overflow-hidden border-l border-slate-100 dark:border-slate-800"
+            className="fixed top-0 right-0 bottom-0 w-full max-w-[24rem] bg-white dark:bg-[#17142B] shadow-2xl z-50 flex flex-col overflow-hidden border-l-2 border-[#18181B] dark:border-[#DFD5FF]/50"
           >
             {/* Drawer Header */}
-            <div className="p-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 flex items-center justify-between">
+            <div className="p-5 border-b border-slate-100 dark:border-slate-800 bg-[#FAF8FF] dark:bg-[#1E1A36] flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <div className="relative flex h-3 w-3">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F59E0B] opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-3 w-3 bg-[#F59E0B]"></span>
                 </div>
-                <h2 className="font-heading font-black text-lg text-neutral-dark tracking-tight">
+                <h2 className="font-heading font-extrabold text-lg text-[#18181B] dark:text-white tracking-tight">
                   Live Exam Notice Board
                 </h2>
               </div>
@@ -185,7 +172,7 @@ export default function NoticeBoard() {
                       initial={{ opacity: 0, y: 12 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: index * 0.05 }}
-                      className="p-4 bg-white dark:bg-slate-800/50 border border-slate-100 dark:border-slate-700 rounded-xl hover:shadow-md hover:border-primary/30 transition-all duration-200 group flex flex-col gap-3 relative overflow-hidden"
+                      className="p-4 bg-white dark:bg-[#17142B] border border-slate-100 dark:border-slate-700 rounded-xl hover:shadow-md hover:border-primary/30 transition-all duration-200 group flex flex-col gap-3 relative overflow-hidden"
                     >
                       {/* Badge / Timestamp */}
                       <div className="flex items-center justify-between gap-2">

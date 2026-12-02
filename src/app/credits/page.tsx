@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -347,7 +347,7 @@ export default function CreditsPage() {
   };
 
   return (
-    <main className="flex-grow bg-white dark:bg-[#0E111E] relative overflow-hidden">
+    <main className="flex-grow bg-white dark:bg-[#0E0C1D] relative overflow-hidden">
       {/* Decorative Blur Background Globs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full bg-indigo-500/5 dark:bg-indigo-500/10 blur-[120px]" />
@@ -355,15 +355,15 @@ export default function CreditsPage() {
       </div>
 
       {/* Hero Section */}
-      <section className="relative border-b border-slate-200/60 dark:border-slate-800/80 bg-gradient-to-b from-slate-50 to-white dark:from-[#0B111C] dark:to-[#0E111E] pt-20 pb-16 px-6">
+      <section className="relative border-b border-slate-200/60 dark:border-slate-800/80 bg-gradient-to-b from-slate-50 to-white dark:from-[#131026] dark:to-[#0E0C1D] pt-20 pb-16 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
           >
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/50 text-[#5563ED] border border-indigo-100 dark:border-indigo-900/30 mb-6">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#5563ED] animate-pulse" />
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/50 text-[#6C4CEB] border border-indigo-100 dark:border-indigo-900/30 mb-6">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#6C4CEB] animate-pulse" />
               {t.pageLabel}
             </span>
           </motion.div>
@@ -491,7 +491,7 @@ export default function CreditsPage() {
                                   href={m.url}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-[#5563ED] hover:text-white transition-colors duration-200"
+                                  className="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-[#6C4CEB] hover:text-white transition-colors duration-200"
                                   onClick={(e) => e.stopPropagation()}
                                 >
                                   <Icon icon="ri:github-fill" className="w-4 h-4" />
@@ -499,7 +499,7 @@ export default function CreditsPage() {
                               ) : (
                                 <a
                                   href={`mailto:${EMAIL}`}
-                                  className="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-[#5563ED] hover:text-white transition-colors duration-200"
+                                  className="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-[#6C4CEB] hover:text-white transition-colors duration-200"
                                   onClick={(e) => e.stopPropagation()}
                                 >
                                   <Icon icon="ri:mail-fill" className="w-4 h-4" />
@@ -508,7 +508,7 @@ export default function CreditsPage() {
                               
                               <a
                                 href="/discord"
-                                className="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-[#5563ED] hover:text-white transition-colors duration-200"
+                                className="w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-[#6C4CEB] hover:text-white transition-colors duration-200"
                                 onClick={(e) => e.stopPropagation()}
                               >
                                 <Icon icon="ri:discord-fill" className="w-4 h-4" />
@@ -528,7 +528,7 @@ export default function CreditsPage() {
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.9 }}
                   onClick={handlePrev}
-                  className="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 flex items-center justify-center text-slate-600 dark:text-slate-300 shadow-md hover:border-[#5563ED]/40 transition-colors"
+                  className="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 flex items-center justify-center text-slate-600 dark:text-slate-300 shadow-md hover:border-[#6C4CEB]/40 transition-colors"
                   aria-label="Previous Team Member"
                 >
                   <Icon icon="lucide:chevron-left" className="w-5 h-5" />
@@ -541,7 +541,7 @@ export default function CreditsPage() {
                       key={m.id}
                       onClick={() => handleSelect(idx)}
                       className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                        activeIdx === idx ? "bg-[#5563ED] w-5" : "bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700"
+                        activeIdx === idx ? "bg-[#6C4CEB] w-5" : "bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700"
                       }`}
                       aria-label={`Go to slide ${idx + 1}`}
                     />
@@ -552,7 +552,7 @@ export default function CreditsPage() {
                   whileHover={{ scale: 1.1 }}
                   whileTap={{ scale: 0.9 }}
                   onClick={handleNext}
-                  className="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 flex items-center justify-center text-slate-600 dark:text-slate-300 shadow-md hover:border-[#5563ED]/40 transition-colors"
+                  className="w-10 h-10 rounded-full border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 flex items-center justify-center text-slate-600 dark:text-slate-300 shadow-md hover:border-[#6C4CEB]/40 transition-colors"
                   aria-label="Next Team Member"
                 >
                   <Icon icon="lucide:chevron-right" className="w-5 h-5" />
@@ -566,11 +566,11 @@ export default function CreditsPage() {
                 {language === "hi" ? (
                   <>
                     हमारे गाइड उन छात्रों और पेशेवरों के प्रत्यक्ष अनुभवों पर आधारित हैं जिन्होंने वास्तव में इन रास्तों को तय किया है, यह हमारा संपादकीय नेटवर्क है। यदि आपने कोई बड़ी प्रवेश परीक्षा उत्तीर्ण की है या किसी ऐसे क्षेत्र में काम करते हैं जिसे हम कवर करते हैं और एक निष्पक्ष गाइड का योगदान करना चाहते हैं, तो हमें{" "}
-                    <a href={`mailto:${EMAIL}`} className="text-[#5563ED] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
+                    <a href={`mailto:${EMAIL}`} className="text-[#6C4CEB] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
                       {EMAIL}
                     </a>{" "}
                     पर लिखें या हमारे{" "}
-                    <Link href="/discord" className="text-[#5563ED] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
+                    <Link href="/discord" className="text-[#6C4CEB] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
                       कम्युनिटी डिस्कॉर्ड
                     </Link>{" "}
                     में शामिल हों।
@@ -580,11 +580,11 @@ export default function CreditsPage() {
                     The guides draw on first-hand accounts from students and professionals who have actually
                     walked these paths, our editorial network. If you have cleared a major entrance exam or
                     work in a field we cover and want to contribute a candid guide, write to{" "}
-                    <a href={`mailto:${EMAIL}`} className="text-[#5563ED] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
+                    <a href={`mailto:${EMAIL}`} className="text-[#6C4CEB] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
                       {EMAIL}
                     </a>{" "}
                     or join our{" "}
-                    <Link href="/discord" className="text-[#5563ED] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
+                    <Link href="/discord" className="text-[#6C4CEB] font-bold hover:underline underline-offset-2 hover:text-indigo-700">
                       community Discord
                     </Link>
                     .
@@ -614,13 +614,13 @@ export default function CreditsPage() {
                   rel="noopener noreferrer"
                   variants={cardVariants}
                   whileHover={{ y: -4, scale: 1.02 }}
-                  className="group flex gap-4 p-5 rounded-2xl border border-slate-100 dark:border-slate-800 bg-white/40 dark:bg-slate-900/30 backdrop-blur-md hover:border-[#5563ED]/30 dark:hover:border-[#5563ED]/30 shadow-sm hover:shadow-lg transition-all duration-300"
+                  className="group flex gap-4 p-5 rounded-2xl border border-slate-100 dark:border-slate-800 bg-white/40 dark:bg-slate-900/30 backdrop-blur-md hover:border-[#6C4CEB]/30 dark:hover:border-[#6C4CEB]/30 shadow-sm hover:shadow-lg transition-all duration-300"
                 >
                   <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                    <Icon icon={item.icon} className="w-6 h-6 text-slate-600 dark:text-slate-300 group-hover:text-[#5563ED] transition-colors duration-300" />
+                    <Icon icon={item.icon} className="w-6 h-6 text-slate-600 dark:text-slate-300 group-hover:text-[#6C4CEB] transition-colors duration-300" />
                   </div>
                   <div>
-                    <h3 className="text-base font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#5563ED] transition-colors duration-200">
+                    <h3 className="text-base font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#6C4CEB] transition-colors duration-200">
                       {item.name}
                     </h3>
                     <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold mt-1">
@@ -653,10 +653,10 @@ export default function CreditsPage() {
                   rel="noopener noreferrer"
                   variants={cardVariants}
                   whileHover={{ y: -4 }}
-                  className="p-6 rounded-2xl border border-slate-100 dark:border-slate-800 bg-white/40 dark:bg-slate-900/30 backdrop-blur-md hover:border-[#5563ED]/30 dark:hover:border-[#5563ED]/30 transition-all duration-300 flex flex-col justify-between"
+                  className="p-6 rounded-2xl border border-slate-100 dark:border-slate-800 bg-white/40 dark:bg-slate-900/30 backdrop-blur-md hover:border-[#6C4CEB]/30 dark:hover:border-[#6C4CEB]/30 transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-[#5563ED]">
+                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-[#6C4CEB]">
                       Typeface / फ़ॉन्ट
                     </span>
                     <h3 className="text-lg font-extrabold text-slate-900 dark:text-slate-100 tracking-tight mt-1">
@@ -692,10 +692,10 @@ export default function CreditsPage() {
                   rel="noopener noreferrer"
                   variants={cardVariants}
                   whileHover={{ y: -4 }}
-                  className="p-6 rounded-2xl border border-slate-100 dark:border-slate-800 bg-white/40 dark:bg-slate-900/30 backdrop-blur-md hover:border-[#5563ED]/30 dark:hover:border-[#5563ED]/30 transition-all duration-300 flex items-center justify-between"
+                  className="p-6 rounded-2xl border border-slate-100 dark:border-slate-800 bg-white/40 dark:bg-slate-900/30 backdrop-blur-md hover:border-[#6C4CEB]/30 dark:hover:border-[#6C4CEB]/30 transition-all duration-300 flex items-center justify-between"
                 >
                   <div>
-                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-[#5563ED]">
+                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-[#6C4CEB]">
                       Icon Library
                     </span>
                     <h3 className="text-lg font-extrabold text-slate-900 dark:text-slate-100 tracking-tight mt-1">
@@ -717,7 +717,7 @@ export default function CreditsPage() {
                           delay: idx * 0.4,
                           ease: "easeInOut"
                         }}
-                        className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-[#5563ED]"
+                        className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-[#6C4CEB]"
                       >
                         <Icon icon={icon} className="w-5 h-5" />
                       </motion.div>
@@ -735,7 +735,7 @@ export default function CreditsPage() {
               <div className="absolute bottom-0 left-0 -mb-6 -ml-6 w-32 h-32 rounded-full bg-purple-500/10 blur-2xl pointer-events-none" />
               
               <div className="relative flex flex-col md:flex-row gap-6 md:gap-10 items-start md:items-center">
-                <div className="flex-shrink-0 w-14 h-14 rounded-2xl bg-indigo-50 dark:bg-indigo-950/50 flex items-center justify-center text-[#5563ED] border border-indigo-100 dark:border-indigo-900/30">
+                <div className="flex-shrink-0 w-14 h-14 rounded-2xl bg-indigo-50 dark:bg-indigo-950/50 flex items-center justify-center text-[#6C4CEB] border border-indigo-100 dark:border-indigo-900/30">
                   <Icon icon="ri:double-quotes-l" className="w-8 h-8" />
                 </div>
                 
@@ -761,7 +761,7 @@ export default function CreditsPage() {
         >
           <Link 
             href="/about" 
-            className="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-[#5563ED] dark:text-slate-400 dark:hover:text-[#5563ED] transition-colors duration-200"
+            className="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-[#6C4CEB] dark:text-slate-400 dark:hover:text-[#6C4CEB] transition-colors duration-200"
           >
             <Icon icon="lucide:arrow-left" className="w-4 h-4" />
             {language === "hi" ? "WhatNow के बारे में" : "About WhatNow"}
@@ -769,7 +769,7 @@ export default function CreditsPage() {
           
           <Link 
             href="/editorial-guidelines" 
-            className="inline-flex items-center gap-2 text-sm font-bold text-[#5563ED] hover:underline underline-offset-4"
+            className="inline-flex items-center gap-2 text-sm font-bold text-[#6C4CEB] hover:underline underline-offset-4"
           >
             {language === "hi" ? "संपादकीय दिशानिर्देश" : "Editorial Guidelines"}
             <Icon icon="lucide:arrow-right" className="w-4 h-4" />

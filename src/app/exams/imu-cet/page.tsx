@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from 'react';
 import Link from 'next/link';
@@ -164,43 +164,17 @@ export default function ImuCetHubPage() {
   const t = translations[language];
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C]">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026]">
       {/* ─── PAGE HEADER ─── */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         {/* SVG Hero Background */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          <svg className="absolute inset-0 w-full h-full opacity-[0.15] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="imucet-hub-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ea580c" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#imucet-hub-grid)" />
-          </svg>
-
-          <div className="absolute -top-[10%] -right-[5%] w-[400px] h-[400px] bg-orange-500/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[300px] h-[300px] bg-sky-500/5 rounded-full blur-[60px]" />
-
-          <svg className="absolute right-0 bottom-0 w-full h-full min-w-[1200px]" viewBox="0 0 1440 320" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <defs>
-              <linearGradient id="imucet-wave-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#ea580c" stopOpacity="0.04" />
-                <stop offset="100%" stopColor="#ea580c" stopOpacity="0" />
-              </linearGradient>
-              <linearGradient id="imucet-wave-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#0ea5e9" stopOpacity="0.02" />
-                <stop offset="100%" stopColor="#0ea5e9" stopOpacity="0" />
-              </linearGradient>
-            </defs>
-            <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80 L1440,320 L0,320 Z" fill="url(#imucet-wave-grad-1)" />
-            <path d="M0,240 C480,120 960,320 1440,160 L1440,320 L0,320 Z" fill="url(#imucet-wave-grad-2)" />
-            <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80" stroke="#ea580c" strokeWidth="1.5" strokeOpacity="0.1" />
-            <path d="M0,240 C480,120 960,320 1440,160" stroke="#0ea5e9" strokeWidth="1.5" strokeOpacity="0.05" strokeDasharray="6 6" />
-          </svg>
-        </div>
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
 
         <div className="max-w-4xl mx-auto w-full px-6 lg:px-12 relative z-10">
-          <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-500 dark:text-slate-400 mb-8">
+          <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
             <Link href="/exams" className="hover:text-primary transition-colors">{t.crumbExams}</Link>
             <span>›</span>
             <span className="text-orange-600">{t.crumbHere}</span>
@@ -223,7 +197,7 @@ export default function ImuCetHubPage() {
       <div className="px-6 lg:px-12 pb-20 md:pb-32 max-w-4xl mx-auto w-full space-y-20">
 
         {/* ─── STAT BAR ─── */}
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8 grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-4 shadow-sm">
+        <div className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2rem] p-6 md:p-8 grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-4 shadow-sm">
           <div className="flex flex-col">
             <span className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 mb-2">{t.statExamWindowLabel}</span>
             <span className="text-2xl md:text-3xl font-black text-neutral-dark"><span className="text-orange-600">{t.statExamWindowMonth}</span>{t.statExamWindowYear}</span>
@@ -268,7 +242,7 @@ export default function ImuCetHubPage() {
 
         {/* ─── WHAT IS IMU CET ─── */}
         <section>
-          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200 dark:border-slate-700 pb-4 mb-8">
+          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200/80 dark:border-slate-800 pb-4 mb-8">
             {t.whatIsHeading}
           </h2>
 
@@ -280,7 +254,7 @@ export default function ImuCetHubPage() {
 
           <div className="flex flex-wrap gap-3 mb-10">
             {t.institutions.map(inst => (
-              <span key={inst} className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold text-sm px-4 py-2 rounded-lg shadow-sm">
+              <span key={inst} className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 font-bold text-sm px-4 py-2 rounded-lg shadow-sm">
                 {inst}
               </span>
             ))}
@@ -295,14 +269,14 @@ export default function ImuCetHubPage() {
 
         {/* ─── NAVIGATION TO SUBPAGES ─── */}
         <section>
-          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200 dark:border-slate-700 pb-4 mb-8">
+          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200/80 dark:border-slate-800 pb-4 mb-8">
             {t.guidesHeading}
           </h2>
 
           <div className="space-y-4">
 
             {/* Card 1 */}
-            <Link href="/exams/imu-cet/what-it-is" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
+            <Link href="/exams/imu-cet/what-it-is" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-800 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
               <div className="text-4xl md:text-5xl font-black text-orange-600 leading-none opacity-80 group-hover:scale-105 transition-transform duration-300">01</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1 group-hover:text-orange-600 transition-colors duration-300">{t.card1Title}</h3>
@@ -315,7 +289,7 @@ export default function ImuCetHubPage() {
             </Link>
 
             {/* Card 2 */}
-            <Link href="/exams/imu-cet/entry-paths" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
+            <Link href="/exams/imu-cet/entry-paths" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-800 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
               <div className="text-4xl md:text-5xl font-black text-orange-600 leading-none opacity-80 group-hover:scale-105 transition-transform duration-300">02</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1 group-hover:text-orange-600 transition-colors duration-300">{t.card2Title}</h3>
@@ -328,7 +302,7 @@ export default function ImuCetHubPage() {
             </Link>
 
             {/* Card 3 */}
-            <Link href="/exams/imu-cet/prep" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
+            <Link href="/exams/imu-cet/prep" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-800 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
               <div className="text-4xl md:text-5xl font-black text-orange-600 leading-none opacity-80 group-hover:scale-105 transition-transform duration-300">03</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1 group-hover:text-orange-600 transition-colors duration-300">{t.card3Title}</h3>
@@ -341,7 +315,7 @@ export default function ImuCetHubPage() {
             </Link>
 
             {/* Card 4 */}
-            <Link href="/exams/imu-cet/medical" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
+            <Link href="/exams/imu-cet/medical" className="group flex flex-col md:flex-row gap-6 bg-white/80 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-800 rounded-[2rem] p-6 md:p-8 hover:border-orange-300 hover:bg-white/90 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-orange-500/5 hover:-translate-y-1">
               <div className="text-4xl md:text-5xl font-black text-orange-600 leading-none opacity-80 group-hover:scale-105 transition-transform duration-300">04</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1 group-hover:text-orange-600 transition-colors duration-300">{t.card4Title}</h3>

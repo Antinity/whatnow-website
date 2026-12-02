@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import Link from "next/link";
@@ -32,22 +32,12 @@ export default function NotFound() {
   };
 
   return (
-    <main className="flex-grow flex flex-col items-center justify-center bg-slate-50 dark:bg-[#0B111C] min-h-[85vh] relative overflow-hidden px-6 py-12">
+    <main className="flex-grow flex flex-col items-center justify-center bg-[#FAF8FF] dark:bg-[#131026] min-h-[85vh] relative overflow-hidden px-6 py-12">
       {/* Background decoration */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-        {/* Subtle grid pattern */}
-        <svg className="absolute inset-0 w-full h-full opacity-[0.12] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="not-found-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#not-found-grid)" />
-        </svg>
-        {/* Layered glowing blobs */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#5563ED]/5 rounded-full blur-[100px]" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-[#ff5a1f]/3 rounded-full blur-[80px]" />
-      </div>
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
 
       <div className="max-w-md w-full text-center relative z-10 flex flex-col items-center">
         {/* SVG Broken Wires Illustration */}
@@ -61,7 +51,7 @@ export default function NotFound() {
             {/* Left wire */}
             <path
               d="M 10 100 C 50 100, 100 120, 150 100"
-              stroke="#5563ED"
+              stroke="#6C4CEB"
               strokeWidth="8"
               strokeLinecap="round"
             />
@@ -142,7 +132,7 @@ export default function NotFound() {
               cx="190"
               cy="80"
               r="3"
-              fill="#5563ED"
+              fill="#6C4CEB"
               animate={{
                 y: [0, -20],
                 x: [0, -10],
@@ -192,7 +182,7 @@ export default function NotFound() {
               cx="170"
               cy="115"
               r="2"
-              fill="#5563ED"
+              fill="#6C4CEB"
               animate={{
                 y: [0, 10],
                 x: [0, -15],
@@ -218,7 +208,7 @@ export default function NotFound() {
         </div>
 
         {/* Status Code */}
-        <span className="text-[10px] font-black uppercase tracking-[0.2em] text-red-500 bg-red-50 border border-red-100 px-4 py-1.5 rounded-full mb-6">
+        <span className="text-[11px] font-black uppercase tracking-[0.15em] text-[#18181B] bg-[#FCD34D] border-2 border-[#18181B] px-4 py-1.5 rounded-full mb-6 shadow-[0_2px_0_#18181B]">
           {t.status}
         </span>
 
@@ -235,7 +225,7 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row items-center gap-4 w-full">
           <Link
             href="/"
-            className="group flex items-center justify-center gap-2 bg-neutral-dark hover:bg-neutral-dark/95 dark:bg-primary dark:hover:bg-primary/90 border border-neutral-dark dark:border-primary text-white dark:text-white rounded-2xl px-6 py-4 w-full text-sm font-black uppercase tracking-wider transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
+            className="group flex items-center justify-center gap-2 bg-[#6C4CEB] hover:bg-[#5737D6] border-2 border-[#18181B] text-white rounded-full px-6 py-3.5 w-full text-sm font-extrabold tracking-wide transition-all shadow-[0_4px_0_#18181B] hover:-translate-y-0.5 hover:shadow-[0_6px_0_#18181B] cursor-pointer"
           >
             <Icon icon="solar:home-2-linear" className="w-5 h-5" />
             <span>{t.returnHome}</span>
@@ -243,7 +233,7 @@ export default function NotFound() {
 
           <button
             onClick={handleSearchTrigger}
-            className="group flex items-center justify-center gap-2 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-slate-800 dark:hover:text-white rounded-2xl px-6 py-4 w-full text-sm font-black uppercase tracking-wider transition-all shadow-sm cursor-pointer"
+            className="group flex items-center justify-center gap-2 bg-white dark:bg-[#17142B] hover:bg-[#DFD5FF] dark:hover:bg-[#6C4CEB]/30 border-2 border-[#18181B] dark:border-slate-400 text-[#18181B] dark:text-white rounded-full px-6 py-3.5 w-full text-sm font-extrabold tracking-wide transition-all shadow-[0_4px_0_#18181B] hover:-translate-y-0.5 hover:shadow-[0_6px_0_#18181B] cursor-pointer"
           >
             <Icon icon="solar:magnifer-linear" className="w-5 h-5 text-slate-400 group-hover:text-slate-600 transition-colors" />
             <span>{t.searchResource}</span>

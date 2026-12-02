@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { useLanguage } from "@/context/LanguageContext";
+import { SquiggleUnderline, PillArrowCircle, ScallopedBadge } from "@/components/ui/PlayfulDecor";
 
 interface ArticleItem {
   id: string;
@@ -145,38 +146,32 @@ export default function ReadsPage() {
   const articles = ARTICLES_DATA[language] as ArticleItem[];
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       {/* HERO / HEADER */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          {/* Subtle grid pattern */}
-          <svg className="absolute inset-0 w-full h-full opacity-[0.18] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#hero-grid)" />
-          </svg>
-          
-          {/* Layered glowing blobs */}
-          <div className="absolute -top-[10%] -right-[5%] w-[450px] h-[450px] bg-[#5563ED]/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[350px] h-[350px] bg-[#ff5a1f]/5 rounded-full blur-[60px]" />
+          <div className="absolute -top-10 -right-10 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+          <div className="absolute -bottom-12 -left-10 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
         </div>
 
         <div className="container mx-auto px-6 sm:px-8 lg:px-12 max-w-7xl relative z-10">
-          <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-400 dark:text-slate-400 mb-8">
-            <Link href="/" className="hover:text-primary transition-colors">{t.home}</Link>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
+            <Link href="/" className="hover:text-[#6C4CEB] transition-colors">{t.home}</Link>
             <span>›</span>
-            <span className="text-primary">{t.reads}</span>
+            <span className="text-[#6C4CEB] dark:text-[#DFD5FF]">{t.reads}</span>
           </div>
 
           <div className="max-w-3xl">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight mb-6 text-neutral-dark">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight mb-6 text-[#18181B] dark:text-white">
               {t.heroHeadline}<br />
-              <span className="text-primary">{t.heroHeadlineSub}</span>
+              <span className="relative inline-block">
+                <span className="font-script text-[#6C4CEB] dark:text-[#DFD5FF] text-[1.12em] font-bold">
+                  {t.heroHeadlineSub}
+                </span>
+                <SquiggleUnderline color="#FCD34D" className="w-full h-3 absolute -bottom-1 left-0" />
+              </span>
             </h1>
-            <p className="text-lg md:text-xl text-slate-500 dark:text-slate-400 leading-relaxed font-medium max-w-2xl">
+            <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-medium max-w-2xl">
               {t.heroDesc}
             </p>
           </div>
@@ -186,48 +181,50 @@ export default function ReadsPage() {
       {/* ARTICLES GRID */}
       <section className="py-16 md:py-24 container mx-auto px-6 sm:px-8 lg:px-12 max-w-7xl">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {articles.map((article) => (
-            <Link
-              key={article.id}
-              href={`/reads/${article.id}`}
-              className={`group relative overflow-hidden bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 flex flex-col justify-between w-full shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer ${article.colorClass.hoverBorder}`}
-            >
-              {/* Ambient glow */}
-              <div className={`absolute -right-10 -bottom-10 w-44 h-44 rounded-full blur-3xl transition-all duration-500 pointer-events-none ${article.colorClass.glow}`} />
+          {articles.map((article, idx) => {
+            const thumbBgs = ["bg-[#DFD5FF]", "bg-[#FCD34D]", "bg-[#E0F2FE]"];
+            const icons = [
+              "solar:hourglass-line-bold-duotone",
+              "solar:chat-round-dots-bold-duotone",
+              "solar:city-bold-duotone",
+            ];
+            return (
+              <Link
+                key={article.id}
+                href={`/reads/${article.id}`}
+                className="group relative overflow-hidden bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 hover:border-[#6C4CEB] rounded-[2rem] p-6 flex flex-col justify-between w-full shadow-sm hover:shadow-xl hover:shadow-[#6C4CEB]/10 transition-all duration-300 hover:-translate-y-1.5 cursor-pointer"
+              >
+                <div className="relative z-10 w-full">
+                  <div className={`relative h-40 w-full rounded-[1.5rem] ${thumbBgs[idx % thumbBgs.length]} flex items-center justify-center mb-6 overflow-hidden`}>
+                    <ScallopedBadge className="w-16 h-16 transition-transform duration-300 group-hover:scale-110" fill="#FFFFFF">
+                      <Icon icon={icons[idx % icons.length]} className="w-7 h-7 text-[#6C4CEB]" />
+                    </ScallopedBadge>
+                    <span className="absolute top-3 left-3 text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-white/95 text-[#18181B] shadow-xs">
+                      {article.tag}
+                    </span>
+                  </div>
 
-              <div className="relative z-10 w-full">
-                {/* Top Badges */}
-                <div className="flex items-center justify-between mb-8 gap-3">
-                  <span className={`text-[10px] font-black uppercase tracking-widest px-3.5 py-1.5 rounded-full border shadow-sm ${article.colorClass.badge}`}>
-                    {article.tag}
-                  </span>
-                  <span className="text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:text-indigo-300 bg-indigo-50/50 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/40 px-3.5 py-1.5 rounded-full shadow-sm group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300">
-                    {t.readArticle} →
-                  </span>
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-[#18181B] dark:text-white mb-3 leading-tight group-hover:text-[#6C4CEB] dark:group-hover:text-[#DFD5FF] transition-colors">
+                    {article.title}
+                  </h3>
+
+                  <p className="text-slate-600 dark:text-slate-300 text-sm md:text-[15px] leading-relaxed mb-7 font-medium">
+                    {article.description}
+                  </p>
                 </div>
 
-                <h3 className="text-2xl font-black text-neutral-dark mb-4 leading-tight group-hover:text-primary transition-colors duration-300">
-                  {article.title}
-                </h3>
-
-                <p className="text-slate-500 dark:text-slate-400 text-sm md:text-base leading-relaxed mb-8">
-                  {article.description}
-                </p>
-              </div>
-
-              {/* Footer */}
-              <div className="relative z-10 border-t border-slate-100 dark:border-slate-800 pt-6 mt-auto flex items-center justify-between text-xs font-semibold text-slate-400 dark:text-slate-400">
-                <div className="flex items-center gap-2">
-                  <Icon icon="solar:user-bold" className="w-4 h-4 text-slate-300" />
-                  <span>{t.by} {article.author}</span>
+                {/* Footer */}
+                <div className="relative z-10 border-t border-slate-100 dark:border-slate-800 pt-5 mt-auto flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-400">
+                  <div className="flex items-center gap-3">
+                    <span>{t.by} {article.author}</span>
+                    <span>·</span>
+                    <span>{article.readTime}</span>
+                  </div>
+                  <PillArrowCircle variant="on-light" />
                 </div>
-                <div className="flex items-center gap-1">
-                  <Icon icon="solar:clock-circle-bold" className="w-4 h-4 text-slate-300" />
-                  <span>{article.readTime}</span>
-                </div>
-              </div>
-            </Link>
-          ))}
+              </Link>
+            );
+          })}
         </div>
       </section>
     </main>

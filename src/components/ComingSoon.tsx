@@ -55,20 +55,11 @@ export default function ComingSoon({ pageNameEn, pageNameHi }: ComingSoonProps) 
   };
 
   return (
-    <div className="relative overflow-hidden bg-slate-50 dark:bg-[#0B111C] min-h-[85vh] flex items-center justify-center py-20 px-6 sm:px-8">
-      {/* Blueprint Grid Background */}
+    <div className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] min-h-[85vh] flex items-center justify-center py-20 px-6 sm:px-8">
+      {/* Playful Geometric Accents */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-        <svg className="absolute inset-0 w-full h-full opacity-[0.12] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2500/svg">
-          <defs>
-            <pattern id="coming-soon-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-              <circle cx="40" cy="40" r="1.5" fill="#5563ED" opacity="0.4" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#coming-soon-grid)" />
-        </svg>
-        <div className="absolute -top-[20%] -left-[10%] w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px]" />
-        <div className="absolute -bottom-[20%] -right-[10%] w-[400px] h-[400px] bg-secondary/5 rounded-full blur-[80px]" />
+        <div className="absolute -top-[10%] -left-[5%] w-[380px] h-[380px] bg-[#DFD5FF]/50 dark:bg-[#6C4CEB]/15 rounded-full blur-[90px]" />
+        <div className="absolute -bottom-[10%] -right-[5%] w-[340px] h-[340px] bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-[90px]" />
       </div>
 
       <div className="container max-w-2xl mx-auto text-center relative z-10">
@@ -104,18 +95,18 @@ export default function ComingSoon({ pageNameEn, pageNameHi }: ComingSoonProps) 
         </div>
 
         {/* Text Area */}
-        <p className="text-secondary text-xs sm:text-sm font-extrabold tracking-[0.25em] uppercase mb-4">
+        <p className="text-[#6C4CEB] dark:text-[#DFD5FF] text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase mb-3">
           {t.subtitle}
         </p>
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-neutral-dark tracking-tight leading-tight mb-6">
-          {t.title} <span className="text-primary block sm:inline">{pageTitleName}</span>
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#18181B] dark:text-white tracking-tight leading-tight mb-6">
+          {t.title} <span className="font-script text-[#6C4CEB] dark:text-[#FCD34D] text-[1.15em] font-bold block sm:inline">{pageTitleName}</span>
         </h1>
-        <p className="text-sm sm:text-base text-slate-500 dark:text-slate-400 leading-relaxed font-semibold mb-8 max-w-xl mx-auto">
+        <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed font-medium mb-8 max-w-xl mx-auto">
           {t.desc}
         </p>
 
         {/* Prioritize Feature Callout */}
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/70 rounded-3xl p-6 shadow-[0_8px_30px_rgba(0,0,0,0.015)] max-w-lg mx-auto mb-10">
+        <div className="bg-[#FAF8FF] dark:bg-[#17142B] border border-[#DFD5FF] dark:border-[#6C4CEB]/40 rounded-[2rem] p-6 max-w-lg mx-auto mb-10">
           <AnimatePresence mode="wait">
             {!requested ? (
               <motion.button
@@ -125,7 +116,7 @@ export default function ComingSoon({ pageNameEn, pageNameHi }: ComingSoonProps) 
                 exit={{ opacity: 0, y: -5 }}
                 onClick={handlePrioritize}
                 disabled={loading}
-                className="w-full py-3.5 px-6 rounded-2xl bg-primary hover:bg-primary/95 text-white font-extrabold text-sm shadow-md shadow-primary/10 hover:shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-80"
+                className="w-full py-3.5 px-6 rounded-full bg-[#6C4CEB] hover:bg-[#5737D6] text-white font-extrabold text-sm shadow-md shadow-[#6C4CEB]/20 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-80"
               >
                 {loading ? (
                   <Icon icon="eos-icons:loading" className="w-5 h-5 animate-spin" />
@@ -154,17 +145,17 @@ export default function ComingSoon({ pageNameEn, pageNameHi }: ComingSoonProps) 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Link
             href="/"
-            className="w-full sm:w-auto px-6 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold transition-all shadow-sm flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-6 py-3 rounded-full bg-white dark:bg-[#17142B] border border-slate-300 dark:border-slate-700 hover:border-[#6C4CEB] text-[#18181B] dark:text-slate-200 text-sm font-extrabold transition-all flex items-center justify-center gap-2"
           >
             <Icon icon="solar:arrow-left-linear" className="w-4 h-4" />
             {t.goHome}
           </Link>
           <Link
             href="/exams"
-            className="w-full sm:w-auto px-6 py-3 rounded-xl bg-primary/5 hover:bg-primary/10 text-primary text-sm font-bold transition-all flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-6 py-3 rounded-full bg-[#FCD34D] hover:bg-[#FBBF24] text-[#18181B] text-sm font-extrabold transition-all flex items-center justify-center gap-2"
           >
             {t.exploreExams}
-            <Icon icon="solar:arrow-right-linear" className="w-4 h-4" />
+            <Icon icon="ph:arrow-up-right-bold" className="w-4 h-4" />
           </Link>
         </div>
 

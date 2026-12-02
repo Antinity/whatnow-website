@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from 'react';
 import { useLanguage } from '@/context/LanguageContext';
@@ -146,7 +146,7 @@ export default function VisualAnalytics({ type, data, colorTheme = 'indigo' }: V
       };
 
       return (
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
+        <div className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
           {/* Header Controls */}
           <div className="flex justify-between items-center mb-6">
             <h4 className="text-sm font-black uppercase tracking-widest text-slate-400 dark:text-slate-400">
@@ -355,7 +355,7 @@ export default function VisualAnalytics({ type, data, colorTheme = 'indigo' }: V
       // Funnel Chart
       const rate = ((examData.seatFunnel.seats / examData.seatFunnel.applicants) * 100).toFixed(1);
       return (
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
+        <div className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
           {/* Header Controls */}
           <div className="flex justify-between items-center mb-6">
             <h4 className="text-sm font-black uppercase tracking-widest text-slate-400 dark:text-slate-400">
@@ -438,7 +438,7 @@ export default function VisualAnalytics({ type, data, colorTheme = 'indigo' }: V
       const maxVal = Math.max(...careerData.jobs.map(d => d.openings));
 
       return (
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
+        <div className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
           {/* Header Controls */}
           <div className="flex justify-between items-center mb-6">
             <h4 className="text-sm font-black uppercase tracking-widest text-slate-400 dark:text-slate-400">
@@ -593,7 +593,7 @@ export default function VisualAnalytics({ type, data, colorTheme = 'indigo' }: V
       const maxVal = Math.max(...careerData.salaries.map(d => d.numericAmount));
 
       return (
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
+        <div className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-6 md:p-8 shadow-sm flex flex-col h-full w-full">
           {/* Header Controls */}
           <div className="flex justify-between items-center mb-6">
             <h4 className="text-sm font-black uppercase tracking-widest text-slate-400 dark:text-slate-400">

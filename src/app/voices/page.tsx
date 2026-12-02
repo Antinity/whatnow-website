@@ -1,10 +1,11 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useMemo } from "react";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { useLanguage } from "@/context/LanguageContext";
 import { VOICES, Voice } from "@/data/voices";
+import { SquiggleUnderline, PillArrowCircle } from "@/components/ui/PlayfulDecor";
 
 const isDev = process.env.NODE_ENV !== "production";
 
@@ -147,38 +148,32 @@ export default function VoicesDirectoryPage() {
   };
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       {/* HERO / HEADER */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          {/* Subtle grid pattern */}
-          <svg className="absolute inset-0 w-full h-full opacity-[0.18] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#hero-grid)" />
-          </svg>
-          
-          {/* Layered glowing blobs */}
-          <div className="absolute -top-[10%] -right-[5%] w-[450px] h-[450px] bg-[#5563ED]/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[350px] h-[350px] bg-[#ff5a1f]/5 rounded-full blur-[60px]" />
+          <div className="absolute -top-10 -right-10 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+          <div className="absolute -bottom-10 -left-10 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
         </div>
 
         <div className="container mx-auto px-6 sm:px-8 lg:px-12 max-w-7xl relative z-10">
-          <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-400 dark:text-slate-400 mb-8">
-            <Link href="/" className="hover:text-primary transition-colors">{t.home}</Link>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
+            <Link href="/" className="hover:text-[#6C4CEB] transition-colors">{t.home}</Link>
             <span>›</span>
-            <span className="text-primary">{t.voices}</span>
+            <span className="text-[#6C4CEB] dark:text-[#DFD5FF]">{t.voices}</span>
           </div>
 
           <div className="max-w-3xl">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight mb-6 text-neutral-dark">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight mb-6 text-[#18181B] dark:text-white">
               {t.heroHeadline}<br />
-              <span className="text-primary">{t.heroHeadlineSub}</span>
+              <span className="relative inline-block">
+                <span className="font-script text-[#6C4CEB] dark:text-[#DFD5FF] text-[1.12em] font-bold">
+                  {t.heroHeadlineSub}
+                </span>
+                <SquiggleUnderline color="#FCD34D" className="w-full h-3 absolute -bottom-1 left-0" />
+              </span>
             </h1>
-            <p className="text-lg md:text-xl text-slate-500 dark:text-slate-400 leading-relaxed font-medium max-w-2xl">
+            <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-medium max-w-2xl">
               {t.heroDesc}
             </p>
           </div>
@@ -193,10 +188,10 @@ export default function VoicesDirectoryPage() {
           <div className="flex flex-wrap gap-2.5 items-center w-full md:w-auto">
             <button
               onClick={() => setSelectedVertical("all")}
-              className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer border ${
+              className={`px-4 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer border ${
                 selectedVertical === "all"
-                  ? "bg-primary text-white border-primary shadow-sm"
-                  : "bg-white dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800"
+                  ? "bg-[#6C4CEB] text-white border-[#6C4CEB] shadow-sm"
+                  : "bg-white dark:bg-[#17142B] text-slate-600 dark:text-slate-300 border-slate-200/80 dark:border-slate-800 hover:border-[#6C4CEB]"
               }`}
             >
               {CATEGORY_TRANSLATIONS[language]["all"]}
@@ -205,10 +200,10 @@ export default function VoicesDirectoryPage() {
               <button
                 key={vertical}
                 onClick={() => setSelectedVertical(vertical)}
-                className={`px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer border ${
+                className={`px-4 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer border ${
                   selectedVertical === vertical
-                    ? "bg-primary text-white border-primary shadow-sm"
-                    : "bg-white dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800"
+                    ? "bg-[#6C4CEB] text-white border-[#6C4CEB] shadow-sm"
+                    : "bg-white dark:bg-[#17142B] text-slate-600 dark:text-slate-300 border-slate-200/80 dark:border-slate-800 hover:border-[#6C4CEB]"
                 }`}
               >
                 {CATEGORY_TRANSLATIONS[language][vertical] || vertical}
@@ -226,7 +221,7 @@ export default function VoicesDirectoryPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t.searchPlaceholder}
-              className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 text-sm font-bold text-neutral-dark placeholder-slate-400 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all"
+              className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-800/80 text-sm font-bold text-neutral-dark placeholder-slate-400 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all"
             />
             {searchQuery && (
               <button
@@ -258,7 +253,7 @@ export default function VoicesDirectoryPage() {
                 <Link
                   key={voice.slug}
                   href={`/careers/${voice.vertical}/voices/${voice.slug}`}
-                  className={`group relative overflow-hidden bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 flex flex-col justify-between w-full shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer ${styles.border}`}
+                  className={`group relative overflow-hidden bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-8 flex flex-col justify-between w-full shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer ${styles.border}`}
                 >
                   {/* Ambient glow */}
                   <div className={`absolute -right-10 -bottom-10 w-44 h-44 rounded-full blur-3xl transition-all duration-500 pointer-events-none ${styles.glow}`} />
@@ -276,8 +271,9 @@ export default function VoicesDirectoryPage() {
                             {t.draft}
                           </span>
                         )}
-                        <span className="text-[10px] font-black uppercase tracking-widest text-indigo-600 dark:text-indigo-300 bg-indigo-50/50 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/40 px-3.5 py-1.5 rounded-full shadow-sm group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300">
-                          {t.readInterview} →
+                        <span className="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-wider text-[#18181B] dark:text-white bg-[#FCD34D] px-3 py-1 rounded-full">
+                          {t.readInterview}
+                          <Icon icon="ph:arrow-up-right-bold" className="w-3 h-3" />
                         </span>
                       </div>
                     </div>

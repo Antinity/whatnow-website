@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import Link from "next/link";
@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Icon } from "@iconify/react";
 import { useLanguage, Language } from "@/context/LanguageContext";
 import { SEARCH_INDEX } from "@/data/searchIndex";
+import { SquiggleUnderline, PillArrowCircle, ScallopedBadge } from "@/components/ui/PlayfulDecor";
 
 interface ExamItem {
   id: string;
@@ -619,72 +620,43 @@ export default function ExamsPage() {
   };
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       {/* ─── HERO / HEADER ─── */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
-        {/* SVG Hero Background */}
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          {/* Subtle grid pattern */}
-          <svg className="absolute inset-0 w-full h-full opacity-[0.18] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#hero-grid)" />
-          </svg>
-
-          {/* Layered glowing blobs */}
-          <div className="absolute -top-[10%] -right-[5%] w-[450px] h-[450px] bg-[#5563ED]/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[350px] h-[350px] bg-[#ff5a1f]/5 rounded-full blur-[60px]" />
-
-          {/* Smooth vector paths */}
-          <svg className="absolute right-0 bottom-0 w-full h-full min-w-[1200px]" viewBox="0 0 1440 320" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <defs>
-              <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#5563ED" stopOpacity="0.04" />
-                <stop offset="100%" stopColor="#5563ED" stopOpacity="0" />
-              </linearGradient>
-              <linearGradient id="wave-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#ff5a1f" stopOpacity="0.02" />
-                <stop offset="100%" stopColor="#ff5a1f" stopOpacity="0" />
-              </linearGradient>
-            </defs>
-            {/* Wave 1 */}
-            <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80 L1440,320 L0,320 Z" fill="url(#wave-grad-1)" />
-            {/* Wave 2 */}
-            <path d="M0,240 C480,120 960,320 1440,160 L1440,320 L0,320 Z" fill="url(#wave-grad-2)" />
-            {/* Wave stroke lines */}
-            <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80" stroke="#5563ED" strokeWidth="1.5" strokeOpacity="0.12" />
-            <path d="M0,240 C480,120 960,320 1440,160" stroke="#ff5a1f" strokeWidth="1.5" strokeOpacity="0.06" strokeDasharray="6 6" />
-          </svg>
+          <div className="absolute -top-10 -right-10 w-96 h-96 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+          <div className="absolute -bottom-10 -left-10 w-72 h-72 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
         </div>
 
         <div className="container mx-auto px-6 sm:px-8 lg:px-12 max-w-7xl relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
-              <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-400 dark:text-slate-400 mb-8">
-                <Link href="/" className="hover:text-primary transition-colors">{t.home}</Link>
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
+                <Link href="/" className="hover:text-[#6C4CEB] transition-colors">{t.home}</Link>
                 <span>›</span>
-                <span className="text-primary">{t.exams}</span>
+                <span className="text-[#6C4CEB] dark:text-[#DFD5FF]">{t.exams}</span>
               </div>
               
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight mb-6 text-neutral-dark">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight mb-6 text-[#18181B] dark:text-white">
                 {t.heroHeadline}<br />
-                <span className="text-primary">{t.heroHeadlineSub}</span>
+                <span className="relative inline-block">
+                  <span className="font-script text-[#6C4CEB] dark:text-[#DFD5FF] text-[1.12em] font-bold">
+                    {t.heroHeadlineSub}
+                  </span>
+                  <SquiggleUnderline color="#FCD34D" className="w-full h-3 absolute -bottom-1 left-0" />
+                </span>
               </h1>
-              <p className="text-lg md:text-xl text-slate-500 dark:text-slate-400 leading-relaxed font-medium max-w-2xl">
+              <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-medium max-w-2xl">
                 {t.heroDesc}
               </p>
             </div>
 
             <div className="lg:col-span-5 relative mt-6 lg:mt-0">
-              {/* Glassmorphic dashboard stats & search block */}
               <motion.div 
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                className="relative overflow-hidden bg-white/70 dark:bg-slate-800/50 backdrop-blur-md border border-slate-200/80 dark:border-slate-700 rounded-[2.5rem] p-8 shadow-xl shadow-slate-100/50"
+                className="relative overflow-hidden bg-[#FAF8FF] dark:bg-[#17142B] border-2 border-[#DFD5FF] dark:border-[#6C4CEB]/40 rounded-[2.25rem] p-7 sm:p-8 shadow-xl shadow-[#6C4CEB]/10"
               >
                 {/* Subtle top primary highlight bar */}
                 <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary to-secondary" />
@@ -722,7 +694,7 @@ export default function ExamsPage() {
                         <Icon icon="solar:close-circle-bold" className="w-4 h-4" />
                       </button>
                     )}
-                    <kbd className="hidden sm:inline-block border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 rounded-md px-1.5 py-0.5 text-[10px] font-bold text-slate-400 dark:text-slate-400 shrink-0">
+                    <kbd className="hidden sm:inline-block border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-[#17142B] rounded-md px-1.5 py-0.5 text-[10px] font-bold text-slate-400 dark:text-slate-400 shrink-0">
                       Ctrl+K
                     </kbd>
                   </div>
@@ -735,7 +707,7 @@ export default function ExamsPage() {
                         animate={{ opacity: 1, y: 4, scale: 1 }}
                         exit={{ opacity: 0, y: 8, scale: 0.98 }}
                         transition={{ duration: 0.15, ease: "easeOut" }}
-                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white/95 dark:bg-slate-800/50 backdrop-blur-md border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-2xl shadow-slate-900/10 max-h-[300px] overflow-y-auto p-2 space-y-1"
+                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white/95 dark:bg-[#17142B] backdrop-blur-md border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-2xl shadow-slate-900/10 max-h-[300px] overflow-y-auto p-2 space-y-1"
                       >
                         {searchResults.map((item, idx) => {
                           const isSelected = idx === searchSelectedIndex;
@@ -799,7 +771,7 @@ export default function ExamsPage() {
                         initial={{ opacity: 0, y: 8 }}
                         animate={{ opacity: 1, y: 4 }}
                         exit={{ opacity: 0, y: 8 }}
-                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-xl p-6 text-center"
+                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-xl p-6 text-center"
                       >
                         <span className="text-xs font-bold text-slate-400 dark:text-slate-400 block mb-1">
                           {language === 'hi' ? 'कोई परिणाम नहीं मिला' : 'No results found'}
@@ -913,7 +885,7 @@ export default function ExamsPage() {
                 >
                   <CardWrapper
                     href={exam.href || "#"}
-                    className={`relative overflow-hidden bg-white/80 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 flex flex-col justify-between w-full shadow-sm group transition-all duration-500 hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 ${exam.colorClass.border} ${exam.colorClass.glow}`}
+                    className={`relative overflow-hidden bg-white/80 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-800 rounded-[2rem] p-8 flex flex-col justify-between w-full shadow-sm group transition-all duration-500 hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 ${exam.colorClass.border} ${exam.colorClass.glow}`}
                   >
                     {/* Ambient glow blob */}
                     <div className={`absolute -right-10 -bottom-10 w-44 h-44 rounded-full blur-3xl transition-all duration-500 pointer-events-none ${getGlowBg(exam.category)}`} />
@@ -975,9 +947,9 @@ export default function ExamsPage() {
                       </div>
 
                       {isReady ? (
-                        <div className="flex items-center gap-1.5 justify-end text-xs font-black uppercase tracking-wider text-neutral-dark group-hover:text-primary transition-colors duration-300">
+                        <div className="flex items-center justify-between text-xs font-extrabold uppercase tracking-wider text-[#18181B] dark:text-white group-hover:text-[#6C4CEB] transition-colors duration-300">
                           <span>{t.viewGuide}</span>
-                          <Icon icon="ph:arrow-right" className="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" />
+                          <PillArrowCircle variant="on-light" />
                         </div>
                       ) : (
                         <div className="text-right text-xs font-bold text-slate-400 dark:text-slate-400 italic">
@@ -994,42 +966,48 @@ export default function ExamsPage() {
       </section>
 
       {/* ─── WHY OUR GUIDES ARE DIFFERENT ─── */}
-      <section className="bg-white dark:bg-[#0E111E] border-y border-slate-200/60 dark:border-slate-700 py-20 md:py-28 px-6 lg:px-12">
+      <section className="bg-white dark:bg-[#0E0C1D] border-y border-slate-100 dark:border-slate-800 py-20 md:py-24 px-6 lg:px-12">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 mb-4">{t.operateTitle}</h2>
-            <h3 className="text-3xl md:text-5xl font-black text-neutral-dark tracking-tight leading-tight">
+          <div className="text-center max-w-2xl mx-auto mb-14">
+            <h2 className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#6C4CEB] dark:text-[#DFD5FF] mb-3">{t.operateTitle}</h2>
+            <h3 className="text-3xl md:text-5xl font-extrabold text-[#18181B] dark:text-white tracking-tight leading-tight">
               {t.operateHeadline}
             </h3>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/50 dark:border-slate-700 rounded-3xl p-8 lg:p-10">
-              <div className="h-12 w-12 rounded-2xl bg-indigo-50 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/40 flex items-center justify-center text-indigo-600 dark:text-indigo-300 mb-6 shadow-inner">
-                <Icon icon="solar:question-square-bold-duotone" className="w-6 h-6" />
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
+            <div className="bg-[#DFD5FF] dark:bg-[#2B2250] text-[#18181B] dark:text-white rounded-[2.25rem] p-8 lg:p-10">
+              <div className="mb-7">
+                <ScallopedBadge className="w-14 h-14" fill="#FFF8EB">
+                  <Icon icon="solar:question-square-bold-duotone" className="w-6 h-6 text-[#6C4CEB]" />
+                </ScallopedBadge>
               </div>
-              <h4 className="text-xl font-black text-neutral-dark mb-3">{t.op1Title}</h4>
-              <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+              <h4 className="text-xl font-extrabold mb-3">{t.op1Title}</h4>
+              <p className="text-[#18181B]/80 dark:text-slate-200 text-sm leading-relaxed font-medium">
                 {t.op1Desc}
               </p>
             </div>
 
-            <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/50 dark:border-slate-700 rounded-3xl p-8 lg:p-10">
-              <div className="h-12 w-12 rounded-2xl bg-orange-50 dark:bg-orange-950/30 border border-orange-100 dark:border-orange-900/40 flex items-center justify-center text-orange-600 dark:text-orange-300 mb-6 shadow-inner">
-                <Icon icon="solar:close-circle-bold-duotone" className="w-6 h-6" />
+            <div className="bg-[#6C4CEB] text-white rounded-[2.25rem] p-8 lg:p-10 shadow-lg shadow-[#6C4CEB]/20">
+              <div className="mb-7">
+                <ScallopedBadge className="w-14 h-14" fill="rgba(255,255,255,0.22)">
+                  <Icon icon="solar:close-circle-bold-duotone" className="w-6 h-6 text-white" />
+                </ScallopedBadge>
               </div>
-              <h4 className="text-xl font-black text-neutral-dark mb-3">{t.op2Title}</h4>
-              <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+              <h4 className="text-xl font-extrabold mb-3">{t.op2Title}</h4>
+              <p className="text-white/85 text-sm leading-relaxed font-medium">
                 {t.op2Desc}
               </p>
             </div>
 
-            <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/50 dark:border-slate-700 rounded-3xl p-8 lg:p-10">
-              <div className="h-12 w-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/40 flex items-center justify-center text-emerald-600 dark:text-emerald-300 mb-6 shadow-inner">
-                <Icon icon="solar:book-linear" className="w-6 h-6" />
+            <div className="bg-[#FCD34D] text-[#18181B] rounded-[2.25rem] p-8 lg:p-10">
+              <div className="mb-7">
+                <ScallopedBadge className="w-14 h-14" fill="#FFF8EB">
+                  <Icon icon="solar:book-linear" className="w-6 h-6 text-[#F59E0B]" />
+                </ScallopedBadge>
               </div>
-              <h4 className="text-xl font-black text-neutral-dark mb-3">{t.op3Title}</h4>
-              <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+              <h4 className="text-xl font-extrabold mb-3">{t.op3Title}</h4>
+              <p className="text-[#18181B]/80 text-sm leading-relaxed font-medium">
                 {t.op3Desc}
               </p>
             </div>
@@ -1038,13 +1016,14 @@ export default function ExamsPage() {
       </section>
 
       {/* ─── REQUEST A GUIDE (SUPABASE READY) ─── */}
-      <section className="py-20 md:py-28 container mx-auto px-6 sm:px-8 lg:px-12 max-w-5xl">
-        <div className="bg-gradient-to-br from-[#0D1B3D] to-[#16295A] text-white rounded-[2.5rem] p-8 md:p-16 border border-slate-800 shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
-          {/* Decorative background glow */}
-          <div className="absolute top-0 right-0 w-80 h-80 bg-primary/10 rounded-full blur-[100px] pointer-events-none"></div>
+      <section className="py-20 md:py-24 container mx-auto px-6 sm:px-8 lg:px-12 max-w-5xl">
+        <div className="bg-[#6C4CEB] dark:bg-[#241B57] text-white rounded-[2.5rem] p-8 md:p-16 shadow-2xl shadow-[#6C4CEB]/20 relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
+          <div className="absolute top-6 right-8 opacity-90 pointer-events-none hidden md:block">
+            <ScallopedBadge className="w-12 h-12" fill="#FCD34D" />
+          </div>
 
           <div className="flex-1 z-10">
-            <span className="text-[10px] font-black uppercase tracking-widest text-indigo-300 bg-indigo-500/10 border border-indigo-500/20 px-3 py-1 rounded-full mb-6 inline-block">
+            <span className="text-[10px] font-black uppercase tracking-widest text-[#18181B] bg-[#FCD34D] px-3.5 py-1.5 rounded-full mb-6 inline-block">
               {t.requestBadge}
             </span>
             <h3 className="text-3xl md:text-4xl font-black tracking-tight mb-4 text-white">

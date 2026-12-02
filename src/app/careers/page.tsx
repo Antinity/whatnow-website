@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import Link from "next/link";
@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Icon } from "@iconify/react";
 import { useLanguage } from "@/context/LanguageContext";
 import { SEARCH_INDEX } from "@/data/searchIndex";
+import { SquiggleUnderline, PillArrowCircle } from "@/components/ui/PlayfulDecor";
 
 interface CareerItem {
   id: string;
@@ -431,50 +432,44 @@ export default function CareersPage() {
   };
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       {/* HERO / HEADER */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          {/* Subtle grid pattern */}
-          <svg className="absolute inset-0 w-full h-full opacity-[0.18] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#hero-grid)" />
-          </svg>
-
-          {/* Layered glowing blobs */}
-          <div className="absolute -top-[10%] -right-[5%] w-[450px] h-[450px] bg-[#5563ED]/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[350px] h-[350px] bg-[#ff5a1f]/5 rounded-full blur-[60px]" />
+          <div className="absolute -top-10 -right-10 w-96 h-96 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+          <div className="absolute -bottom-10 -left-10 w-72 h-72 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
         </div>
 
         <div className="container mx-auto px-6 sm:px-8 lg:px-12 max-w-7xl relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
-              <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-400 dark:text-slate-400 mb-8">
-                <Link href="/" className="hover:text-primary transition-colors">{t.home}</Link>
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
+                <Link href="/" className="hover:text-[#6C4CEB] transition-colors">{t.home}</Link>
                 <span>›</span>
-                <span className="text-primary">{t.careers}</span>
+                <span className="text-[#6C4CEB] dark:text-[#DFD5FF]">{t.careers}</span>
               </div>
               
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight mb-6 text-neutral-dark">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight mb-6 text-[#18181B] dark:text-white">
                 {t.heroHeadline}<br />
-                <span className="text-primary">{t.heroHeadlineSub}</span>
+                <span className="relative inline-block">
+                  <span className="font-script text-[#6C4CEB] dark:text-[#DFD5FF] text-[1.12em] font-bold">
+                    {t.heroHeadlineSub}
+                  </span>
+                  <SquiggleUnderline color="#FCD34D" className="w-full h-3 absolute -bottom-1 left-0" />
+                </span>
               </h1>
-              <p className="text-lg md:text-xl text-slate-500 dark:text-slate-400 leading-relaxed font-medium max-w-2xl">
+              <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-medium max-w-2xl">
                 {t.heroDesc}
               </p>
             </div>
 
             <div className="lg:col-span-5 relative mt-6 lg:mt-0">
-              {/* Glassmorphic dashboard stats & search block */}
+              {/* WonderKids-styled dashboard stats & search block */}
               <motion.div 
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                className="relative overflow-hidden bg-white/70 dark:bg-slate-800/50 backdrop-blur-md border border-slate-200/80 dark:border-slate-700 rounded-[2.5rem] p-8 shadow-xl shadow-slate-100/50"
+                className="relative overflow-hidden bg-[#FAF8FF] dark:bg-[#17142B] border-2 border-[#DFD5FF] dark:border-[#6C4CEB]/40 rounded-[2.25rem] p-7 sm:p-8 shadow-xl shadow-[#6C4CEB]/10"
               >
                 {/* Subtle top primary highlight bar */}
                 <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary to-secondary" />
@@ -512,7 +507,7 @@ export default function CareersPage() {
                         <Icon icon="solar:close-circle-bold" className="w-4 h-4" />
                       </button>
                     )}
-                    <kbd className="hidden sm:inline-block border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 rounded-md px-1.5 py-0.5 text-[10px] font-bold text-slate-400 dark:text-slate-400 shrink-0">
+                    <kbd className="hidden sm:inline-block border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-[#17142B] rounded-md px-1.5 py-0.5 text-[10px] font-bold text-slate-400 dark:text-slate-400 shrink-0">
                       Ctrl+K
                     </kbd>
                   </div>
@@ -525,7 +520,7 @@ export default function CareersPage() {
                         animate={{ opacity: 1, y: 4, scale: 1 }}
                         exit={{ opacity: 0, y: 8, scale: 0.98 }}
                         transition={{ duration: 0.15, ease: "easeOut" }}
-                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white/95 dark:bg-slate-800/50 backdrop-blur-md border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-2xl shadow-slate-900/10 max-h-[300px] overflow-y-auto p-2 space-y-1"
+                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white/95 dark:bg-[#17142B] backdrop-blur-md border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-2xl shadow-slate-900/10 max-h-[300px] overflow-y-auto p-2 space-y-1"
                       >
                         {searchResults.map((item, idx) => {
                           const isSelected = idx === searchSelectedIndex;
@@ -589,7 +584,7 @@ export default function CareersPage() {
                         initial={{ opacity: 0, y: 8 }}
                         animate={{ opacity: 1, y: 4 }}
                         exit={{ opacity: 0, y: 8 }}
-                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-xl p-6 text-center"
+                        className="absolute left-0 right-0 top-full mt-2 z-50 bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-xl p-6 text-center"
                       >
                         <span className="text-xs font-bold text-slate-400 dark:text-slate-400 block mb-1">
                           {language === 'hi' ? 'कोई परिणाम नहीं मिला' : 'No results found'}
@@ -703,7 +698,7 @@ export default function CareersPage() {
                   >
                     <Link
                       href={career.href || "#"}
-                      className="relative overflow-hidden bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 flex flex-col justify-between w-full shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 text-left select-none group"
+                      className="relative overflow-hidden bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-8 flex flex-col justify-between w-full shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 text-left select-none group"
                     >
                       {/* Ambient glow blob */}
                       <div className={`absolute -right-10 -bottom-10 w-44 h-44 rounded-full blur-3xl transition-all duration-500 pointer-events-none ${getGlowBg(career.category)}`} />
@@ -753,9 +748,9 @@ export default function CareersPage() {
                           </div>
                         </div>
 
-                        <div className="flex items-center gap-1.5 justify-end text-xs font-black uppercase tracking-wider text-neutral-dark group-hover:text-primary transition-colors duration-300">
+                        <div className="flex items-center justify-between text-xs font-extrabold uppercase tracking-wider text-[#18181B] dark:text-white group-hover:text-[#6C4CEB] transition-colors duration-300">
                           <span>{t.viewBlueprint}</span>
-                          <Icon icon="ph:arrow-right" className="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" />
+                          <PillArrowCircle variant="on-light" />
                         </div>
                       </div>
                     </Link>

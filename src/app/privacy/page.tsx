@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -339,25 +339,15 @@ export default function PrivacyPage() {
   const [mode, setMode] = useState<"summary" | "legal">("summary");
 
   return (
-    <main className="flex-grow bg-slate-50 dark:bg-[#0B111C] min-h-screen relative overflow-hidden">
+    <main className="flex-grow bg-[#FAF8FF] dark:bg-[#131026] min-h-screen relative overflow-hidden">
       {/* Decorative Blur Background Globs */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none select-none">
-        <div className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full bg-primary/5 dark:bg-primary/10 blur-[120px]" />
-        <div className="absolute top-[400px] -left-40 w-[600px] h-[600px] rounded-full bg-secondary/5 dark:bg-secondary/5 blur-[120px]" />
-        
-        {/* Subtle grid pattern */}
-        <svg className="absolute inset-0 w-full h-full opacity-[0.15] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="privacy-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#privacy-grid)" />
-        </svg>
-      </div>
+      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
 
       {/* Hero Section */}
-      <section className="relative border-b border-slate-200/60 dark:border-slate-800 bg-white dark:bg-[#0E111E] pt-24 pb-16 px-6">
+      <section className="relative border-b border-slate-200/60 dark:border-slate-800 bg-white dark:bg-[#0E0C1D] pt-24 pb-16 px-6">
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="flex items-center justify-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-400 dark:text-slate-500 mb-4">
             <Link href="/" className="hover:text-primary transition-colors">Home</Link>

@@ -382,42 +382,13 @@ export default function AboutPage() {
   };
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       {/* ─── HERO SECTION ─── */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-28 pb-20 md:pt-36 md:pb-28">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-200/60 dark:border-slate-700 pt-28 pb-20 md:pt-36 md:pb-28">
         {/* SVG Hero Background */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          {/* Subtle grid pattern */}
-          <svg className="absolute inset-0 w-full h-full opacity-[0.16] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="about-hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#about-hero-grid)" />
-          </svg>
-          
-          {/* Layered glowing blobs */}
-          <div className="absolute -top-[10%] -right-[5%] w-[450px] h-[450px] bg-[#5563ED]/5 rounded-full blur-[85px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[350px] h-[350px] bg-[#ff5a1f]/5 rounded-full blur-[65px]" />
-
-          {/* Smooth vector paths */}
-          <svg className="absolute right-0 bottom-0 w-full h-full min-w-[1200px]" viewBox="0 0 1440 320" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <defs>
-              <linearGradient id="about-wave-1" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#5563ED" stopOpacity="0.04" />
-                <stop offset="100%" stopColor="#5563ED" stopOpacity="0" />
-              </linearGradient>
-              <linearGradient id="about-wave-2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#ff5a1f" stopOpacity="0.02" />
-                <stop offset="100%" stopColor="#ff5a1f" stopOpacity="0" />
-              </linearGradient>
-            </defs>
-            <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80 L1440,320 L0,320 Z" fill="url(#about-wave-1)" />
-            <path d="M0,240 C480,120 960,320 1440,160 L1440,320 L0,320 Z" fill="url(#about-wave-2)" />
-            <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80" stroke="#5563ED" strokeWidth="1.5" strokeOpacity="0.1" />
-            <path d="M0,240 C480,120 960,320 1440,160" stroke="#ff5a1f" strokeWidth="1.5" strokeOpacity="0.05" strokeDasharray="6 6" />
-          </svg>
+          <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+          <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
         </div>
 
         <motion.div
@@ -433,8 +404,8 @@ export default function AboutPage() {
             {t.headlineMain}<br className="hidden md:block" />
             {t.headlineSub}
             <span className="relative inline-block whitespace-nowrap">
-              <span className="text-primary">{t.headlineGlow}</span>
-              <svg className="absolute -bottom-3 left-0 w-full h-3 text-secondary pointer-events-none" viewBox="0 0 100 10" preserveAspectRatio="none">
+              <span className="font-script text-[#6C4CEB] dark:text-[#DFD5FF] text-[1.08em] font-normal">{t.headlineGlow}</span>
+              <svg className="absolute -bottom-2 left-0 w-full h-3 text-[#FCD34D] pointer-events-none" viewBox="0 0 100 10" preserveAspectRatio="none">
                 <motion.path
                   initial={{ pathLength: 0 }}
                   animate={{ pathLength: 1 }}
@@ -479,7 +450,7 @@ export default function AboutPage() {
               <motion.div
                 key={idx}
                 variants={cardVariants}
-                className="bg-white/80 dark:bg-slate-800/50 backdrop-blur-md border border-slate-200/80 dark:border-slate-700 p-8 rounded-3xl shadow-[0_8px_30px_rgba(0,0,0,0.015)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.04)] hover:-translate-y-1 transition-all duration-300 group flex flex-col items-start"
+                className="bg-white/80 dark:bg-[#17142B] backdrop-blur-md border border-slate-200/80 dark:border-slate-700 p-8 rounded-3xl shadow-[0_8px_30px_rgba(0,0,0,0.015)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.04)] hover:-translate-y-1 transition-all duration-300 group flex flex-col items-start"
               >
                 <div className={`p-3.5 rounded-2.5xl mb-6 flex items-center justify-center border ${stat.iconBg} group-hover:scale-105 transition-transform duration-300`}>
                   <Icon icon={stat.icon} className={`w-6 h-6 ${stat.iconColor}`} />
@@ -501,7 +472,7 @@ export default function AboutPage() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
         variants={fadeUpVariants}
-        className="border-b border-slate-200/50 dark:border-slate-800 py-20 md:py-28 px-6 lg:px-12 bg-[#F8F9FB] dark:bg-[#0B111C]"
+        className="border-b border-slate-200/50 dark:border-slate-800 py-20 md:py-28 px-6 lg:px-12 bg-[#FAF8FF] dark:bg-[#131026]"
       >
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 items-start">
@@ -512,7 +483,7 @@ export default function AboutPage() {
               </h2>
               
               {/* Highlight Block Quote Card */}
-              <div className="relative bg-white dark:bg-slate-800/50 border-l-4 border-secondary p-8 rounded-r-3xl rounded-bl-3xl shadow-sm hover:shadow-md transition-shadow duration-300">
+              <div className="relative bg-white dark:bg-[#17142B] border-l-4 border-secondary p-8 rounded-r-3xl rounded-bl-3xl shadow-sm hover:shadow-md transition-shadow duration-300">
                 <p className="font-semibold italic text-lg md:text-xl text-slate-700 dark:text-slate-300 leading-relaxed">
                   &ldquo;{t.quote}&rdquo;
                 </p>
@@ -521,7 +492,7 @@ export default function AboutPage() {
 
             <div className="flex-1 lg:pt-10 space-y-8">
               {/* Point 1: Outdated Defaults */}
-              <div className="flex gap-4 items-start bg-white dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-700 p-6 rounded-[1.8rem] shadow-sm hover:shadow-md transition-all duration-300">
+              <div className="flex gap-4 items-start bg-white dark:bg-[#17142B] border border-slate-200/60 dark:border-slate-700 p-6 rounded-[1.8rem] shadow-sm hover:shadow-md transition-all duration-300">
                 <div className="p-3 bg-rose-50 dark:bg-rose-950/30 text-rose-600 dark:text-rose-300 border border-rose-100 dark:border-rose-900/40 rounded-xl shrink-0">
                   <Icon icon="solar:shield-warning-bold-duotone" className="w-6 h-6" />
                 </div>
@@ -545,7 +516,7 @@ export default function AboutPage() {
               </div>
 
               {/* Point 3: Real Realities */}
-              <div className="flex gap-4 items-start bg-white dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-700 p-6 rounded-[1.8rem] shadow-sm hover:shadow-md transition-all duration-300">
+              <div className="flex gap-4 items-start bg-white dark:bg-[#17142B] border border-slate-200/60 dark:border-slate-700 p-6 rounded-[1.8rem] shadow-sm hover:shadow-md transition-all duration-300">
                 <div className="p-3 bg-indigo-50 dark:bg-indigo-950/30 text-indigo-600 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40 rounded-xl shrink-0">
                   <Icon icon="solar:compass-bold-duotone" className="w-6 h-6" />
                 </div>
@@ -565,7 +536,7 @@ export default function AboutPage() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
         variants={fadeUpVariants}
-        className="py-20 md:py-28 px-6 lg:px-12 bg-white dark:bg-[#0E111E]"
+        className="py-20 md:py-28 px-6 lg:px-12 bg-white dark:bg-[#0E0C1D]"
       >
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 items-start">
@@ -598,7 +569,7 @@ export default function AboutPage() {
 
                 {/* Node 1 */}
                 <div className="relative pl-0 sm:pl-16 group cursor-default">
-                  <div className="absolute left-0 top-1 h-9 w-9 rounded-xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-400 font-extrabold text-xs flex items-center justify-center group-hover:border-primary group-hover:text-primary group-hover:bg-primary/5 transition-all duration-300 shadow-sm hidden sm:flex">
+                  <div className="absolute left-0 top-1 h-9 w-9 rounded-xl bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 text-slate-400 font-extrabold text-xs flex items-center justify-center group-hover:border-primary group-hover:text-primary group-hover:bg-primary/5 transition-all duration-300 shadow-sm hidden sm:flex">
                     01
                   </div>
                   <div className="transform group-hover:translate-x-1 transition-transform duration-300">
@@ -616,7 +587,7 @@ export default function AboutPage() {
 
                 {/* Node 2 */}
                 <div className="relative pl-0 sm:pl-16 group cursor-default">
-                  <div className="absolute left-0 top-1 h-9 w-9 rounded-xl bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-400 font-extrabold text-xs flex items-center justify-center group-hover:border-secondary group-hover:text-secondary group-hover:bg-secondary/5 transition-all duration-300 shadow-sm hidden sm:flex">
+                  <div className="absolute left-0 top-1 h-9 w-9 rounded-xl bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 text-slate-400 font-extrabold text-xs flex items-center justify-center group-hover:border-secondary group-hover:text-secondary group-hover:bg-secondary/5 transition-all duration-300 shadow-sm hidden sm:flex">
                     02
                   </div>
                   <div className="transform group-hover:translate-x-1 transition-transform duration-300">
@@ -661,7 +632,7 @@ export default function AboutPage() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
         variants={fadeUpVariants}
-        className="py-20 md:py-28 px-6 lg:px-12 bg-[#F8F9FB] dark:bg-[#0B111C] border-t border-slate-200/50 dark:border-slate-800"
+        className="py-20 md:py-28 px-6 lg:px-12 bg-[#FAF8FF] dark:bg-[#131026] border-t border-slate-200/50 dark:border-slate-800"
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-16">
@@ -681,7 +652,7 @@ export default function AboutPage() {
             {/* Careers */}
             <motion.div
               variants={cardVariants}
-              className="relative bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2.5rem] p-8 lg:p-10 flex flex-col justify-between shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 group overflow-hidden cursor-default"
+              className="relative bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-[2.5rem] p-8 lg:p-10 flex flex-col justify-between shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 group overflow-hidden cursor-default"
             >
               <div className="absolute -right-10 -bottom-10 w-44 h-44 rounded-full blur-3xl transition-all duration-500 bg-orange-500/5 group-hover:bg-orange-500/10 pointer-events-none" />
               <div className="relative z-10">
@@ -701,7 +672,7 @@ export default function AboutPage() {
             {/* Exams */}
             <motion.div
               variants={cardVariants}
-              className="relative bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2.5rem] p-8 lg:p-10 flex flex-col justify-between shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 group overflow-hidden cursor-default"
+              className="relative bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-[2.5rem] p-8 lg:p-10 flex flex-col justify-between shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 group overflow-hidden cursor-default"
             >
               <div className="absolute -right-10 -bottom-10 w-44 h-44 rounded-full blur-3xl transition-all duration-500 bg-indigo-500/5 group-hover:bg-indigo-500/10 pointer-events-none" />
               <div className="relative z-10">
@@ -721,7 +692,7 @@ export default function AboutPage() {
             {/* Reads */}
             <motion.div
               variants={cardVariants}
-              className="relative bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2.5rem] p-8 lg:p-10 flex flex-col justify-between shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 group overflow-hidden cursor-default"
+              className="relative bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-[2.5rem] p-8 lg:p-10 flex flex-col justify-between shadow-sm hover:shadow-xl hover:shadow-black/5 hover:-translate-y-1.5 transition-all duration-500 group overflow-hidden cursor-default"
             >
               <div className="absolute -right-10 -bottom-10 w-44 h-44 rounded-full blur-3xl transition-all duration-500 bg-purple-500/5 group-hover:bg-purple-500/10 pointer-events-none" />
               <div className="relative z-10">
@@ -747,7 +718,7 @@ export default function AboutPage() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
         variants={fadeUpVariants}
-        className="py-20 md:py-28 px-6 lg:px-12 bg-gradient-to-br from-[#091124] to-[#0D1B3D] text-white relative overflow-hidden"
+        className="py-20 md:py-28 px-6 lg:px-12 bg-[#6C4CEB] dark:bg-[#241B57] text-white relative overflow-hidden"
       >
         {/* Glow backdrop */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none select-none"></div>
@@ -821,7 +792,7 @@ export default function AboutPage() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
         variants={fadeUpVariants}
-        className="py-20 md:py-28 px-6 lg:px-12 bg-white dark:bg-[#0E111E] border-b border-slate-200/50 dark:border-slate-800"
+        className="py-20 md:py-28 px-6 lg:px-12 bg-white dark:bg-[#0E0C1D] border-b border-slate-200/50 dark:border-slate-800"
       >
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row gap-12 md:gap-24 items-center">
           <div className="flex-1">
@@ -835,13 +806,13 @@ export default function AboutPage() {
             
             {/* Social pills */}
             <div className="flex flex-wrap gap-3">
-              <span className="border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 font-bold text-xs px-4 py-2.5 rounded-full flex items-center gap-2 shadow-sm hover:-translate-y-0.5 hover:border-slate-300 transition-all duration-300">
+              <span className="border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-400 font-bold text-xs px-4 py-2.5 rounded-full flex items-center gap-2 shadow-sm hover:-translate-y-0.5 hover:border-slate-300 transition-all duration-300">
                 <Icon icon="solar:global-line-duotone" className="w-4 h-4 text-primary" /> {t.webHub}
               </span>
-              <span className="border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 font-bold text-xs px-4 py-2.5 rounded-full flex items-center gap-2 shadow-sm hover:-translate-y-0.5 hover:border-slate-300 transition-all duration-300">
+              <span className="border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-400 font-bold text-xs px-4 py-2.5 rounded-full flex items-center gap-2 shadow-sm hover:-translate-y-0.5 hover:border-slate-300 transition-all duration-300">
                 <Icon icon="solar:play-circle-line-duotone" className="w-4 h-4 text-red-500" /> {t.youtube}
               </span>
-              <span className="border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 font-bold text-xs px-4 py-2.5 rounded-full flex items-center gap-2 shadow-sm hover:-translate-y-0.5 hover:border-slate-300 transition-all duration-300">
+              <span className="border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-400 font-bold text-xs px-4 py-2.5 rounded-full flex items-center gap-2 shadow-sm hover:-translate-y-0.5 hover:border-slate-300 transition-all duration-300">
                 <Icon icon="solar:camera-line-duotone" className="w-4 h-4 text-pink-500" /> {t.instagram}
               </span>
             </div>
@@ -860,7 +831,7 @@ export default function AboutPage() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
         variants={fadeUpVariants}
-        className="py-20 md:py-28 px-6 lg:px-12 bg-slate-50 dark:bg-[#0B111C] border-b border-slate-200/60 dark:border-slate-800"
+        className="py-20 md:py-28 px-6 lg:px-12 bg-[#FAF8FF] dark:bg-[#131026] border-b border-slate-200/60 dark:border-slate-800"
       >
         <div className="max-w-4xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-12">
@@ -884,7 +855,7 @@ export default function AboutPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={t.searchPlaceholder}
-                className="w-full pl-12 pr-10 py-3.5 bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 focus:border-primary rounded-2xl shadow-sm focus:outline-none text-sm text-neutral-dark font-semibold placeholder:text-slate-400 transition-all duration-300"
+                className="w-full pl-12 pr-10 py-3.5 bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 focus:border-primary rounded-2xl shadow-sm focus:outline-none text-sm text-neutral-dark font-semibold placeholder:text-slate-400 transition-all duration-300"
               />
               {searchQuery && (
                 <button
@@ -942,7 +913,7 @@ export default function AboutPage() {
                       transition={{ duration: 0.3 }}
                       key={faq.question}
                       className={`border rounded-2xl transition-all duration-300 ${
-                        isOpen ? "bg-white dark:bg-slate-800/50 border-slate-300 dark:border-slate-700 shadow-[0_4px_25px_rgba(0,0,0,0.015)]" : "bg-white dark:bg-slate-800/50 border-slate-200/80 dark:border-slate-700 hover:border-slate-300 shadow-sm"
+                        isOpen ? "bg-white dark:bg-[#17142B] border-slate-300 dark:border-slate-700 shadow-[0_4px_25px_rgba(0,0,0,0.015)]" : "bg-white dark:bg-[#17142B] border-slate-200/80 dark:border-slate-700 hover:border-slate-300 shadow-sm"
                       }`}
                     >
                       <button
@@ -979,7 +950,7 @@ export default function AboutPage() {
               ) : (
                 <motion.div
                   layout
-                  className="text-center py-12 px-6 bg-white dark:bg-slate-800/50 border border-dashed border-slate-300 dark:border-slate-700 rounded-3xl"
+                  className="text-center py-12 px-6 bg-white dark:bg-[#17142B] border border-dashed border-slate-300 dark:border-slate-700 rounded-3xl"
                 >
                   <Icon icon="solar:info-circle-bold-duotone" className="w-10 h-10 text-slate-300 mx-auto mb-4" />
                   <h4 className="text-base font-black text-neutral-dark mb-1">{t.noFaqTitle}</h4>
@@ -1008,15 +979,9 @@ export default function AboutPage() {
         whileInView="visible"
         viewport={{ once: true, amount: 0.15 }}
         variants={fadeUpVariants}
-        className="relative py-28 md:py-40 px-6 lg:px-12 bg-neutral-dark dark:bg-primary dark:border-primary text-center overflow-hidden flex flex-col items-center justify-center"
+        className="relative py-28 md:py-40 px-6 lg:px-12 bg-[#6C4CEB] dark:bg-[#241B57] text-center overflow-hidden flex flex-col items-center justify-center"
       >
-        {/* Subtle grid backdrop */}
-        <svg className="absolute inset-0 w-full h-full opacity-[0.05] pointer-events-none select-none" xmlns="http://www.w3.org/2000/svg">
-          <pattern id="about-close-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-          </pattern>
-          <rect width="100%" height="100%" fill="url(#about-close-grid)" />
-        </svg>
+        
 
         {/* Massive primary glow */}
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(85,99,237,0.15)_0%,transparent_60%)] pointer-events-none select-none"></div>
@@ -1032,13 +997,13 @@ export default function AboutPage() {
         </h2>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center relative z-10 w-full sm:w-auto">
-          <Link href="/careers" className="bg-primary hover:bg-indigo-600 text-white text-xs font-black uppercase tracking-wider px-8 py-4 rounded-xl shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5 cursor-pointer">
+          <Link href="/careers" className="bg-[#FCD34D] hover:bg-[#FBBF24] text-[#18181B] border-2 border-[#18181B] text-xs font-extrabold uppercase tracking-wider px-8 py-4 rounded-full shadow-[0_4px_0_#18181B] transition-all hover:-translate-y-0.5 hover:shadow-[0_6px_0_#18181B] cursor-pointer">
             {t.exploreBtn}
           </Link>
-          <Link href="/exams" className="bg-transparent border-2 border-white/20 hover:border-white/50 text-white text-xs font-black uppercase tracking-wider px-8 py-4 rounded-xl transition-all hover:-translate-y-0.5 cursor-pointer">
+          <Link href="/exams" className="bg-white/15 hover:bg-white/25 border-2 border-white/40 text-white text-xs font-extrabold uppercase tracking-wider px-8 py-4 rounded-full transition-all hover:-translate-y-0.5 cursor-pointer">
             {t.examsBtn}
           </Link>
-          <Link href="/reads" className="bg-transparent border-2 border-white/20 hover:border-white/50 text-white text-xs font-black uppercase tracking-wider px-8 py-4 rounded-xl transition-all hover:-translate-y-0.5 cursor-pointer">
+          <Link href="/reads" className="bg-white/15 hover:bg-white/25 border-2 border-white/40 text-white text-xs font-extrabold uppercase tracking-wider px-8 py-4 rounded-full transition-all hover:-translate-y-0.5 cursor-pointer">
             {t.readsBtn}
           </Link>
         </div>

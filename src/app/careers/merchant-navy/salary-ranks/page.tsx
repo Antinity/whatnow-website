@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 
@@ -15,49 +15,16 @@ const PageHeader = ({
   title: string;
   breadcrumbs: React.ReactNode;
 }) => (
-  <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+  <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
     <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-      <svg
-        className="absolute inset-0 w-full h-full opacity-[0.15] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <defs>
-          <pattern id="mn-sr-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ea580c" strokeWidth="1" />
-          </pattern>
-        </defs>
-        <rect width="100%" height="100%" fill="url(#mn-sr-grid)" />
-      </svg>
-      <div className="absolute -top-[10%] -right-[5%] w-[400px] h-[400px] bg-orange-500/5 rounded-full blur-[80px]" />
-      <div className="absolute -bottom-[20%] -left-[5%] w-[300px] h-[300px] bg-sky-500/5 rounded-full blur-[60px]" />
-      <svg
-        className="absolute right-0 bottom-0 w-full h-full min-w-[1200px]"
-        viewBox="0 0 1440 320"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        preserveAspectRatio="none"
-      >
-        <defs>
-          <linearGradient id="mn-sr-wave-1" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#ea580c" stopOpacity="0.04" />
-            <stop offset="100%" stopColor="#ea580c" stopOpacity="0" />
-          </linearGradient>
-          <linearGradient id="mn-sr-wave-2" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#0ea5e9" stopOpacity="0.02" />
-            <stop offset="100%" stopColor="#0ea5e9" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-        <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80 L1440,320 L0,320 Z" fill="url(#mn-sr-wave-1)" />
-        <path d="M0,240 C480,120 960,320 1440,160 L1440,320 L0,320 Z" fill="url(#mn-sr-wave-2)" />
-        <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80" stroke="#ea580c" strokeWidth="1.5" strokeOpacity="0.1" />
-        <path d="M0,240 C480,120 960,320 1440,160" stroke="#0ea5e9" strokeWidth="1.5" strokeOpacity="0.05" strokeDasharray="6 6" />
-      </svg>
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
     </div>
     <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 relative z-10">
-      <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-500 dark:text-slate-400 mb-8">
+      <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
         {breadcrumbs}
       </div>
-      <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-black leading-[1.1] tracking-tight mb-6 text-neutral-dark">
+      <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.75rem] font-extrabold leading-[1.08] tracking-[-0.03em] mb-6 text-[#18181B] dark:text-white">
         {title}
       </h1>
       <div className="text-sm font-bold text-slate-400 dark:text-slate-400">
@@ -76,7 +43,7 @@ const Section = ({
   title: string;
   children: React.ReactNode;
 }) => (
-  <section className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 md:p-12 mb-12 shadow-sm relative overflow-hidden">
+  <section className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-8 md:p-12 mb-10 shadow-sm relative overflow-hidden">
     <div className="absolute top-0 right-0 p-8 text-[6rem] font-black text-slate-50 dark:text-slate-800 leading-none select-none z-0">
       {number}
     </div>
@@ -106,7 +73,7 @@ const CadetQuote = ({ children }: { children: React.ReactNode }) => (
 
 export default function MerchantNavySalaryRanksPage() {
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       <PageHeader
         title="Salary, Ranks & Career Progression"
         breadcrumbs={
@@ -145,16 +112,16 @@ export default function MerchantNavySalaryRanksPage() {
             Deck and engine ranks run in parallel and are paid comparably at each level. These are indicative bands from 2025–26 industry sources, not a guarantee.
           </p>
 
-          <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl">
-            <table className="w-full text-left border-collapse min-w-[700px] bg-white dark:bg-slate-800/50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl">
+            <table className="w-full text-left border-collapse min-w-[700px] bg-white dark:bg-[#17142B]">
               <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Level</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Deck</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Engine</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Typical /month (USD)</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">≈ /month (INR)</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Unlocked by</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Level</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Deck</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Engine</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Typical /month (USD)</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">≈ /month (INR)</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Unlocked by</th>
                 </tr>
               </thead>
               <tbody>
@@ -185,7 +152,7 @@ export default function MerchantNavySalaryRanksPage() {
             &ldquo;Different field, different rank, there are three departments: Deck, Engine, and Rating, each with its own ladder.&rdquo;
           </CadetQuote>
 
-          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8">
+          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6 md:p-8">
             <h3 className="font-black text-lg text-neutral-dark mb-2">The third ladder: Ratings</h3>
             <p className="text-slate-700 dark:text-slate-300 leading-relaxed font-medium mb-4">
               The table above is the <em>officer</em> track. Ratings, the non-officer crew, run a separate, shorter ladder, broadly:
@@ -210,13 +177,13 @@ export default function MerchantNavySalaryRanksPage() {
             You do not get promoted by time served alone. Each step up requires a <strong>DG Shipping Certificate of Competency (CoC)</strong>, qualifying sea time, then written and oral exams, plus mandatory courses. This is the real spine of the career.
           </p>
 
-          <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl mb-8">
-            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-slate-800/50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl mb-8">
+            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-[#17142B]">
               <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Engine side</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Deck side</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">Roughly what it takes</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Engine side</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Deck side</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">Roughly what it takes</th>
                 </tr>
               </thead>
               <tbody>
@@ -239,7 +206,7 @@ export default function MerchantNavySalaryRanksPage() {
             </table>
           </div>
 
-          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6">
+          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6">
             <p className="text-slate-700 dark:text-slate-300 font-medium leading-relaxed text-sm">
               Before any of this you also need the foundational paperwork: an <strong>INDoS number</strong> (permanent seafarer ID), a <strong>CDC</strong> (Continuous Discharge Certificate, your service record), a passport, the DG medical, and the mandatory <strong>STCW basic safety courses</strong> (personal survival, fire-fighting, first aid, personal safety & social responsibility), with advanced courses layered on as you climb.
             </p>
@@ -270,13 +237,13 @@ export default function MerchantNavySalaryRanksPage() {
             ))}
           </ol>
 
-          <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8 mb-4">
+          <div className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6 md:p-8 mb-4">
             <p className="text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
               Net: roughly <strong>1.5–2 years</strong> from finishing the course to sailing as a 4th Engineer, and to <strong>Captain or Chief Engineer, about 10–15 years.</strong>
             </p>
           </div>
 
-          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8">
+          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6 md:p-8">
             <p className="text-slate-700 dark:text-slate-300 font-semibold leading-relaxed">
               <strong className="text-slate-900 dark:text-slate-100">The truest sentence in this whole guide:</strong> ~90% of your timeline will not happen exactly when you planned it. Course batches fill up, berths get delayed, exams get retaken, and promotions wait in a queue behind people ahead of you. Build slack into your plan and don&apos;t treat the brochure timeline as a promise.
             </p>
@@ -291,7 +258,7 @@ export default function MerchantNavySalaryRanksPage() {
               { v: "~3 lakh", l: "active Indian seafarers" },
               { v: "3rd", l: "India's rank as a supplier nation" },
             ].map(({ v, l }) => (
-              <div key={l} className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl p-5">
+              <div key={l} className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-2xl p-5">
                 <div className="text-2xl md:text-3xl font-black text-orange-600 leading-none mb-2">{v}</div>
                 <div className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider leading-snug">{l}</div>
               </div>
@@ -321,7 +288,7 @@ export default function MerchantNavySalaryRanksPage() {
               "Marine Pilot",
               "Faculty at Maritime Institutes",
             ].map((role) => (
-              <div key={role} className="flex items-center gap-3 bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-xl p-4">
+              <div key={role} className="flex items-center gap-3 bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-xl p-4">
                 <span className="text-orange-500 font-black flex-shrink-0">›</span>
                 <span className="text-slate-700 dark:text-slate-300 font-semibold text-sm">{role}</span>
               </div>
@@ -337,7 +304,7 @@ export default function MerchantNavySalaryRanksPage() {
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
             It&apos;s a small minority onboard, but India is further ahead than most countries. By the IMO WISTA 2024 survey India counts roughly <strong>~7% women seafarers, against ~1% globally</strong>, and registered Indian women seafarers have grown from around 1,700 in 2014 to well over 14,000 by 2024, helped by government initiatives (e.g. Sagar Mein Samman) and age relaxations for women on the DNS route. Around 50 Indian women have reached Captain or Chief Engineer.
           </p>
-          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-6">
+          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6">
             <p className="text-slate-700 dark:text-slate-300 font-medium leading-relaxed text-sm">
               The realities are unchanged: the same medical gate (including eyesight), shipboard facilities that are improving but still uneven, and being one of very few women among a crew of 20–25 for months. Figures vary by source and definition, reviewed Jun 2026. See official MoPSW / DG Shipping releases for the latest numbers.
             </p>
@@ -353,7 +320,7 @@ export default function MerchantNavySalaryRanksPage() {
           </div>
         </Section>
 
-        <div className="pt-8 border-t border-slate-200 dark:border-slate-700">
+        <div className="pt-8 border-t border-slate-200/80 dark:border-slate-800">
           <p className="text-sm text-slate-500 dark:text-slate-400 font-medium">
             <strong className="text-slate-700 dark:text-slate-300">See also:</strong>{" "}
             <Link href="/careers/merchant-navy/is-it-for-you" className="text-orange-600 hover:underline font-bold">Is It For You →</Link>{" "}

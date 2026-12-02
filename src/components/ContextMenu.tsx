@@ -133,7 +133,7 @@ export default function ContextMenu() {
           exit={{ opacity: 0, scale: 0.95 }}
           transition={{ duration: 0.12, ease: "easeOut" }}
           style={{ top: `${top}px`, left: `${left}px` }}
-          className="fixed z-[100] w-[210px] bg-white/70 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-700/80 shadow-[0_12px_45px_rgba(0,0,0,0.12)] dark:shadow-black/50 rounded-2xl p-1.5 select-none"
+          className="fixed z-[100] w-[215px] bg-white dark:bg-[#17142B] border-2 border-[#18181B] dark:border-[#DFD5FF]/60 shadow-[0_6px_0_#18181B] dark:shadow-[0_6px_0_#6C4CEB] rounded-2xl p-1.5 select-none"
         >
           {/* Navigation Options */}
           <button

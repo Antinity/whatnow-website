@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -103,7 +103,7 @@ export default function AdminNoticeBoard() {
             exit={{ opacity: 0, scale: 0.8, y: 20 }}
             transition={{ type: "spring", stiffness: 320, damping: 28 }}
             onClick={handleOpen}
-            className="fixed bottom-6 left-6 z-40 flex items-center gap-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-xl shadow-slate-900/10 rounded-2xl px-4 py-2.5 cursor-pointer hover:shadow-2xl hover:border-primary/30 hover:-translate-y-0.5 transition-all duration-300 group"
+            className="fixed bottom-6 left-6 z-40 flex items-center gap-2.5 bg-[#FCD34D] text-[#18181B] border-2 border-[#18181B] shadow-[0_4px_0_#18181B] hover:-translate-y-0.5 hover:shadow-[0_6px_0_#18181B] active:translate-y-0.5 active:shadow-[0_1px_0_#18181B] rounded-full px-4 py-2 cursor-pointer transition-all duration-200 group"
             title="WhatNow Updates & Changelog"
           >
             <div className="relative">
@@ -138,7 +138,7 @@ export default function AdminNoticeBoard() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setIsOpen(false)}
-              className="fixed inset-0 bg-slate-900/30 backdrop-blur-xs z-50"
+              className="fixed inset-0 bg-slate-900/35 backdrop-blur-md z-50"
             />
 
             {/* Panel, slides from bottom-left */}
@@ -147,7 +147,7 @@ export default function AdminNoticeBoard() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 40, scale: 0.97 }}
               transition={{ type: "spring", damping: 28, stiffness: 260 }}
-              className="fixed bottom-6 left-6 z-50 w-full max-w-[22rem] bg-white dark:bg-slate-900 rounded-3xl shadow-2xl shadow-slate-900/15 dark:shadow-black/60 border border-slate-100 dark:border-slate-800 flex flex-col overflow-hidden"
+              className="fixed bottom-6 left-6 z-50 w-full max-w-[22rem] bg-white dark:bg-[#17142B] rounded-[2rem] shadow-[0_8px_0_#18181B] dark:shadow-[0_8px_0_#6C4CEB] border-2 border-[#18181B] dark:border-[#DFD5FF]/60 flex flex-col overflow-hidden"
               style={{ maxHeight: "calc(100vh - 120px)" }}
             >
               {/* Header */}
@@ -188,7 +188,7 @@ export default function AdminNoticeBoard() {
                       className={`relative p-4 rounded-2xl border transition-all duration-200 ${
                         isUnread
                           ? "bg-primary/[0.03] dark:bg-primary/10 border-primary/20 dark:border-primary/30"
-                          : "bg-white dark:bg-slate-800/50 border-slate-100 dark:border-slate-700 hover:border-slate-200 dark:hover:border-slate-600"
+                          : "bg-white dark:bg-[#17142B] border-slate-100 dark:border-slate-700 hover:border-slate-200 dark:hover:border-slate-600"
                       }`}
                     >
                       {/* Unread dot */}

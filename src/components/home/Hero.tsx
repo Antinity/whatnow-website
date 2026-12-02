@@ -8,24 +8,43 @@ import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
 import { motion } from "framer-motion";
 import CareerWizard from "./CareerWizard";
+import {
+  SquiggleUnderline,
+  DoodleArrow,
+  ConcentricRings,
+  CircularStampBadge,
+  ScallopedBadge,
+} from "../ui/PlayfulDecor";
 
 const translations = {
   en: {
-    title1: "Boards are over.",
-    title2: "Now what?",
-    subtitle: "Honest guides to every course, career, and entrance exam, from people who don't earn a cut when you choose.",
+    titlePrefix: "Boards are",
+    titleHighlight1: "over.",
+    titleMid: "Now",
+    titleHighlight2: "what?",
+    subtitle:
+      "Honest guides to every course, career, and entrance exam, from people who don't earn a cut when you choose.",
     explore: "Find Your Path",
     browse: "Browse Careers",
     alt: "Line illustration of a student weighing different career paths",
+    stamp: "WHATNOW • HONEST GUIDES • ",
+    leftTag: "After 12th",
+    rightTag: "₹0 Always",
   },
   hi: {
-    title1: "बोर्ड खत्म हो गए।",
-    title2: "अब आगे क्या?",
-    subtitle: "हर कोर्स, करियर और प्रवेश परीक्षा के लिए ईमानदार मार्गदर्शन, उन लोगों से जिन्हें आपके चुनाव पर कोई कमीशन नहीं मिलता।",
+    titlePrefix: "बोर्ड खत्म",
+    titleHighlight1: "हो गए।",
+    titleMid: "अब आगे",
+    titleHighlight2: "क्या?",
+    subtitle:
+      "हर कोर्स, करियर और प्रवेश परीक्षा के लिए ईमानदार मार्गदर्शन, उन लोगों से जिन्हें आपके चुनाव पर कोई कमीशन नहीं मिलता।",
     explore: "अपना रास्ता खोजें",
     browse: "करियर खोजें",
     alt: "अलग-अलग करियर विकल्पों पर विचार करते छात्र का चित्रण",
-  }
+    stamp: "WHATNOW • ईमानदार गाइड • ",
+    leftTag: "12वीं के बाद",
+    rightTag: "हमेशा मुफ़्त",
+  },
 };
 
 export default function Hero() {
@@ -34,96 +53,109 @@ export default function Hero() {
   const [isWizardOpen, setIsWizardOpen] = useState(false);
 
   return (
-    <main className="flex-1">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Hero Section */}
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-0 items-center pt-8 pb-12 lg:pt-12 lg:pb-0">
+    <main className="flex-1 bg-white dark:bg-[#0E0C1D] overflow-hidden">
+      <div className="relative container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl pt-10 pb-12 lg:pt-16 lg:pb-16">
+        {/* Left Floating Playful Visual + Doodle Arrow */}
+        <motion.div
+          initial={{ opacity: 0, x: -16 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.5 }}
+          className="hidden md:flex flex-col items-center absolute left-4 lg:left-10 top-12 z-10 pointer-events-none select-none"
+        >
+          <div className="relative w-24 h-24 lg:w-28 lg:h-28 rounded-[42%_58%_54%_46%/48%_44%_56%_52%] bg-[#DFD5FF] dark:bg-[#6C4CEB]/40 p-2 shadow-sm overflow-hidden flex items-center justify-center">
+            <Image
+              src="/thinking.jpg"
+              alt={t.alt}
+              fill
+              priority
+              sizes="120px"
+              className="object-cover object-top scale-110 dark:hidden"
+            />
+            <Image
+              src="/thinking.jpg"
+              alt={t.alt}
+              fill
+              sizes="120px"
+              className="object-cover object-top scale-110 hidden dark:block"
+            />
+          </div>
+          <span className="-mt-2 px-3 py-0.5 rounded-full bg-[#FCD34D] text-[#18181B] text-[10px] font-extrabold tracking-wide shadow-xs -rotate-3">
+            {t.leftTag}
+          </span>
+          <DoodleArrow className="w-12 h-12 mt-2 ml-8 text-[#18181B]/75 dark:text-slate-300/75" />
+        </motion.div>
 
-          {/* Left Content */}
-          <div className="flex flex-col items-start order-1 lg:order-1">
+        {/* Bottom-left Concentric Rings Accent */}
+        <div className="hidden md:block absolute left-10 lg:left-24 bottom-10 opacity-25 pointer-events-none">
+          <ConcentricRings className="w-24 h-24 text-[#6C4CEB] dark:text-[#DFD5FF]" />
+        </div>
 
-            <h1 className="text-[2.5rem] leading-[1.1] sm:text-5xl lg:text-[4rem] font-extrabold text-[#111827] dark:text-slate-50 mb-6 tracking-tight">
-              {t.title1}<br />
-              <span className="relative inline-block whitespace-nowrap">
-                <span className="text-secondary">{t.title2}</span>
-                <svg className="absolute -bottom-2 left-0 w-full h-2.5 text-secondary pointer-events-none" viewBox="0 0 100 10" preserveAspectRatio="none">
-                  <motion.path 
-                    initial={{ pathLength: 0 }}
-                    animate={{ pathLength: 1 }}
-                    transition={{ duration: 0.8, ease: "easeInOut", delay: 0.5 }}
-                    d="M 2 4 Q 50 8 98 4" 
-                    stroke="currentColor" 
-                    strokeWidth="3" 
-                    strokeLinecap="round" 
-                    fill="none" 
-                  />
-                  <motion.path 
-                    initial={{ pathLength: 0 }}
-                    animate={{ pathLength: 1 }}
-                    transition={{ duration: 0.8, ease: "easeInOut", delay: 0.8 }}
-                    d="M 6 6 Q 50 9 94 6" 
-                    stroke="currentColor" 
-                    strokeWidth="1.5" 
-                    strokeLinecap="round" 
-                    fill="none" 
-                    opacity="0.7" 
-                  />
-                </svg>
+        {/* Top-right Circular Rotating Stamp Badge */}
+        <div className="hidden md:block absolute right-6 lg:right-14 top-8 z-10">
+          <CircularStampBadge label={t.stamp} className="w-24 h-24 lg:w-28 lg:h-28" />
+        </div>
+
+        {/* Bottom-right Floating Organic Badge */}
+        <motion.div
+          initial={{ opacity: 0, x: 16 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="hidden md:flex flex-col items-center absolute right-6 lg:right-16 bottom-10 z-10 pointer-events-none select-none"
+        >
+          <div className="relative w-24 h-24 lg:w-28 lg:h-28 rounded-[54%_46%_42%_58%/50%_58%_42%_50%] bg-[#FCD34D] flex items-center justify-center shadow-sm">
+            <ScallopedBadge className="w-16 h-16" fill="#FFFFFF">
+              <span className="font-heading font-black text-base text-[#6C4CEB]">12+</span>
+            </ScallopedBadge>
+          </div>
+          <span className="-mt-2 px-3 py-0.5 rounded-full bg-[#6C4CEB] text-white text-[10px] font-extrabold tracking-wide shadow-xs rotate-3">
+            {t.rightTag}
+          </span>
+        </motion.div>
+
+        {/* Centered Editorial Hero Copy */}
+        <div className="max-w-3xl mx-auto text-center relative z-20 py-4 lg:py-8">
+          <h1 className="font-heading text-[2.75rem] sm:text-6xl lg:text-[4.65rem] font-extrabold text-[#18181B] dark:text-white leading-[1.06] tracking-[-0.03em] mb-7">
+            {t.titlePrefix}{" "}
+            <span className="relative inline-block px-1">
+              <span className="font-script text-[#6C4CEB] dark:text-[#DFD5FF] text-[1.04em] font-normal">
+                {t.titleHighlight1}
               </span>
-            </h1>
-
-            <p className="text-gray-600 dark:text-slate-400 text-base lg:text-lg mb-8 max-w-lg leading-relaxed">
-              {t.subtitle}
-            </p>
-
-            <div className="flex flex-row flex-wrap items-center gap-4">
-              <Button
-                variant="primary"
-                onClick={() => setIsWizardOpen(true)}
-                icon={
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M3.33331 8H12.6666M12.6666 8L7.99998 3.33334M12.6666 8L7.99998 12.6667" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                }
-              >
-                {t.explore}
-              </Button>
-              <Link href="/careers">
-                <Button variant="outline">
-                  {t.browse}
-                </Button>
-              </Link>
-            </div>
-          </div>
-
-          {/* Right Content - Image */}
-          <div className="order-2 lg:order-2 w-full flex justify-center relative">
-            <div className="relative w-full max-w-[550px] lg:max-w-[750px] aspect-[4/3] lg:aspect-auto lg:h-[600px]">
-              {/* Light-mode hero (default, LCP-priority) */}
-              <Image
-                src="/hero.png"
-                alt={t.alt}
-                fill
-                priority
-                sizes="(max-width: 640px) 100vw, (max-width: 1023px) 550px, 750px"
-                className="object-contain object-center lg:object-right block dark:hidden"
+              <SquiggleUnderline
+                color="#DFD5FF"
+                className="w-full h-3.5 absolute -bottom-1.5 left-0"
               />
-              {/* Dark-mode hero (watermark-free, bg matches #0E111E). Only loads in dark mode. */}
-              <Image
-                src="/hero-dark.webp"
-                alt={t.alt}
-                fill
-                sizes="(max-width: 640px) 100vw, (max-width: 1023px) 550px, 750px"
-                className="object-contain object-center lg:object-right hidden dark:block"
+            </span>
+            <br />
+            {t.titleMid}{" "}
+            <span className="relative inline-block px-1">
+              <span className="font-script text-[#F59E0B] dark:text-[#FCD34D] text-[1.04em] font-normal">
+                {t.titleHighlight2}
+              </span>
+              <SquiggleUnderline
+                color="#FCD34D"
+                className="w-full h-3.5 absolute -bottom-1.5 left-0"
               />
-            </div>
-          </div>
+            </span>
+          </h1>
 
+          <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-10 font-medium">
+            {t.subtitle}
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <Button variant="primary" onClick={() => setIsWizardOpen(true)}>
+              {t.explore}
+            </Button>
+
+            <Link href="/careers">
+              <Button variant="outline">{t.browse}</Button>
+            </Link>
+          </div>
         </div>
       </div>
 
       {/* Marquee Section */}
-      <div className="w-full mb-16 lg:mb-24">
+      <div className="w-full mb-10 lg:mb-14">
         <Marquee />
       </div>
 

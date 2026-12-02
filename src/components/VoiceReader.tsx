@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useEffect, useState, useMemo } from "react";
 import Link from "next/link";
@@ -117,7 +117,7 @@ export default function VoiceReader({ voice }: VoiceReaderProps) {
       accent: "bg-primary",
       accentText: "text-primary",
       badgeBg: "bg-slate-50 dark:bg-slate-800/40",
-      badgeText: "text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700/50",
+      badgeText: "text-slate-600 dark:text-slate-300 border-slate-200/80 dark:border-slate-800/50",
       bgGrad: "from-primary/10 via-transparent to-transparent",
       bullet: "bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700"
     };
@@ -177,27 +177,20 @@ export default function VoiceReader({ voice }: VoiceReaderProps) {
   const backCareerText = t.backToCareer.replace("{vertical}", VERTICAL_NAMES[language][voice.vertical] || voice.vertical);
 
   return (
-    <main className="flex-grow bg-white dark:bg-[#0E111E]">
+    <main className="flex-grow bg-white dark:bg-[#0E0C1D]">
       
       {/* Hero Quote Header Section */}
-      <section className="relative overflow-hidden bg-slate-50 dark:bg-[#0B111C] border-b border-slate-200 dark:border-slate-800 pt-24 pb-16 md:pt-32 md:pb-24">
+      <section className="relative overflow-hidden bg-[#FAF8FF] dark:bg-[#131026] border-b border-slate-200 dark:border-slate-800 pt-24 pb-16 md:pt-32 md:pb-24">
         
         {/* Glow & Grid decoration */}
-        <div className="absolute inset-0 pointer-events-none overflow-hidden select-none z-0">
-          <div className={`absolute top-0 right-0 w-full h-full bg-gradient-to-b ${themeStyles.bgGrad} opacity-60`} />
-          <svg className="absolute inset-0 w-full h-full opacity-[0.15] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="detail-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" strokeWidth="1" className="text-slate-300 dark:text-slate-700" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#detail-grid)" />
-          </svg>
-        </div>
+        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
 
         <div className="container mx-auto px-6 sm:px-8 lg:px-12 max-w-7xl relative z-10">
           {/* Breadcrumbs */}
-          <div className="flex flex-wrap items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-400 dark:text-slate-400 mb-8">
+          <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
             <Link href="/voices" className="hover:text-primary transition-colors">
               {t.realVoices}
             </Link>
@@ -394,7 +387,7 @@ export default function VoiceReader({ voice }: VoiceReaderProps) {
             <div className="flex flex-col sm:flex-row gap-4 pt-12 border-t border-slate-100 dark:border-slate-800 mt-16">
               <Link
                 href="/voices"
-                className="flex-1 flex items-center justify-center gap-2 py-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 text-sm font-black transition-all cursor-pointer"
+                className="flex-1 flex items-center justify-center gap-2 py-3.5 rounded-2xl bg-slate-50 dark:bg-[#17142B] hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/80 dark:border-slate-800 text-sm font-black transition-all cursor-pointer"
               >
                 <Icon icon="ph:arrow-left" className="w-4.5 h-4.5" />
                 <span>{t.backToVoices}</span>

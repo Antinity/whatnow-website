@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from 'react';
 import Link from 'next/link';
@@ -104,28 +104,16 @@ export default function FashionDesignCareerHubPage() {
   const t = translations[language];
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C]">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026]">
       {/* PAGE HEADER */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          <svg className="absolute inset-0 w-full h-full opacity-[0.15] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="fashion-hub-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#fashion-hub-grid)" />
-          </svg>
-          <div className="absolute -top-[10%] -right-[5%] w-[400px] h-[400px] bg-[#5563ED]/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[300px] h-[300px] bg-[#ff5a1f]/5 rounded-full blur-[60px]" />
-          <Icon 
-            icon="solar:t-shirt-bold-duotone" 
-            className="absolute -right-16 -bottom-16 w-80 h-80 text-[#5563ED] opacity-[0.12] -rotate-12 pointer-events-none select-none"
-          />
-        </div>
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
 
         <div className="max-w-4xl mx-auto w-full px-6 lg:px-12 relative z-10">
-          <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-500 dark:text-slate-400 mb-8">
+          <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
             <Link href="/" className="hover:text-primary transition-colors">{t.breadcrumbsHome}</Link>
             <span>›</span>
             <Link href="/careers" className="hover:text-primary transition-colors">{t.breadcrumbsCareers}</Link>
@@ -149,7 +137,7 @@ export default function FashionDesignCareerHubPage() {
 
       <div className="px-6 lg:px-12 pb-20 md:pb-32 max-w-4xl mx-auto w-full space-y-20 mt-12">
         {/* STAT BAR */}
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8 grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-4 shadow-sm">
+        <div className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2rem] p-6 md:p-8 grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-4 shadow-sm">
           <div className="flex flex-col">
             <span className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 mb-2">{t.stat1Label}</span>
             <span className="text-2xl md:text-3xl font-black text-neutral-dark">{t.stat1Val}</span>
@@ -177,7 +165,7 @@ export default function FashionDesignCareerHubPage() {
         </div>
 
         {/* RELATED EXAM LINK */}
-        <div className="bg-indigo-50 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/40 rounded-2xl p-6 flex items-center justify-between shadow-sm">
+        <div className="bg-[#DFD5FF]/50 dark:bg-[#6C4CEB]/20 border-2 border-[#18181B] dark:border-[#DFD5FF]/50 rounded-[2rem] p-6 flex flex-wrap gap-4 items-center justify-between shadow-[0_4px_0_#18181B] dark:shadow-[0_4px_0_#6C4CEB]">
           <div className="flex items-center gap-3">
             <Icon icon="solar:document-bold-duotone" className="w-8 h-8 text-primary" />
             <span className="font-bold text-neutral-dark text-sm md:text-base">{t.niftExamLinkText}</span>
@@ -192,7 +180,7 @@ export default function FashionDesignCareerHubPage() {
 
         {/* WHAT IS FASHION DESIGN */}
         <section>
-          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200 dark:border-slate-700 pb-4 mb-8">
+          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200/80 dark:border-slate-800 pb-4 mb-8">
             {t.sectionTitle}
           </h2>
 
@@ -201,7 +189,7 @@ export default function FashionDesignCareerHubPage() {
             <p>{t.descParagraph2}</p>
           </div>
 
-          <div className="bg-orange-50 dark:bg-orange-950/30 border-l-4 border-primary p-6 rounded-r-xl">
+          <div className="bg-[#FCD34D]/25 dark:bg-[#FCD34D]/10 border-2 border-[#18181B]/15 dark:border-[#FCD34D]/30 border-l-4 border-l-[#F59E0B] p-6 rounded-2xl">
             <p className="text-slate-800 dark:text-slate-300 leading-relaxed font-medium">
               <strong className="font-black text-accent">{t.warningTitle} </strong>
               {t.warningText}
@@ -211,13 +199,13 @@ export default function FashionDesignCareerHubPage() {
 
         {/* CAREER GUIDES */}
         <section>
-          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200 dark:border-slate-700 pb-4 mb-8">
+          <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200/80 dark:border-slate-800 pb-4 mb-8">
             {t.roadmapTitle}
           </h2>
 
           <div className="space-y-4">
             {/* Card 1 */}
-            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
+            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
               <div className="text-4xl md:text-5xl font-black text-slate-300 leading-none">01</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1">{t.card1Title}</h3>
@@ -227,7 +215,7 @@ export default function FashionDesignCareerHubPage() {
             </div>
 
             {/* Card 2 */}
-            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
+            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
               <div className="text-4xl md:text-5xl font-black text-slate-300 leading-none">02</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1">{t.card2Title}</h3>
@@ -237,7 +225,7 @@ export default function FashionDesignCareerHubPage() {
             </div>
 
             {/* Card 3 */}
-            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
+            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
               <div className="text-4xl md:text-5xl font-black text-slate-300 leading-none">03</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1">{t.card3Title}</h3>
@@ -247,7 +235,7 @@ export default function FashionDesignCareerHubPage() {
             </div>
 
             {/* Card 4 */}
-            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
+            <div className="group flex flex-col md:flex-row gap-6 bg-white/60 dark:bg-[#17142B] backdrop-blur-sm border border-slate-200/80 dark:border-slate-700 rounded-[2rem] p-6 md:p-8 hover:border-slate-300 hover:bg-white/80 dark:hover:bg-slate-800/70 transition-all duration-300 shadow-sm">
               <div className="text-4xl md:text-5xl font-black text-slate-300 leading-none">04</div>
               <div className="flex-1">
                 <h3 className="text-xl md:text-2xl font-black text-neutral-dark mb-1">{t.card4Title}</h3>

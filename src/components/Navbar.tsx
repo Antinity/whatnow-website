@@ -1,32 +1,51 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import Image from "next/image";
-import React, { useState, useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
+import React, { useState, useEffect, useRef, useCallback } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useTheme } from "@/context/ThemeContext";
 import { Icon } from "@iconify/react";
 import { motion, AnimatePresence } from "framer-motion";
+import { PillArrowCircle, ScallopedBadge } from "./ui/PlayfulDecor";
+
+function DropdownArrowIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className="w-3.5 h-3.5 opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 text-[#6C4CEB] dark:text-[#FCD34D] transition-[opacity,transform] duration-150 shrink-0"
+    >
+      <path
+        d="M7 17L17 7M17 7H8M17 7V16"
+        stroke="currentColor"
+        strokeWidth="2.4"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
 const translations = {
   en: {
+    home: "Home",
     careers: "Careers",
     exams: "Exams",
     reads: "Reads",
     about: "About",
+    contactUs: "Contact Us",
     allCareers: "All Careers",
     allExams: "All Exams",
     allReads: "All Reads",
-    activeGuides: "Active Blueprints",
     comingSoonLabel: "Coming Soon",
     searchTitle: "Search (Ctrl+K)",
     searchMobile: "Search",
-    themeLabel: "Vibe Theme",
     activeGuidesHeader: "Active Guides",
-    incubatingHeader: "Under Incubation",
     jeePaper3: "JEE Paper 3 (B.Planning)",
-    
-    // Careers
+
     uxDesign: "Product & UX Design",
     fashionDesign: "Fashion Design",
     corpLaw: "Corporate & Litigation Law",
@@ -35,7 +54,6 @@ const translations = {
     armedForces: "Armed Forces Officer",
     prodMgmt: "Product Management",
 
-    // Exams
     uceed: "UCEED (IIT Design)",
     nid: "NID DAT",
     nift: "NIFT Entrance",
@@ -45,30 +63,27 @@ const translations = {
     jee: "JEE Main & Advanced",
     neet: "NEET UG",
 
-    // Reads
     iitDrop: "IIT brand vs drop year?",
     parentConvince: "Talk design with parents?",
     metroMove: "Relocating to metro cities?",
-    realVoices: "Real Voices (Interviews)"
+    realVoices: "Real Voices (Interviews)",
   },
   hi: {
+    home: "होम",
     careers: "करियर",
     exams: "परीक्षाएं",
     reads: "लेख",
     about: "हमारे बारे में",
+    contactUs: "संपर्क करें",
     allCareers: "सभी करियर",
     allExams: "सभी परीक्षाएं",
     allReads: "सभी लेख",
-    activeGuides: "सक्रिय ब्लूप्रिंट",
     comingSoonLabel: "जल्द आ रहे हैं",
     searchTitle: "खोजें (Ctrl+K)",
     searchMobile: "खोजें",
-    themeLabel: "वाइब थीम",
     activeGuidesHeader: "सक्रिय मार्गदर्शिकाएँ",
-    incubatingHeader: "तैयारी जारी है",
     jeePaper3: "JEE पेपर 3 (B.Planning)",
 
-    // Careers
     uxDesign: "प्रोडक्ट और यूएक्स डिज़ाइन",
     fashionDesign: "फैशन डिज़ाइन",
     corpLaw: "कॉर्पोरेट और लिटिगेशन लॉ",
@@ -77,7 +92,6 @@ const translations = {
     armedForces: "सशस्त्र बल अधिकारी",
     prodMgmt: "उत्पाद प्रबंधन",
 
-    // Exams
     uceed: "UCEED (IIT डिज़ाइन)",
     nid: "NID DAT",
     nift: "NIFT एंट्रेंस",
@@ -87,123 +101,79 @@ const translations = {
     jee: "JEE मेन और एडवांस्ड",
     neet: "NEET UG",
 
-    // Reads
     iitDrop: "IIT ब्रांड बनाम ड्रॉप ईयर?",
     parentConvince: "माता-पिता से डिज़ाइन पर बात?",
     metroMove: "मेट्रो शहरों में जाना?",
-    realVoices: "असली आवाज़ें (साक्षात्कार)"
-  }
+    realVoices: "असली आवाज़ें (साक्षात्कार)",
+  },
 };
-
-const THEMES = [
-  {
-    id: "indigo",
-    nameEn: "Default Indigo", nameHi: "डिफ़ॉल्ट इंडिगो",
-    primary: "#4F46E5", hover: "#4338ca",
-    secondary: "#4F46E5", secondaryHover: "#4338ca",
-    bgTint: "#F8F8F6", bgTint2: "#F1F5F9",
-    color: "bg-[#4F46E5]",
-  },
-  {
-    id: "lavender",
-    nameEn: "Lavender Breeze", nameHi: "लैवेंडर ब्रीज़",
-    primary: "#8B5CF6", hover: "#7c3aed",
-    secondary: "#7C3AED", secondaryHover: "#6d28d9",
-    bgTint: "#F5F3FF", bgTint2: "#EDE9FE",
-    color: "bg-[#8B5CF6]",
-  },
-  {
-    id: "mint",
-    nameEn: "Fresh Mint", nameHi: "फ्रेश मिंट",
-    primary: "#10B981", hover: "#059669",
-    secondary: "#0D9488", secondaryHover: "#0F766E",
-    bgTint: "#F0FDF9", bgTint2: "#ECFDF5",
-    color: "bg-[#10B981]",
-  },
-  {
-    id: "peach",
-    nameEn: "Sweet Peach", nameHi: "स्वीट पीच",
-    primary: "#F59E0B", hover: "#d97706",
-    secondary: "#EA580C", secondaryHover: "#C2410C",
-    bgTint: "#FFFBEB", bgTint2: "#FEF3C7",
-    color: "bg-[#F59E0B]",
-  },
-  {
-    id: "rose",
-    nameEn: "Soft Rose", nameHi: "सॉफ्ट रोज़",
-    primary: "#EC4899", hover: "#db2777",
-    secondary: "#DB2777", secondaryHover: "#BE185D",
-    bgTint: "#FFF1F2", bgTint2: "#FFE4E6",
-    color: "bg-[#EC4899]",
-  },
-];
 
 export default function Navbar() {
   const { language, setLanguage } = useLanguage();
   const { theme, toggleTheme } = useTheme();
+  const pathname = usePathname();
   const t = translations[language];
   const [isOpen, setIsOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
-  
-  const [activeTheme, setActiveTheme] = useState("indigo");
-  const [isThemeOpen, setIsThemeOpen] = useState(false);
-  const themeDropdownRef = useRef<HTMLDivElement>(null);
+  const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const applyTheme = (themeId: string) => {
-    const selectedTheme = THEMES.find(t => t.id === themeId) || THEMES[0];
-    document.documentElement.style.setProperty("--color-primary", selectedTheme.primary);
-    document.documentElement.style.setProperty("--color-primary-hover", selectedTheme.hover);
-    document.documentElement.style.setProperty("--color-secondary", selectedTheme.secondary);
-    document.documentElement.style.setProperty("--color-secondary-hover", selectedTheme.secondaryHover);
-    document.documentElement.style.setProperty("--color-bg-tint", selectedTheme.bgTint);
-    document.documentElement.style.setProperty("--color-bg-tint2", selectedTheme.bgTint2);
-    localStorage.setItem("whatnow-vibe-theme", themeId);
-    setActiveTheme(themeId);
-  };
-
-  // Close dropdown on click outside
-  useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      if (themeDropdownRef.current && !themeDropdownRef.current.contains(event.target as Node)) {
-        setIsThemeOpen(false);
-      }
+  const openDropdown = useCallback((name: string) => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
     }
-    document.addEventListener("mousedown", handleClickOutside);
+    setActiveDropdown(name);
+  }, []);
+
+  const scheduleCloseDropdown = useCallback(() => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current);
+    }
+    closeTimerRef.current = setTimeout(() => {
+      setActiveDropdown(null);
+      closeTimerRef.current = null;
+    }, 90);
+  }, []);
+
+  const closeDropdownNow = useCallback(() => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+    setActiveDropdown(null);
+  }, []);
+
+  useEffect(() => {
     return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
+      if (closeTimerRef.current) {
+        clearTimeout(closeTimerRef.current);
+      }
     };
   }, []);
 
-  // Load the saved accent ("vibe") theme on mount. Light/dark is handled
-  // separately by ThemeContext + the no-flash script in layout.tsx.
   useEffect(() => {
-    const savedTheme = localStorage.getItem("whatnow-vibe-theme");
-    if (savedTheme) {
-      applyTheme(savedTheme);
-    }
-  }, []);
+    if (!activeDropdown) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        closeDropdownNow();
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [activeDropdown, closeDropdownNow]);
 
-  // Mobile Accordion state
   const [mobileAccordions, setMobileAccordions] = useState({
     careers: false,
     exams: false,
-    reads: false
+    reads: false,
   });
 
-  const toggleMobileAccordion = (key: 'careers' | 'exams' | 'reads') => {
-    setMobileAccordions(prev => ({
-      ...prev,
-      [key]: !prev[key]
-    }));
+  const toggleMobileAccordion = (key: "careers" | "exams" | "reads") => {
+    setMobileAccordions((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
-  // Prevent background scroll when sidebar is open
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    document.body.style.overflow = isOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
     };
@@ -216,7 +186,7 @@ export default function Navbar() {
     { href: "/careers/merchant-navy", label: t.merchantNavy, status: "ready" },
     { href: "/careers/urban-planning", label: t.urbanPlanning, status: "ready" },
     { label: t.armedForces, status: "coming-soon" },
-    { label: t.prodMgmt, status: "coming-soon" }
+    { label: t.prodMgmt, status: "coming-soon" },
   ];
 
   const examsItems = [
@@ -228,504 +198,548 @@ export default function Navbar() {
     { href: "/exams/imu-cet", label: t.imucet, status: "ready" },
     { href: "/exams/jee-paper3", label: t.jeePaper3, status: "ready" },
     { label: t.jee, status: "coming-soon" },
-    { label: t.neet, status: "coming-soon" }
+    { label: t.neet, status: "coming-soon" },
   ];
 
   const readsItems = [
     { href: "/reads/iit-drop-year", label: t.iitDrop, status: "ready" },
     { href: "/reads/talk-creative-fields", label: t.parentConvince, status: "ready" },
     { href: "/reads/transitioning-cities", label: t.metroMove, status: "ready" },
-    { href: "/voices", label: t.realVoices, status: "ready" }
+    { href: "/voices", label: t.realVoices, status: "ready" },
   ];
+
+  const navPillClass = (isActive: boolean) =>
+    `px-4 py-1.5 rounded-full text-sm font-bold transition-all duration-200 flex items-center gap-1 cursor-pointer ${
+      isActive
+        ? "border-2 border-[#18181B] dark:border-[#DFD5FF] text-[#18181B] dark:text-white bg-[#FAF8FF] dark:bg-[#17142B] shadow-[0_2px_0_#18181B] dark:shadow-[0_2px_0_#6C4CEB]"
+        : "border-2 border-transparent text-slate-600 dark:text-slate-300 hover:text-[#18181B] dark:hover:text-white hover:bg-[#DFD5FF]/45 dark:hover:bg-white/10"
+    }`;
+
+  const dropdownPanelClass = (isPanelOpen: boolean) =>
+    `origin-top transform-gpu will-change-[transform,opacity] transition-[opacity,transform,visibility] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+      isPanelOpen
+        ? "opacity-100 translate-y-0 scale-100 visible pointer-events-auto"
+        : "opacity-0 translate-y-2 scale-[0.97] invisible pointer-events-none"
+    }`;
 
   return (
     <>
-      <nav className="w-full bg-white/90 dark:bg-slate-900/85 backdrop-blur-md fixed top-0 left-0 right-0 z-50 border-b border-slate-200/50 dark:border-slate-700/50">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-20 gap-4">
-            
-            {/* Logo */}
-            <Link href="/" className="flex gap-2 items-center shrink-0">
-              <div className="relative h-10 w-10">
-                <Image
-                  src="/logo.png"
-                  alt="WhatNow Logo"
-                  fill
-                  className="object-contain object-left"
-                  priority
-                />
+      {/* Background Overlay Blur when any desktop navbar modal/dropdown is open */}
+      <div
+        aria-hidden="true"
+        onClick={closeDropdownNow}
+        className={`hidden lg:block fixed inset-x-0 top-20 bottom-0 z-[45] bg-[#18181B]/25 dark:bg-[#0E0C1D]/55 backdrop-blur-md will-change-[opacity] transition-[opacity,visibility] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+          activeDropdown
+            ? "opacity-100 visible pointer-events-auto"
+            : "opacity-0 invisible pointer-events-none"
+        }`}
+      />
+
+      <nav className="w-full bg-white/95 dark:bg-[#0E0C1D]/90 backdrop-blur-md fixed top-0 left-0 right-0 z-50 border-b border-slate-200/70 dark:border-slate-800/80">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
+          <div className="flex justify-between items-center h-20 gap-3">
+            {/* Unique Scalloped Editorial Brand Logo */}
+            <Link href="/" onClick={closeDropdownNow} className="flex gap-2.5 items-center shrink-0 group">
+              <div className="relative transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:rotate-12 group-hover:scale-105">
+                <ScallopedBadge className="w-11 h-11" fill="#FCD34D">
+                  <div className="relative h-6 w-6">
+                    <Image
+                      src="/logo.png"
+                      alt="WhatNow Logo"
+                      fill
+                      className="object-contain"
+                      priority
+                    />
+                  </div>
+                </ScallopedBadge>
               </div>
-              <div className="inline-block">
-                <span className="font-heading font-black text-xl xl:text-2xl text-neutral-dark tracking-tight">What</span>
-                <span className="font-heading font-black text-xl xl:text-2xl text-primary tracking-tight">Now</span>
+              <div className="flex items-baseline leading-none">
+                <span className="font-heading font-extrabold text-[1.45rem] text-[#18181B] dark:text-white tracking-[-0.03em]">
+                  What
+                </span>
+                <span className="font-script text-[1.65rem] text-[#6C4CEB] dark:text-[#DFD5FF] tracking-tight ml-0.5">
+                  Now
+                </span>
+                <span className="w-1.5 h-1.5 rounded-full bg-[#F59E0B] ml-1 mb-0.5 inline-block transition-transform duration-300 group-hover:scale-150" />
               </div>
             </Link>
 
-            {/* Desktop Navigation */}
-            <div className="hidden lg:flex items-center gap-8 text-sm font-bold text-slate-600 shrink-0">
-              
-              {/* Careers Dropdown */}
-              <div 
-                className="relative py-6 cursor-pointer"
-                onMouseEnter={() => setActiveDropdown("careers")}
-                onMouseLeave={() => setActiveDropdown(null)}
-              >
-                <div className="flex items-center gap-1 hover:text-primary transition-colors">
-                  <span>{t.careers}</span>
-                  <Icon 
-                    icon="solar:alt-arrow-down-linear" 
-                    className={`w-3.5 h-3.5 transition-transform duration-300 ${activeDropdown === "careers" ? "rotate-180 text-primary" : ""}`} 
-                  />
-                </div>
+            {/* Desktop Centered Pill Navigation */}
+            <div className="hidden lg:flex items-center gap-1.5 shrink-0">
+              <Link href="/" onClick={closeDropdownNow} className={navPillClass(pathname === "/")}>
+                {t.home}
+              </Link>
 
-                <AnimatePresence>
-                  {activeDropdown === "careers" && (
-                    <motion.div
-                      initial={{ opacity: 0, y: 10, scale: 0.98 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      exit={{ opacity: 0, y: 10, scale: 0.98 }}
-                      transition={{ duration: 0.18, ease: "easeOut" }}
-                      className="absolute left-1/2 -translate-x-1/2 top-full w-[520px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl shadow-slate-900/8 dark:shadow-black/40 overflow-hidden z-50 flex"
-                    >
-                      {/* Active Blueprints */}
-                      <div className="w-7/12 p-5 flex flex-col justify-between">
-                        <div>
-                          <span className="text-[10px] font-semibold uppercase text-slate-400 tracking-[0.12em] block mb-3">
-                            {t.activeGuidesHeader}
-                          </span>
-                          <div className="space-y-0.5">
-                            {careersItems.filter(i => i.status === "ready").map((item) => (
+              {/* Careers Dropdown */}
+              <div
+                className="relative py-3"
+                onMouseEnter={() => openDropdown("careers")}
+                onMouseLeave={scheduleCloseDropdown}
+              >
+                <button
+                  type="button"
+                  onClick={() =>
+                    activeDropdown === "careers" ? closeDropdownNow() : openDropdown("careers")
+                  }
+                  aria-expanded={activeDropdown === "careers"}
+                  className={navPillClass(pathname.startsWith("/careers"))}
+                >
+                  <span>{t.careers}</span>
+                  <Icon
+                    icon="solar:alt-arrow-down-linear"
+                    className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === "careers" ? "rotate-180 text-[#6C4CEB]" : ""}`}
+                  />
+                </button>
+
+                <div
+                  aria-hidden={activeDropdown !== "careers"}
+                  className={`absolute left-1/2 -translate-x-1/2 top-full pt-1.5 w-[540px] z-50 ${
+                    activeDropdown === "careers" ? "pointer-events-auto" : "pointer-events-none"
+                  }`}
+                >
+                  <div
+                    className={`w-full bg-white dark:bg-[#17142B] border-2 border-[#18181B] dark:border-[#DFD5FF]/60 rounded-[2rem] shadow-[0_8px_0_#18181B] dark:shadow-[0_8px_0_#6C4CEB] overflow-hidden flex ${dropdownPanelClass(
+                      activeDropdown === "careers"
+                    )}`}
+                  >
+                    <div className="w-7/12 p-6 flex flex-col justify-between">
+                      <div>
+                        <span className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase bg-[#DFD5FF] text-[#18181B] tracking-[0.1em] px-3 py-1 rounded-full mb-4">
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#6C4CEB]" />
+                          {t.activeGuidesHeader}
+                        </span>
+                        <div className="space-y-1">
+                          {careersItems
+                            .filter((i) => i.status === "ready")
+                            .map((item) => (
                               <Link
                                 key={item.href}
                                 href={item.href || "#"}
-                                className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-primary/[0.06] dark:hover:bg-primary/[0.15] transition-all duration-150 group"
+                                onClick={closeDropdownNow}
+                                className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-full text-slate-700 dark:text-slate-200 hover:text-[#18181B] dark:hover:text-white hover:bg-[#DFD5FF]/55 dark:hover:bg-[#6C4CEB]/30 hover:translate-x-1 transition-[background-color,color,transform] duration-150 group"
                               >
-                                <div className="flex items-center gap-3 group-hover:translate-x-0.5 transition-transform duration-150">
-                                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 shrink-0" />
-                                  <span className="font-medium text-[13px] leading-tight">{item.label}</span>
+                                <div className="flex items-center gap-2.5">
+                                  <span className="h-2 w-2 rounded-full bg-[#6C4CEB] dark:bg-[#FCD34D] shrink-0" />
+                                  <span className="font-bold text-[13px] leading-tight">{item.label}</span>
                                 </div>
-                                <Icon icon="ph:arrow-right" className="w-3 h-3 opacity-0 group-hover:opacity-100 text-primary -translate-x-1 group-hover:translate-x-0 transition-all duration-150 shrink-0" />
+                                <DropdownArrowIcon />
                               </Link>
                             ))}
-                          </div>
-                        </div>
-
-                        <div className="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800">
-                          <Link 
-                            href="/careers" 
-                            className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-primary hover:text-primary-hover transition-colors tracking-wide"
-                          >
-                            <span>{t.allCareers}</span>
-                            <Icon icon="ph:arrow-right" className="w-3 h-3" />
-                          </Link>
                         </div>
                       </div>
 
-                      {/* Coming Soon */}
-                      <div className="w-5/12 bg-slate-50 dark:bg-slate-800/50 border-l border-slate-100 dark:border-slate-700 p-5">
-                        <span className="text-[10px] font-semibold uppercase text-slate-400 tracking-[0.12em] block mb-3">
-                          {t.comingSoonLabel}
-                        </span>
-                        <div className="space-y-2">
-                          {careersItems.filter(i => i.status === "coming-soon").map((item, index) => (
-                            <div 
+                      <div className="mt-5 pt-4 border-t border-slate-200/80 dark:border-slate-700">
+                        <Link
+                          href="/careers"
+                          onClick={closeDropdownNow}
+                          className="group inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full border-2 border-[#18181B] dark:border-slate-400 bg-[#FAF8FF] dark:bg-[#1E1A36] text-xs font-extrabold text-[#18181B] dark:text-white hover:bg-[#FCD34D] hover:text-[#18181B] transition-colors"
+                        >
+                          <span>{t.allCareers}</span>
+                          <PillArrowCircle variant="on-light" />
+                        </Link>
+                      </div>
+                    </div>
+
+                    <div className="w-5/12 bg-[#FAF8FF] dark:bg-[#1E1A36] border-l-2 border-[#18181B]/10 dark:border-slate-700 p-6">
+                      <span className="inline-block text-[10px] font-black uppercase bg-[#FCD34D] text-[#18181B] tracking-[0.1em] px-3 py-1 rounded-full mb-4">
+                        {t.comingSoonLabel}
+                      </span>
+                      <div className="space-y-2.5">
+                        {careersItems
+                          .filter((i) => i.status === "coming-soon")
+                          .map((item, index) => (
+                            <div
                               key={index}
-                              className="px-3 py-2 rounded-lg flex items-center justify-between gap-2 bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700"
+                              className="px-3.5 py-2.5 rounded-2xl flex items-center justify-between gap-2 bg-white dark:bg-[#17142B] border border-[#18181B]/15 dark:border-slate-700"
                             >
-                              <span className="text-[12px] font-medium text-slate-400 leading-tight">{item.label}</span>
-                              <span className="text-[9px] font-semibold uppercase text-slate-400 tracking-wide shrink-0">
+                              <span className="text-[12px] font-bold text-slate-600 dark:text-slate-300 leading-tight">
+                                {item.label}
+                              </span>
+                              <span className="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-[#FCD34D] text-[#18181B] shrink-0">
                                 {language === "hi" ? "जल्द" : "Soon"}
                               </span>
                             </div>
                           ))}
-                        </div>
                       </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               {/* Exams Dropdown */}
-              <div 
-                className="relative py-6 cursor-pointer"
-                onMouseEnter={() => setActiveDropdown("exams")}
-                onMouseLeave={() => setActiveDropdown(null)}
+              <div
+                className="relative py-3"
+                onMouseEnter={() => openDropdown("exams")}
+                onMouseLeave={scheduleCloseDropdown}
               >
-                <div className="flex items-center gap-1 hover:text-primary transition-colors">
+                <button
+                  type="button"
+                  onClick={() =>
+                    activeDropdown === "exams" ? closeDropdownNow() : openDropdown("exams")
+                  }
+                  aria-expanded={activeDropdown === "exams"}
+                  className={navPillClass(pathname.startsWith("/exams"))}
+                >
                   <span>{t.exams}</span>
-                  <Icon 
-                    icon="solar:alt-arrow-down-linear" 
-                    className={`w-3.5 h-3.5 transition-transform duration-300 ${activeDropdown === "exams" ? "rotate-180 text-primary" : ""}`} 
+                  <Icon
+                    icon="solar:alt-arrow-down-linear"
+                    className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === "exams" ? "rotate-180 text-[#6C4CEB]" : ""}`}
                   />
-                </div>
+                </button>
 
-                <AnimatePresence>
-                  {activeDropdown === "exams" && (
-                    <motion.div
-                      initial={{ opacity: 0, y: 10, scale: 0.98 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      exit={{ opacity: 0, y: 10, scale: 0.98 }}
-                      transition={{ duration: 0.18, ease: "easeOut" }}
-                      className="absolute left-1/2 -translate-x-1/2 top-full w-[520px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl shadow-slate-900/8 dark:shadow-black/40 overflow-hidden z-50 flex"
-                    >
-                      {/* Active Exams */}
-                      <div className="w-6/12 p-5 flex flex-col justify-between">
-                        <div>
-                          <span className="text-[10px] font-semibold uppercase text-slate-400 tracking-[0.12em] block mb-3">
-                            {t.activeGuidesHeader}
-                          </span>
-                          <div className="space-y-0.5">
-                            {examsItems.filter(i => i.status === "ready").map((item) => (
+                <div
+                  aria-hidden={activeDropdown !== "exams"}
+                  className={`absolute left-1/2 -translate-x-1/2 top-full pt-1.5 w-[540px] z-50 ${
+                    activeDropdown === "exams" ? "pointer-events-auto" : "pointer-events-none"
+                  }`}
+                >
+                  <div
+                    className={`w-full bg-white dark:bg-[#17142B] border-2 border-[#18181B] dark:border-[#DFD5FF]/60 rounded-[2rem] shadow-[0_8px_0_#18181B] dark:shadow-[0_8px_0_#6C4CEB] overflow-hidden flex ${dropdownPanelClass(
+                      activeDropdown === "exams"
+                    )}`}
+                  >
+                    <div className="w-6/12 p-6 flex flex-col justify-between">
+                      <div>
+                        <span className="inline-flex items-center gap-1.5 text-[10px] font-black uppercase bg-[#DFD5FF] text-[#18181B] tracking-[0.1em] px-3 py-1 rounded-full mb-4">
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#6C4CEB]" />
+                          {t.activeGuidesHeader}
+                        </span>
+                        <div className="space-y-1">
+                          {examsItems
+                            .filter((i) => i.status === "ready")
+                            .map((item) => (
                               <Link
                                 key={item.href}
                                 href={item.href || "#"}
-                                className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-primary/[0.06] dark:hover:bg-primary/[0.15] transition-all duration-150 group"
+                                onClick={closeDropdownNow}
+                                className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-full text-slate-700 dark:text-slate-200 hover:text-[#18181B] dark:hover:text-white hover:bg-[#DFD5FF]/55 dark:hover:bg-[#6C4CEB]/30 hover:translate-x-1 transition-[background-color,color,transform] duration-150 group"
                               >
-                                <div className="flex items-center gap-3 group-hover:translate-x-0.5 transition-transform duration-150">
-                                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 shrink-0" />
-                                  <span className="font-medium text-[13px] leading-tight">{item.label}</span>
+                                <div className="flex items-center gap-2.5">
+                                  <span className="h-2 w-2 rounded-full bg-[#6C4CEB] dark:bg-[#FCD34D] shrink-0" />
+                                  <span className="font-bold text-[13px] leading-tight">{item.label}</span>
                                 </div>
-                                <Icon icon="ph:arrow-right" className="w-3 h-3 opacity-0 group-hover:opacity-100 text-primary -translate-x-1 group-hover:translate-x-0 transition-all duration-150 shrink-0" />
+                                <DropdownArrowIcon />
                               </Link>
                             ))}
-                          </div>
-                        </div>
-
-                        <div className="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800">
-                          <Link 
-                            href="/exams" 
-                            className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-primary hover:text-primary-hover transition-colors tracking-wide"
-                          >
-                            <span>{t.allExams}</span>
-                            <Icon icon="ph:arrow-right" className="w-3 h-3" />
-                          </Link>
                         </div>
                       </div>
 
-                      {/* Coming Soon Exams */}
-                      <div className="w-6/12 bg-slate-50 dark:bg-slate-800/50 border-l border-slate-100 dark:border-slate-700 p-5 max-h-[320px] overflow-y-auto">
-                        <span className="text-[10px] font-semibold uppercase text-slate-400 tracking-[0.12em] block mb-3">
-                          {t.comingSoonLabel}
-                        </span>
-                        <div className="space-y-1.5">
-                          {examsItems.filter(i => i.status === "coming-soon").map((item, index) => (
-                            <div 
+                      <div className="mt-5 pt-4 border-t border-slate-200/80 dark:border-slate-700">
+                        <Link
+                          href="/exams"
+                          onClick={closeDropdownNow}
+                          className="group inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full border-2 border-[#18181B] dark:border-slate-400 bg-[#FAF8FF] dark:bg-[#1E1A36] text-xs font-extrabold text-[#18181B] dark:text-white hover:bg-[#FCD34D] hover:text-[#18181B] transition-colors"
+                        >
+                          <span>{t.allExams}</span>
+                          <PillArrowCircle variant="on-light" />
+                        </Link>
+                      </div>
+                    </div>
+
+                    <div className="w-6/12 bg-[#FAF8FF] dark:bg-[#1E1A36] border-l-2 border-[#18181B]/10 dark:border-slate-700 p-6 max-h-[340px] overflow-y-auto">
+                      <span className="inline-block text-[10px] font-black uppercase bg-[#FCD34D] text-[#18181B] tracking-[0.1em] px-3 py-1 rounded-full mb-4">
+                        {t.comingSoonLabel}
+                      </span>
+                      <div className="space-y-2">
+                        {examsItems
+                          .filter((i) => i.status === "coming-soon")
+                          .map((item, index) => (
+                            <div
                               key={index}
-                              className="px-3 py-2 rounded-lg flex items-center justify-between gap-2 bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700"
+                              className="px-3.5 py-2.5 rounded-2xl flex items-center justify-between gap-2 bg-white dark:bg-[#17142B] border border-[#18181B]/15 dark:border-slate-700"
                             >
-                              <span className="text-[12px] font-medium text-slate-400 truncate">{item.label}</span>
-                              <span className="text-[9px] font-semibold uppercase text-slate-400 tracking-wide shrink-0">
+                              <span className="text-[12px] font-bold text-slate-600 dark:text-slate-300 truncate">
+                                {item.label}
+                              </span>
+                              <span className="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-[#FCD34D] text-[#18181B] shrink-0">
                                 {language === "hi" ? "जल्द" : "Soon"}
                               </span>
                             </div>
                           ))}
-                        </div>
                       </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               {/* Reads Dropdown */}
-              <div 
-                className="relative py-6 cursor-pointer"
-                onMouseEnter={() => setActiveDropdown("reads")}
-                onMouseLeave={() => setActiveDropdown(null)}
+              <div
+                className="relative py-3"
+                onMouseEnter={() => openDropdown("reads")}
+                onMouseLeave={scheduleCloseDropdown}
               >
-                <div className="flex items-center gap-1 hover:text-primary transition-colors">
+                <button
+                  type="button"
+                  onClick={() =>
+                    activeDropdown === "reads" ? closeDropdownNow() : openDropdown("reads")
+                  }
+                  aria-expanded={activeDropdown === "reads"}
+                  className={navPillClass(pathname.startsWith("/reads") || pathname.startsWith("/voices"))}
+                >
                   <span>{t.reads}</span>
-                  <Icon 
-                    icon="solar:alt-arrow-down-linear" 
-                    className={`w-3.5 h-3.5 transition-transform duration-300 ${activeDropdown === "reads" ? "rotate-180 text-primary" : ""}`} 
+                  <Icon
+                    icon="solar:alt-arrow-down-linear"
+                    className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === "reads" ? "rotate-180 text-[#6C4CEB]" : ""}`}
                   />
-                </div>
+                </button>
 
-                <AnimatePresence>
-                  {activeDropdown === "reads" && (
-                    <motion.div
-                      initial={{ opacity: 0, y: 10, scale: 0.98 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      exit={{ opacity: 0, y: 10, scale: 0.98 }}
-                      transition={{ duration: 0.18, ease: "easeOut" }}
-                      className="absolute left-1/2 -translate-x-1/2 top-full w-[340px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl shadow-slate-900/8 dark:shadow-black/40 p-5 z-50 flex flex-col"
-                    >
-                      <span className="text-[10px] font-semibold uppercase text-slate-400 tracking-[0.12em] block mb-3">
-                        {t.activeGuidesHeader}
-                      </span>
-                      <div className="space-y-0.5 mb-5">
-                        {readsItems.map((item) => (
-                          <Link
-                            key={item.href}
-                            href={item.href || "#"}
-                            className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-primary/[0.06] dark:hover:bg-primary/[0.15] transition-all duration-150 group"
-                          >
-                            <div className="flex items-center gap-3 group-hover:translate-x-0.5 transition-transform duration-150">
-                              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 shrink-0" />
-                              <span className="font-medium text-[13px] leading-tight">{item.label}</span>
-                            </div>
-                            <Icon icon="ph:arrow-right" className="w-3 h-3 opacity-0 group-hover:opacity-100 text-primary -translate-x-1 group-hover:translate-x-0 transition-all duration-150 shrink-0" />
-                          </Link>
-                        ))}
-                      </div>
-
-                      <div className="pt-4 border-t border-slate-100 dark:border-slate-800">
-                        <Link 
-                          href="/reads" 
-                          className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-primary hover:text-primary-hover transition-colors tracking-wide"
+                <div
+                  aria-hidden={activeDropdown !== "reads"}
+                  className={`absolute left-1/2 -translate-x-1/2 top-full pt-1.5 w-[350px] z-50 ${
+                    activeDropdown === "reads" ? "pointer-events-auto" : "pointer-events-none"
+                  }`}
+                >
+                  <div
+                    className={`w-full bg-white dark:bg-[#17142B] border-2 border-[#18181B] dark:border-[#DFD5FF]/60 rounded-[2rem] shadow-[0_8px_0_#18181B] dark:shadow-[0_8px_0_#6C4CEB] p-6 flex flex-col ${dropdownPanelClass(
+                      activeDropdown === "reads"
+                    )}`}
+                  >
+                    <span className="inline-flex items-center gap-1.5 self-start text-[10px] font-black uppercase bg-[#DFD5FF] text-[#18181B] tracking-[0.1em] px-3 py-1 rounded-full mb-4">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#6C4CEB]" />
+                      {t.activeGuidesHeader}
+                    </span>
+                    <div className="space-y-1 mb-5">
+                      {readsItems.map((item) => (
+                        <Link
+                          key={item.href}
+                          href={item.href || "#"}
+                          onClick={closeDropdownNow}
+                          className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-full text-slate-700 dark:text-slate-200 hover:text-[#18181B] dark:hover:text-white hover:bg-[#DFD5FF]/55 dark:hover:bg-[#6C4CEB]/30 hover:translate-x-1 transition-[background-color,color,transform] duration-150 group"
                         >
-                          <span>{t.allReads}</span>
-                          <Icon icon="ph:arrow-right" className="w-3 h-3" />
+                          <div className="flex items-center gap-2.5">
+                            <span className="h-2 w-2 rounded-full bg-[#6C4CEB] dark:bg-[#FCD34D] shrink-0" />
+                            <span className="font-bold text-[13px] leading-tight">{item.label}</span>
+                          </div>
+                          <DropdownArrowIcon />
                         </Link>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                      ))}
+                    </div>
+
+                    <div className="pt-4 border-t border-slate-200/80 dark:border-slate-700">
+                      <Link
+                        href="/reads"
+                        onClick={closeDropdownNow}
+                        className="group inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full border-2 border-[#18181B] dark:border-slate-400 bg-[#FAF8FF] dark:bg-[#1E1A36] text-xs font-extrabold text-[#18181B] dark:text-white hover:bg-[#FCD34D] hover:text-[#18181B] transition-colors"
+                      >
+                        <span>{t.allReads}</span>
+                        <PillArrowCircle variant="on-light" />
+                      </Link>
+                    </div>
+                  </div>
+                </div>
               </div>
 
-              {/* Simple Link - About */}
-              <Link 
-                href="/about" 
-                className="hover:text-primary transition-colors py-6"
-              >
+              <Link href="/about" onClick={closeDropdownNow} className={navPillClass(pathname === "/about")}>
                 {t.about}
               </Link>
             </div>
 
-            {/* Desktop Actions (Search, Language and Theme) */}
-            <div className="hidden lg:flex items-center shrink-0 gap-1.5">
-              {/* Notice Board Button */}
+            {/* Desktop Actions (No Vibe Theme Selector) */}
+            <div className="hidden lg:flex items-center shrink-0 gap-2">
               <button
-                onClick={() => window.dispatchEvent(new CustomEvent("open-notice-board"))}
-                className="relative h-9 w-9 flex items-center justify-center rounded-xl text-slate-600 dark:text-slate-300 hover:text-primary hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                onClick={() => {
+                  closeDropdownNow();
+                  window.dispatchEvent(new CustomEvent("open-notice-board"));
+                }}
+                className="relative h-9 w-9 flex items-center justify-center rounded-full text-slate-600 dark:text-slate-300 hover:text-[#6C4CEB] hover:bg-[#DFD5FF]/40 dark:hover:bg-white/10 transition-colors cursor-pointer"
                 title={language === "hi" ? "सूचना पट्ट (लाइव)" : "Notice Board (Live)"}
               >
-                <Icon icon="solar:bell-bing-bold-duotone" className="w-5.5 h-5.5" />
+                <Icon icon="solar:bell-bing-bold-duotone" className="w-5 h-5" />
                 <span className="absolute top-1.5 right-1.5 flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F59E0B] opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-[#F59E0B]"></span>
                 </span>
               </button>
 
               <button
-                onClick={() => window.dispatchEvent(new CustomEvent("open-search"))}
-                className="h-9 flex items-center gap-1.5 px-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:text-primary hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                onClick={() => {
+                  closeDropdownNow();
+                  window.dispatchEvent(new CustomEvent("open-search"));
+                }}
+                className="h-9 flex items-center gap-1.5 px-3 rounded-full text-slate-600 dark:text-slate-300 hover:text-[#6C4CEB] hover:bg-[#DFD5FF]/40 dark:hover:bg-white/10 transition-colors cursor-pointer"
                 title={t.searchTitle}
               >
                 <span className="sr-only">{t.searchMobile}</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                <kbd className="hidden xl:inline-block text-[10px] font-bold text-slate-400 border border-slate-200 dark:border-slate-700 rounded px-1.5 py-0.5 bg-slate-50 dark:bg-slate-800 font-sans">
+                <Icon icon="solar:magnifer-linear" className="w-4.5 h-4.5" />
+                <kbd className="hidden xl:inline-block text-[10px] font-bold text-slate-500 dark:text-slate-400 border border-slate-200 dark:border-slate-700 rounded-full px-2 py-0.5 bg-slate-50 dark:bg-slate-800 font-sans">
                   ⌘K
                 </kbd>
               </button>
 
-              {/* Language Toggle, Desktop */}
+              {/* Language Toggle */}
               <button
                 onClick={() => setLanguage(language === "en" ? "hi" : "en")}
-                className="flex items-center h-9 rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden text-[11px] font-black tracking-tight shadow-sm hover:border-primary/40 transition-all duration-200 cursor-pointer"
+                className="flex items-center h-9 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 overflow-hidden text-[11px] font-extrabold tracking-tight hover:border-[#18181B] dark:hover:border-[#DFD5FF] transition-all duration-200 cursor-pointer"
                 title={language === "en" ? "Switch to Hindi" : "Switch to English"}
               >
-                <span className={`flex items-center h-full px-2.5 transition-all duration-200 ${
-                  language === "en" ? "bg-primary text-white" : "text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800"
-                }`}>EN</span>
-                <span className={`flex items-center h-full px-2.5 transition-all duration-200 ${
-                  language === "hi" ? "bg-primary text-white" : "text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800"
-                }`}>हि</span>
+                <span
+                  className={`flex items-center h-full px-2.5 transition-all duration-200 ${
+                    language === "en" ? "bg-[#6C4CEB] text-white" : "text-slate-500 dark:text-slate-400"
+                  }`}
+                >
+                  EN
+                </span>
+                <span
+                  className={`flex items-center h-full px-2.5 transition-all duration-200 ${
+                    language === "hi" ? "bg-[#6C4CEB] text-white" : "text-slate-500 dark:text-slate-400"
+                  }`}
+                >
+                  हि
+                </span>
               </button>
 
-              {/* Dark Mode Toggle, Desktop (sliding switch) */}
+              {/* Dark Mode Toggle */}
               <button
                 onClick={toggleTheme}
                 role="switch"
                 aria-checked={theme === "dark"}
                 aria-label="Toggle dark mode"
-                title={theme === "dark"
-                  ? (language === "hi" ? "लाइट मोड" : "Light mode")
-                  : (language === "hi" ? "डार्क मोड" : "Dark mode")}
-                className="relative h-9 w-[62px] rounded-full border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800/80 shadow-inner hover:border-primary/40 transition-colors duration-300 cursor-pointer"
+                title={
+                  theme === "dark"
+                    ? language === "hi"
+                      ? "लाइट मोड"
+                      : "Light mode"
+                    : language === "hi"
+                    ? "डार्क मोड"
+                    : "Dark mode"
+                }
+                className="relative h-9 w-[58px] rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#F6F3FF] dark:bg-[#17142B] hover:border-[#18181B] dark:hover:border-[#DFD5FF] transition-colors duration-300 cursor-pointer"
               >
-                <Icon icon="solar:sun-bold-duotone" aria-hidden="true" className="absolute left-[9px] top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-amber-500/70" />
-                <Icon icon="solar:moon-bold-duotone" aria-hidden="true" className="absolute right-[9px] top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-indigo-300/70" />
+                <Icon
+                  icon="solar:sun-bold-duotone"
+                  aria-hidden="true"
+                  className="absolute left-[8px] top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-amber-500/70"
+                />
+                <Icon
+                  icon="solar:moon-bold-duotone"
+                  aria-hidden="true"
+                  className="absolute right-[8px] top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-[#DFD5FF]/70"
+                />
                 <span
-                  className={`absolute top-1 left-1 h-7 w-7 rounded-full bg-white dark:bg-slate-900 shadow-md flex items-center justify-center transition-transform duration-300 ease-out motion-reduce:transition-none ${
-                    theme === "dark" ? "translate-x-[26px]" : "translate-x-0"
+                  className={`absolute top-0.5 left-0.5 h-7 w-7 rounded-full bg-white dark:bg-[#6C4CEB] shadow-sm flex items-center justify-center transition-transform duration-300 ease-out motion-reduce:transition-none ${
+                    theme === "dark" ? "translate-x-[22px]" : "translate-x-0"
                   }`}
                 >
                   <Icon
                     icon={theme === "dark" ? "solar:moon-bold-duotone" : "solar:sun-bold-duotone"}
-                    className={`w-4 h-4 ${theme === "dark" ? "text-indigo-300" : "text-amber-500"}`}
+                    className={`w-3.5 h-3.5 ${theme === "dark" ? "text-white" : "text-amber-500"}`}
                   />
                 </span>
               </button>
 
-              {/* Vibe Theme Switcher */}
-              <div className="relative" ref={themeDropdownRef}>
-                <button
-                  onClick={() => setIsThemeOpen(!isThemeOpen)}
-                  className="h-9 w-9 flex items-center justify-center rounded-xl text-slate-600 dark:text-slate-300 hover:text-primary hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-                  title={t.themeLabel}
-                >
-                  <Icon icon="solar:palette-bold-duotone" className="w-5.5 h-5.5" />
-                </button>
-
-                <AnimatePresence>
-                  {isThemeOpen && (
-                    <motion.div
-                      initial={{ opacity: 0, y: 10, scale: 0.95 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      exit={{ opacity: 0, y: 10, scale: 0.95 }}
-                      transition={{ duration: 0.15 }}
-                      className="absolute right-0 top-full mt-2 w-56 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl dark:shadow-black/40 p-4 z-50 flex flex-col gap-2.5"
-                    >
-                      <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider px-1">
-                        {t.themeLabel}
-                      </span>
-                      <div className="flex flex-col gap-1">
-                        {THEMES.map((theme) => (
-                          <button
-                            key={theme.id}
-                            onClick={() => {
-                              applyTheme(theme.id);
-                              setIsThemeOpen(false);
-                            }}
-                            className={`flex items-center justify-between px-2.5 py-2 rounded-xl text-left text-xs font-bold transition-all cursor-pointer ${
-                              activeTheme === theme.id
-                                ? "bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white"
-                                : "text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
-                            }`}
-                          >
-                            <div className="flex items-center gap-2.5">
-                              <span className={`w-3.5 h-3.5 rounded-full ${theme.color} shadow-sm border border-black/5`} />
-                              <span>{language === "hi" ? theme.nameHi : theme.nameEn}</span>
-                            </div>
-                            {activeTheme === theme.id && (
-                              <Icon icon="ph:check-bold" className="w-3.5 h-3.5 text-slate-800" />
-                            )}
-                          </button>
-                        ))}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
+              {/* Tactile Pill Contact CTA */}
+              <Link
+                href="/contact"
+                onClick={closeDropdownNow}
+                className="group ml-1 inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full border-2 border-[#18181B] dark:border-slate-400 bg-white dark:bg-[#17142B] text-xs font-extrabold text-[#18181B] dark:text-white shadow-[0_3px_0_#18181B] dark:shadow-[0_3px_0_#6C4CEB] hover:-translate-y-0.5 hover:bg-[#DFD5FF] dark:hover:bg-[#6C4CEB]/30 hover:shadow-[0_5px_0_#18181B] active:translate-y-0.5 active:shadow-[0_1px_0_#18181B] transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)]"
+              >
+                <span>{t.contactUs}</span>
+                <PillArrowCircle variant="on-light" />
+              </Link>
             </div>
 
             {/* Mobile menu trigger */}
             <div className="flex lg:hidden items-center gap-1.5">
-              {/* Notice Board mobile button */}
               <button
                 onClick={() => window.dispatchEvent(new CustomEvent("open-notice-board"))}
-                className="relative text-gray-600 hover:text-gray-900 p-2 cursor-pointer rounded-xl hover:bg-slate-50 transition-colors"
+                className="relative text-slate-600 dark:text-slate-300 hover:text-[#6C4CEB] p-2 cursor-pointer rounded-full hover:bg-[#DFD5FF]/30 transition-colors"
                 title="Notice Board"
               >
                 <Icon icon="solar:bell-bing-bold-duotone" className="w-5.5 h-5.5" />
                 <span className="absolute top-1.5 right-1.5 flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F59E0B] opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-[#F59E0B]"></span>
                 </span>
               </button>
 
-              <button 
+              <button
                 onClick={() => window.dispatchEvent(new CustomEvent("open-search"))}
-                className="text-gray-600 hover:text-gray-900 p-2 cursor-pointer rounded-xl hover:bg-slate-50 transition-colors"
+                className="text-slate-600 dark:text-slate-300 hover:text-[#6C4CEB] p-2 cursor-pointer rounded-full hover:bg-[#DFD5FF]/30 transition-colors"
                 title={t.searchMobile}
               >
                 <span className="sr-only">{t.searchMobile}</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
+                <Icon icon="solar:magnifer-linear" className="w-5 h-5" />
               </button>
-              <button 
+
+              <button
                 onClick={() => setIsOpen(true)}
-                className="text-gray-600 hover:text-gray-900 p-2 cursor-pointer rounded-xl hover:bg-slate-50 transition-colors"
+                className="text-[#18181B] dark:text-white p-2 cursor-pointer rounded-full border-2 border-[#18181B]/20 dark:border-slate-700 hover:border-[#6C4CEB] transition-colors"
               >
                 <span className="sr-only">Open main menu</span>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
                 </svg>
               </button>
             </div>
-
           </div>
         </div>
       </nav>
 
-      {/* Modern Mobile Sidebar Drawer */}
+      {/* Mobile Sidebar Drawer */}
       <AnimatePresence>
         {isOpen && (
           <>
-            {/* Backdrop overlay */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setIsOpen(false)}
-              className="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm lg:hidden"
+              className="fixed inset-0 z-50 bg-[#18181B]/45 backdrop-blur-md lg:hidden"
             />
 
-            {/* Sidebar drawer content */}
             <motion.div
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 26, stiffness: 220 }}
-              className="fixed top-0 right-0 bottom-0 z-50 w-full max-w-[20rem] bg-white dark:bg-slate-900 shadow-2xl p-6 lg:hidden flex flex-col justify-between overflow-y-auto"
+              className="fixed top-0 right-0 bottom-0 z-50 w-full max-w-[20rem] bg-white dark:bg-[#0E0C1D] border-l-2 border-[#18181B] dark:border-[#DFD5FF]/40 shadow-2xl p-6 lg:hidden flex flex-col justify-between overflow-y-auto"
             >
               <div>
-                {/* Drawer Header */}
-                <div className="flex items-center justify-between mb-8">
+                <div className="flex items-center justify-between mb-7">
                   <Link href="/" onClick={() => setIsOpen(false)} className="flex gap-2 items-center">
-                    <div className="relative h-9 w-9">
-                      <Image
-                        src="/logo.png"
-                        alt="WhatNow Logo"
-                        fill
-                        className="object-contain"
-                        priority
-                      />
-                    </div>
-                    <div>
-                      <span className="font-heading font-black text-xl text-neutral-dark tracking-tight">What</span>
-                      <span className="font-heading font-black text-xl text-primary tracking-tight">Now</span>
+                    <ScallopedBadge className="w-9 h-9" fill="#FCD34D">
+                      <div className="relative h-5 w-5">
+                        <Image src="/logo.png" alt="WhatNow Logo" fill className="object-contain" priority />
+                      </div>
+                    </ScallopedBadge>
+                    <div className="flex items-baseline leading-none">
+                      <span className="font-heading font-extrabold text-xl text-[#18181B] dark:text-white tracking-tight">What</span>
+                      <span className="font-script text-2xl text-[#6C4CEB] dark:text-[#DFD5FF]">Now</span>
                     </div>
                   </Link>
-                  <button 
+                  <button
                     onClick={() => setIsOpen(false)}
-                    className="p-2 text-slate-400 hover:text-neutral-dark hover:bg-slate-100 rounded-xl transition-colors cursor-pointer"
+                    className="p-2 text-slate-400 hover:text-[#18181B] dark:hover:text-white rounded-full transition-colors cursor-pointer"
                   >
                     <Icon icon="solar:close-circle-bold" className="w-6 h-6" />
                   </button>
                 </div>
 
-                {/* Search trigger inside mobile menu */}
                 <button
                   onClick={() => {
                     setIsOpen(false);
                     window.dispatchEvent(new CustomEvent("open-search"));
                   }}
-                  className="w-full flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-400 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 hover:border-slate-300 transition-all text-sm font-semibold mb-6 text-left cursor-pointer"
+                  className="w-full flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#FAF8FF] dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-700 text-slate-500 dark:text-slate-300 text-sm font-semibold mb-6 text-left cursor-pointer"
                 >
-                  <Icon icon="solar:magnifer-linear" className="w-5 h-5 text-slate-400" />
+                  <Icon icon="solar:magnifer-linear" className="w-5 h-5 text-[#6C4CEB]" />
                   <span>{t.searchMobile}...</span>
                 </button>
 
-                {/* Mobile Menu Accordions */}
-                <div className="space-y-4">
-                  
+                <div className="space-y-3">
                   {/* Careers Accordion */}
-                  <div className="border border-slate-100 dark:border-slate-800 rounded-2xl overflow-hidden">
+                  <div className="border-2 border-[#18181B]/15 dark:border-slate-800 rounded-2xl overflow-hidden">
                     <button
-                      onClick={() => toggleMobileAccordion('careers')}
-                      className="w-full flex items-center justify-between px-4 py-3.5 bg-slate-50/50 dark:bg-slate-800/50 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-extrabold cursor-pointer"
+                      onClick={() => toggleMobileAccordion("careers")}
+                      className="w-full flex items-center justify-between px-4 py-3.5 bg-[#FAF8FF] dark:bg-[#17142B] text-[#18181B] dark:text-slate-200 text-sm font-extrabold cursor-pointer"
                     >
                       <div className="flex items-center gap-2">
-                        <Icon icon="solar:compass-bold-duotone" className="w-4.5 h-4.5 text-slate-500" />
+                        <Icon icon="solar:compass-bold-duotone" className="w-4.5 h-4.5 text-[#6C4CEB]" />
                         <span>{t.careers}</span>
                       </div>
-                      <Icon 
-                        icon="solar:alt-arrow-down-linear" 
-                        className={`w-4 h-4 transition-transform duration-300 ${mobileAccordions.careers ? "rotate-180" : ""}`} 
+                      <Icon
+                        icon="solar:alt-arrow-down-linear"
+                        className={`w-4 h-4 transition-transform duration-300 ${mobileAccordions.careers ? "rotate-180" : ""}`}
                       />
                     </button>
 
@@ -735,38 +749,28 @@ export default function Navbar() {
                           initial={{ height: 0 }}
                           animate={{ height: "auto" }}
                           exit={{ height: 0 }}
-                          className="overflow-hidden bg-white dark:bg-slate-900 border-t border-slate-50 dark:border-slate-800"
+                          className="overflow-hidden bg-white dark:bg-[#0E0C1D] border-t border-slate-100 dark:border-slate-800"
                         >
                           <div className="p-3 space-y-1">
                             <Link
                               href="/careers"
                               onClick={() => setIsOpen(false)}
-                              className="block px-3 py-2 text-xs font-black text-primary hover:bg-slate-50 rounded-xl"
+                              className="block px-3 py-2 text-xs font-extrabold text-[#6C4CEB] hover:bg-[#FAF8FF] rounded-xl"
                             >
                               {t.allCareers} →
                             </Link>
-                            
-                            {careersItems.filter(i => i.status === "ready").map((item) => (
-                              <Link
-                                key={item.href}
-                                href={item.href || "#"}
-                                onClick={() => setIsOpen(false)}
-                                className="block px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl"
-                              >
-                                {item.label}
-                              </Link>
-                            ))}
-
-                            <div className="pt-2 border-t border-slate-100 dark:border-slate-800 mt-2">
-                              <span className="px-3 text-[9px] font-black uppercase text-slate-400 tracking-wider block mb-1">
-                                {t.comingSoonLabel}
-                              </span>
-                              {careersItems.filter(i => i.status === "coming-soon").map((item, idx) => (
-                                <div key={idx} className="px-3 py-1.5 text-xs text-slate-400 font-semibold italic">
+                            {careersItems
+                              .filter((i) => i.status === "ready")
+                              .map((item) => (
+                                <Link
+                                  key={item.href}
+                                  href={item.href || "#"}
+                                  onClick={() => setIsOpen(false)}
+                                  className="block px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-[#FAF8FF] dark:hover:bg-white/5 rounded-xl"
+                                >
                                   {item.label}
-                                </div>
+                                </Link>
                               ))}
-                            </div>
                           </div>
                         </motion.div>
                       )}
@@ -774,18 +778,18 @@ export default function Navbar() {
                   </div>
 
                   {/* Exams Accordion */}
-                  <div className="border border-slate-100 dark:border-slate-800 rounded-2xl overflow-hidden">
+                  <div className="border-2 border-[#18181B]/15 dark:border-slate-800 rounded-2xl overflow-hidden">
                     <button
-                      onClick={() => toggleMobileAccordion('exams')}
-                      className="w-full flex items-center justify-between px-4 py-3.5 bg-slate-50/50 dark:bg-slate-800/50 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-extrabold cursor-pointer"
+                      onClick={() => toggleMobileAccordion("exams")}
+                      className="w-full flex items-center justify-between px-4 py-3.5 bg-[#FAF8FF] dark:bg-[#17142B] text-[#18181B] dark:text-slate-200 text-sm font-extrabold cursor-pointer"
                     >
                       <div className="flex items-center gap-2">
-                        <Icon icon="solar:document-bold-duotone" className="w-4.5 h-4.5 text-slate-500" />
+                        <Icon icon="solar:document-bold-duotone" className="w-4.5 h-4.5 text-[#6C4CEB]" />
                         <span>{t.exams}</span>
                       </div>
-                      <Icon 
-                        icon="solar:alt-arrow-down-linear" 
-                        className={`w-4 h-4 transition-transform duration-300 ${mobileAccordions.exams ? "rotate-180" : ""}`} 
+                      <Icon
+                        icon="solar:alt-arrow-down-linear"
+                        className={`w-4 h-4 transition-transform duration-300 ${mobileAccordions.exams ? "rotate-180" : ""}`}
                       />
                     </button>
 
@@ -795,40 +799,28 @@ export default function Navbar() {
                           initial={{ height: 0 }}
                           animate={{ height: "auto" }}
                           exit={{ height: 0 }}
-                          className="overflow-hidden bg-white dark:bg-slate-900 border-t border-slate-50 dark:border-slate-800"
+                          className="overflow-hidden bg-white dark:bg-[#0E0C1D] border-t border-slate-100 dark:border-slate-800"
                         >
                           <div className="p-3 space-y-1">
                             <Link
                               href="/exams"
                               onClick={() => setIsOpen(false)}
-                              className="block px-3 py-2 text-xs font-black text-primary hover:bg-slate-50 rounded-xl"
+                              className="block px-3 py-2 text-xs font-extrabold text-[#6C4CEB] hover:bg-[#FAF8FF] rounded-xl"
                             >
                               {t.allExams} →
                             </Link>
-                            
-                            {examsItems.filter(i => i.status === "ready").map((item) => (
-                              <Link
-                                key={item.href}
-                                href={item.href || "#"}
-                                onClick={() => setIsOpen(false)}
-                                className="block px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl"
-                              >
-                                {item.label}
-                              </Link>
-                            ))}
-
-                            <div className="pt-2 border-t border-slate-100 dark:border-slate-800 mt-2">
-                              <span className="px-3 text-[9px] font-black uppercase text-slate-400 tracking-wider block mb-1">
-                                {t.comingSoonLabel}
-                              </span>
-                              <div className="max-h-[150px] overflow-y-auto">
-                                {examsItems.filter(i => i.status === "coming-soon").map((item, idx) => (
-                                  <div key={idx} className="px-3 py-1 text-xs text-slate-400 font-semibold italic">
-                                    {item.label}
-                                  </div>
-                                ))}
-                              </div>
-                            </div>
+                            {examsItems
+                              .filter((i) => i.status === "ready")
+                              .map((item) => (
+                                <Link
+                                  key={item.href}
+                                  href={item.href || "#"}
+                                  onClick={() => setIsOpen(false)}
+                                  className="block px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-[#FAF8FF] dark:hover:bg-white/5 rounded-xl"
+                                >
+                                  {item.label}
+                                </Link>
+                              ))}
                           </div>
                         </motion.div>
                       )}
@@ -836,18 +828,18 @@ export default function Navbar() {
                   </div>
 
                   {/* Reads Accordion */}
-                  <div className="border border-slate-100 dark:border-slate-800 rounded-2xl overflow-hidden">
+                  <div className="border-2 border-[#18181B]/15 dark:border-slate-800 rounded-2xl overflow-hidden">
                     <button
-                      onClick={() => toggleMobileAccordion('reads')}
-                      className="w-full flex items-center justify-between px-4 py-3.5 bg-slate-50/50 dark:bg-slate-800/50 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-extrabold cursor-pointer"
+                      onClick={() => toggleMobileAccordion("reads")}
+                      className="w-full flex items-center justify-between px-4 py-3.5 bg-[#FAF8FF] dark:bg-[#17142B] text-[#18181B] dark:text-slate-200 text-sm font-extrabold cursor-pointer"
                     >
                       <div className="flex items-center gap-2">
-                        <Icon icon="solar:notes-bold-duotone" className="w-4.5 h-4.5 text-slate-500" />
+                        <Icon icon="solar:notes-bold-duotone" className="w-4.5 h-4.5 text-[#6C4CEB]" />
                         <span>{t.reads}</span>
                       </div>
-                      <Icon 
-                        icon="solar:alt-arrow-down-linear" 
-                        className={`w-4 h-4 transition-transform duration-300 ${mobileAccordions.reads ? "rotate-180" : ""}`} 
+                      <Icon
+                        icon="solar:alt-arrow-down-linear"
+                        className={`w-4 h-4 transition-transform duration-300 ${mobileAccordions.reads ? "rotate-180" : ""}`}
                       />
                     </button>
 
@@ -857,23 +849,22 @@ export default function Navbar() {
                           initial={{ height: 0 }}
                           animate={{ height: "auto" }}
                           exit={{ height: 0 }}
-                          className="overflow-hidden bg-white dark:bg-slate-900 border-t border-slate-50 dark:border-slate-800"
+                          className="overflow-hidden bg-white dark:bg-[#0E0C1D] border-t border-slate-100 dark:border-slate-800"
                         >
                           <div className="p-3 space-y-1">
                             <Link
                               href="/reads"
                               onClick={() => setIsOpen(false)}
-                              className="block px-3 py-2 text-xs font-black text-primary hover:bg-slate-50 rounded-xl"
+                              className="block px-3 py-2 text-xs font-extrabold text-[#6C4CEB] hover:bg-[#FAF8FF] rounded-xl"
                             >
                               {t.allReads} →
                             </Link>
-
-                            {readsItems.filter(i => i.status === "ready").map((item) => (
+                            {readsItems.map((item) => (
                               <Link
                                 key={item.href}
                                 href={item.href || "#"}
                                 onClick={() => setIsOpen(false)}
-                                className="block px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl"
+                                className="block px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-[#FAF8FF] dark:hover:bg-white/5 rounded-xl"
                               >
                                 {item.label}
                               </Link>
@@ -884,38 +875,46 @@ export default function Navbar() {
                     </AnimatePresence>
                   </div>
 
-                  {/* Direct Link - About */}
                   <Link
                     href="/about"
                     onClick={() => setIsOpen(false)}
-                    className="flex items-center gap-2 px-4 py-3.5 border border-slate-100 dark:border-slate-800 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-extrabold"
+                    className="flex items-center gap-2 px-4 py-3.5 border-2 border-[#18181B]/15 dark:border-slate-800 rounded-2xl hover:bg-[#FAF8FF] dark:hover:bg-white/5 text-[#18181B] dark:text-slate-200 text-sm font-extrabold"
                   >
-                    <Icon icon="solar:info-circle-bold-duotone" className="w-4.5 h-4.5 text-slate-500" />
+                    <Icon icon="solar:info-circle-bold-duotone" className="w-4.5 h-4.5 text-[#6C4CEB]" />
                     <span>{t.about}</span>
                   </Link>
 
+                  <Link
+                    href="/contact"
+                    onClick={() => setIsOpen(false)}
+                    className="group flex items-center justify-between pl-5 pr-2 py-2.5 rounded-full bg-[#6C4CEB] text-white border-2 border-[#18181B] shadow-[0_3px_0_#18181B] text-sm font-extrabold"
+                  >
+                    <span>{t.contactUs}</span>
+                    <PillArrowCircle variant="on-purple" />
+                  </Link>
+
                   {/* Language Toggle, Mobile */}
-                  <div className="border-t border-slate-100 dark:border-slate-800 pt-5 mt-4">
-                    <span className="px-2 text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-3">
+                  <div className="border-t border-slate-100 dark:border-slate-800 pt-4 mt-4">
+                    <span className="px-2 text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-2.5">
                       {language === "en" ? "Language" : "भाषा"}
                     </span>
-                    <div className="flex gap-3 px-2">
+                    <div className="flex gap-2.5 px-1">
                       <button
                         onClick={() => setLanguage("en")}
-                        className={`flex-1 py-2.5 rounded-xl text-sm font-black transition-all cursor-pointer border ${
+                        className={`flex-1 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer border-2 ${
                           language === "en"
-                            ? "bg-primary text-white border-primary"
-                            : "bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700"
+                            ? "bg-[#6C4CEB] text-white border-[#18181B]"
+                            : "bg-white dark:bg-[#17142B] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                         }`}
                       >
                         English
                       </button>
                       <button
                         onClick={() => setLanguage("hi")}
-                        className={`flex-1 py-2.5 rounded-xl text-sm font-black transition-all cursor-pointer border ${
+                        className={`flex-1 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer border-2 ${
                           language === "hi"
-                            ? "bg-primary text-white border-primary"
-                            : "bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700"
+                            ? "bg-[#6C4CEB] text-white border-[#18181B]"
+                            : "bg-white dark:bg-[#17142B] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                         }`}
                       >
                         हिंदी
@@ -924,61 +923,35 @@ export default function Navbar() {
                   </div>
 
                   {/* Dark Mode Toggle, Mobile */}
-                  <div className="border-t border-slate-100 dark:border-slate-800 dark:border-slate-800 pt-5 mt-4">
-                    <span className="px-2 text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-3">
+                  <div className="border-t border-slate-100 dark:border-slate-800 pt-4">
+                    <span className="px-2 text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-2.5">
                       {language === "en" ? "Appearance" : "दिखावट"}
                     </span>
-                    <div className="flex gap-3 px-2">
+                    <div className="flex gap-2.5 px-1">
                       <button
                         onClick={() => theme === "dark" && toggleTheme()}
-                        className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-sm font-black transition-all cursor-pointer border ${
+                        className={`flex-1 flex items-center justify-center gap-1.5 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer border-2 ${
                           theme === "light"
-                            ? "bg-primary text-white border-primary"
-                            : "bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700"
+                            ? "bg-[#6C4CEB] text-white border-[#18181B]"
+                            : "bg-white dark:bg-[#17142B] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                         }`}
                       >
-                        <Icon icon="solar:sun-bold-duotone" className="w-4.5 h-4.5" />
+                        <Icon icon="solar:sun-bold-duotone" className="w-4 h-4" />
                         {language === "en" ? "Light" : "लाइट"}
                       </button>
                       <button
                         onClick={() => theme === "light" && toggleTheme()}
-                        className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-sm font-black transition-all cursor-pointer border ${
+                        className={`flex-1 flex items-center justify-center gap-1.5 py-2 rounded-full text-xs font-extrabold transition-all cursor-pointer border-2 ${
                           theme === "dark"
-                            ? "bg-primary text-white border-primary"
-                            : "bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700"
+                            ? "bg-[#6C4CEB] text-white border-[#18181B]"
+                            : "bg-white dark:bg-[#17142B] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                         }`}
                       >
-                        <Icon icon="solar:moon-bold-duotone" className="w-4.5 h-4.5" />
+                        <Icon icon="solar:moon-bold-duotone" className="w-4 h-4" />
                         {language === "en" ? "Dark" : "डार्क"}
                       </button>
                     </div>
                   </div>
-
-                  {/* Mobile Vibe Theme Switcher */}
-                  <div className="border-t border-slate-100 dark:border-slate-800 dark:border-slate-800 pt-5 mt-4">
-                    <span className="px-2 text-[10px] font-black uppercase text-slate-400 tracking-wider block mb-3">
-                      {t.themeLabel}
-                    </span>
-                    <div className="flex gap-3 px-2">
-                      {THEMES.map((theme) => (
-                        <button
-                          key={theme.id}
-                          onClick={() => applyTheme(theme.id)}
-                          className={`w-10 h-10 rounded-full border-2 transition-all flex items-center justify-center cursor-pointer shadow-sm ${theme.color} ${
-                            activeTheme === theme.id
-                              ? "border-slate-800 scale-110 ring-2 ring-slate-800/10"
-                              : "border-transparent hover:scale-105"
-                          }`}
-                          title={language === "hi" ? theme.nameHi : theme.nameEn}
-                        >
-                          {activeTheme === theme.id && (
-                            <Icon icon="ph:check-bold" className="w-5 h-5 text-white" />
-                          )}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
                 </div>
               </div>
             </motion.div>

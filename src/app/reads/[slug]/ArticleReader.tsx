@@ -219,45 +219,41 @@ export default function ArticleReader({ slug }: { slug: string }) {
   }
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       {/* ─── ARTICLE HEADER ─── */}
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          <svg className="absolute inset-0 w-full h-full opacity-[0.1] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="article-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6366f1" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#article-grid)" />
-          </svg>
+          <div className="absolute -top-10 -right-10 w-72 h-72 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+          <div className="absolute -bottom-10 -left-10 w-60 h-60 bg-[#FCD34D]/30 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
         </div>
 
         <div className="max-w-4xl mx-auto w-full px-6 relative z-10">
-          <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-400 dark:text-slate-400 mb-8">
-            <Link href="/reads" className="hover:text-indigo-600 transition-colors">Reads</Link>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
+            <Link href="/reads" className="hover:text-[#6C4CEB] transition-colors">Reads</Link>
             <span>›</span>
-            <span className="text-indigo-600">{article.tag}</span>
+            <span className="text-[#6C4CEB] dark:text-[#DFD5FF]">{article.tag}</span>
           </div>
 
-          <span className="inline-block px-3.5 py-1.5 bg-indigo-50 dark:bg-indigo-950/30 border border-indigo-100 dark:border-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs font-black uppercase tracking-widest rounded-full mb-6 shadow-sm">
-            {article.tag}
-          </span>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-black leading-[1.15] tracking-tight mb-8 text-neutral-dark">
+          <div className="mb-4">
+            <span className="inline-block px-4 py-1.5 bg-[#DFD5FF] dark:bg-[#6C4CEB]/30 text-[#18181B] dark:text-white text-xs font-extrabold uppercase tracking-wider rounded-full">
+              {article.tag}
+            </span>
+          </div>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-[1.15] tracking-tight mb-8 text-[#18181B] dark:text-white">
             {article.title}
           </h1>
 
-          <div className="flex flex-wrap items-center gap-6 text-sm font-semibold text-slate-400 dark:text-slate-400 border-t border-slate-100 dark:border-slate-800 pt-6">
+          <div className="flex flex-wrap items-center gap-6 text-sm font-semibold text-slate-500 dark:text-slate-400 border-t border-slate-100 dark:border-slate-800 pt-6">
             <div className="flex items-center gap-2">
-              <Icon icon="solar:user-bold" className="w-4 h-4 text-slate-400" />
+              <Icon icon="solar:user-bold" className="w-4 h-4 text-[#6C4CEB]" />
               <span>By {article.author}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Icon icon="solar:calendar-bold" className="w-4 h-4 text-slate-400" />
+              <Icon icon="solar:calendar-bold" className="w-4 h-4 text-[#6C4CEB]" />
               <span>Published {article.date}</span>
             </div>
             <div className="flex items-center gap-2">
-              <Icon icon="solar:clock-circle-bold" className="w-4 h-4 text-slate-400" />
+              <Icon icon="solar:clock-circle-bold" className="w-4 h-4 text-[#6C4CEB]" />
               <span>{article.readTime}</span>
             </div>
           </div>
@@ -266,10 +262,10 @@ export default function ArticleReader({ slug }: { slug: string }) {
 
       {/* ─── ARTICLE CONTENT ─── */}
       <section className="max-w-4xl mx-auto w-full px-6 py-12 md:py-16">
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 md:p-12 shadow-sm relative">
+        <div className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-[2.25rem] p-8 md:p-12 shadow-sm relative">
 
           {/* Introduction */}
-          <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed font-semibold mb-10 border-b border-slate-100 dark:border-slate-800 pb-8">
+          <p className="text-lg md:text-xl text-slate-700 dark:text-slate-200 leading-relaxed font-semibold mb-10 border-b border-slate-100 dark:border-slate-800 pb-8">
             {article.introduction}
           </p>
 
@@ -277,16 +273,16 @@ export default function ArticleReader({ slug }: { slug: string }) {
           <div className="space-y-12">
             {article.sections.map((section, index) => (
               <div key={index} className="space-y-4">
-                <h2 className="text-2xl font-black text-neutral-dark tracking-tight">
+                <h2 className="text-2xl font-extrabold text-[#18181B] dark:text-white tracking-tight">
                   {section.title}
                 </h2>
                 
-                <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed font-medium">
+                <p className="text-slate-600 dark:text-slate-300 text-base md:text-lg leading-relaxed font-medium">
                   {section.content}
                 </p>
 
                 {section.quote && (
-                  <blockquote className="border-l-4 border-indigo-500 bg-indigo-50/50 dark:bg-indigo-950/30 rounded-r-xl p-6 my-6 italic text-slate-700 dark:text-slate-300 font-bold">
+                  <blockquote className="border-l-4 border-[#6C4CEB] bg-[#DFD5FF]/35 dark:bg-[#6C4CEB]/15 rounded-r-2xl p-6 my-6 italic text-[#18181B] dark:text-slate-200 font-bold">
                     &ldquo;{section.quote}&rdquo;
                   </blockquote>
                 )}
@@ -294,7 +290,7 @@ export default function ArticleReader({ slug }: { slug: string }) {
                 {section.bullets && (
                   <ul className="space-y-3 pl-5 list-disc my-6">
                     {section.bullets.map((bullet, bIndex) => (
-                      <li key={bIndex} className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed font-semibold">
+                      <li key={bIndex} className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-semibold">
                         {bullet}
                       </li>
                     ))}
@@ -306,7 +302,7 @@ export default function ArticleReader({ slug }: { slug: string }) {
 
           {/* Back to reads link */}
           <div className="mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 flex justify-between items-center">
-            <Link href="/reads" className="inline-flex items-center gap-2 text-indigo-600 hover:text-indigo-700 font-black text-xs uppercase tracking-wider transition-colors">
+            <Link href="/reads" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#6C4CEB] hover:bg-[#5737D6] text-white font-extrabold text-xs uppercase tracking-wider transition-colors">
               <Icon icon="solar:arrow-left-bold" className="w-4 h-4" />
               Back to all reads
             </Link>

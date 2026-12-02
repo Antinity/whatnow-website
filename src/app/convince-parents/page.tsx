@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import { Icon } from "@iconify/react";
@@ -262,26 +262,15 @@ export default function ConvinceParentsPage() {
       : objectionsData.filter((obj) => obj.field === selectedField);
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          <svg
-            className="absolute inset-0 w-full h-full opacity-[0.12] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <defs>
-              <pattern id="parents-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6366f1" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#parents-grid)" />
-          </svg>
-          <div className="absolute -top-[10%] -right-[5%] w-[400px] h-[400px] bg-indigo-500/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[300px] h-[300px] bg-purple-500/5 rounded-full blur-[60px]" />
-        </div>
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
 
         <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 relative z-10 text-center md:text-left">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/30 text-indigo-700 dark:text-indigo-300 text-xs font-black uppercase tracking-wider mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#DFD5FF] text-[#18181B] border-2 border-[#18181B]/15 text-xs font-black uppercase tracking-wider mb-6">
             <Icon icon="solar:users-group-two-rounded-bold" className="w-4 h-4" />
             {t.pageBadge}
           </div>
@@ -295,7 +284,7 @@ export default function ConvinceParentsPage() {
       </section>
 
       <section className="max-w-5xl mx-auto w-full px-6 lg:px-12 py-12 md:py-16">
-        <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 md:p-12 shadow-sm relative overflow-hidden mb-12">
+        <div className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-8 md:p-12 shadow-sm relative overflow-hidden mb-12">
           <h2 className="text-2xl md:text-3xl font-black text-neutral-dark mb-8 tracking-tight">
             {t.blueprintTitle}
           </h2>
@@ -349,7 +338,7 @@ export default function ConvinceParentsPage() {
                 className={`flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm transition-all shadow-sm ${
                   selectedField === tab.id
                     ? "bg-indigo-600 text-white"
-                    : "bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:bg-slate-50"
+                    : "bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-50"
                 }`}
               >
                 <Icon icon={tab.icon} className="w-4 h-4" />
@@ -363,7 +352,7 @@ export default function ConvinceParentsPage() {
           {filteredObjections.map((obj) => (
             <div
               key={obj.id}
-              className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-10 shadow-sm relative overflow-hidden transition-all hover:border-slate-300"
+              className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-6 md:p-10 shadow-sm relative overflow-hidden transition-all hover:border-slate-300"
             >
               <div className="flex flex-wrap items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-100 dark:border-slate-800">
                 <span className="text-xs font-black uppercase tracking-widest text-indigo-600">
@@ -405,7 +394,7 @@ export default function ConvinceParentsPage() {
                 </h4>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   {obj.stats.map((stat, index) => (
-                    <div key={index} className="border border-slate-200/60 dark:border-slate-700 rounded-xl p-4 bg-white dark:bg-slate-800/50 shadow-sm flex flex-col justify-center">
+                    <div key={index} className="border border-slate-200/60 dark:border-slate-700 rounded-xl p-4 bg-white dark:bg-[#17142B] shadow-sm flex flex-col justify-center">
                       <span className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">{stat.label}</span>
                       <span className="text-lg font-black text-indigo-600">{stat.value}</span>
                     </div>

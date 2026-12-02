@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import Link from "next/link";
@@ -806,47 +806,18 @@ const PageHeader = ({
   title: string;
   breadcrumbs: React.ReactNode;
 }) => (
-  <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+  <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
     {/* SVG Hero Background */}
     <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-      {/* Subtle grid pattern */}
-      <svg className="absolute inset-0 w-full h-full opacity-[0.15] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <pattern id="uceed-what-it-is-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#5563ED" strokeWidth="1" />
-          </pattern>
-        </defs>
-        <rect width="100%" height="100%" fill="url(#uceed-what-it-is-grid)" />
-      </svg>
-
-      {/* Layered glowing blobs */}
-      <div className="absolute -top-[10%] -right-[5%] w-[400px] h-[400px] bg-[#5563ED]/5 rounded-full blur-[80px]" />
-      <div className="absolute -bottom-[20%] -left-[5%] w-[300px] h-[300px] bg-[#ff5a1f]/5 rounded-full blur-[60px]" />
-
-      {/* Smooth vector paths */}
-      <svg className="absolute right-0 bottom-0 w-full h-full min-w-[1200px]" viewBox="0 0 1440 320" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <defs>
-          <linearGradient id="uceed-wii-wave-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#5563ED" stopOpacity="0.04" />
-            <stop offset="100%" stopColor="#5563ED" stopOpacity="0" />
-          </linearGradient>
-          <linearGradient id="uceed-wii-wave-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#ff5a1f" stopOpacity="0.02" />
-            <stop offset="100%" stopColor="#ff5a1f" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-        <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80 L1440,320 L0,320 Z" fill="url(#uceed-wii-wave-grad-1)" />
-        <path d="M0,240 C480,120 960,320 1440,160 L1440,320 L0,320 Z" fill="url(#uceed-wii-wave-grad-2)" />
-        <path d="M0,160 C320,280 640,60 960,180 C1280,300 1376,140 1440,80" stroke="#5563ED" strokeWidth="1.5" strokeOpacity="0.1" />
-        <path d="M0,240 C480,120 960,320 1440,160" stroke="#ff5a1f" strokeWidth="1.5" strokeOpacity="0.05" strokeDasharray="6 6" />
-      </svg>
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
     </div>
 
     <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 relative z-10">
-      <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-500 dark:text-slate-400 mb-8">
+      <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
         {breadcrumbs}
       </div>
-      <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-black leading-[1.1] tracking-tight mb-6 text-neutral-dark">
+      <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.75rem] font-extrabold leading-[1.08] tracking-[-0.03em] mb-6 text-[#18181B] dark:text-white">
         {title}
       </h1>
     </div>
@@ -862,12 +833,12 @@ const Section = ({
   title: string;
   children: React.ReactNode;
 }) => (
-  <section className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-8 md:p-12 mb-12 shadow-sm relative overflow-hidden">
+  <section className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-8 md:p-12 mb-10 shadow-sm relative overflow-hidden">
     <div className="absolute top-0 right-0 p-8 text-[6rem] font-black text-slate-50 dark:text-slate-800 leading-none select-none z-0">
       {number}
     </div>
     <div className="relative z-10">
-      <div className="text-primary font-black text-sm uppercase tracking-widest mb-4">
+      <div className="inline-block bg-[#DFD5FF] text-[#18181B] font-black text-xs uppercase tracking-widest px-3.5 py-1 rounded-full mb-4">
         Section {number}
       </div>
       <h2 className="text-3xl md:text-4xl font-black mb-8 text-neutral-dark tracking-tight">
@@ -886,7 +857,7 @@ const InfoBox = ({
   type?: "info" | "warning";
 }) => (
   <div
-    className={`p-6 md:p-8 my-8 rounded-2xl border-l-4 ${type === "info" ? "bg-indigo-50 dark:bg-indigo-950/30 border-primary" : "bg-orange-50 dark:bg-orange-950/30 border-accent"}`}
+    className={`p-6 md:p-8 my-8 rounded-2xl border-l-4 ${type === "info" ? "bg-[#DFD5FF]/40 dark:bg-[#6C4CEB]/20 border-2 border-[#18181B]/15 dark:border-[#DFD5FF]/30 border-l-4 border-l-[#6C4CEB]" : "bg-[#FCD34D]/25 dark:bg-[#FCD34D]/10 border-2 border-[#18181B]/15 dark:border-[#FCD34D]/30 border-l-4 border-l-[#F59E0B]"}`}
   >
     {children}
   </div>
@@ -908,7 +879,7 @@ const BentoCard = ({
   primary?: boolean;
 }) => (
   <div
-    className={`border rounded-2xl p-8 relative overflow-hidden ${primary ? "bg-primary text-white border-primary" : "bg-slate-50 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 text-neutral-dark"}`}
+    className={`border-2 rounded-[2rem] p-8 relative overflow-hidden ${primary ? "bg-[#6C4CEB] text-white border-[#18181B] shadow-[0_6px_0_#18181B]" : "bg-[#FAF8FF] dark:bg-[#1E1A36] border-[#18181B]/15 dark:border-slate-700 text-[#18181B] dark:text-white"}`}
   >
     <div
       className={`text-sm font-bold uppercase tracking-wider mb-8 ${primary ? "text-indigo-200" : "text-slate-500 dark:text-slate-400"}`}
@@ -950,7 +921,7 @@ export default function UceedWhatItIsPage() {
   ];
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       <PageHeader
         title={t.pageTitle}
         breadcrumbs={
@@ -1008,7 +979,7 @@ export default function UceedWhatItIsPage() {
           </p>
 
           <div className="space-y-6 mt-8">
-            <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 p-6 rounded-2xl flex gap-6 items-start">
+            <div className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 p-6 rounded-2xl flex gap-6 items-start">
               <div className="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary font-black shrink-0">
                 1
               </div>
@@ -1022,7 +993,7 @@ export default function UceedWhatItIsPage() {
               </div>
             </div>
 
-            <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 p-6 rounded-2xl flex gap-6 items-start">
+            <div className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 p-6 rounded-2xl flex gap-6 items-start">
               <div className="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary font-black shrink-0">
                 2
               </div>
@@ -1036,7 +1007,7 @@ export default function UceedWhatItIsPage() {
               </div>
             </div>
 
-            <div className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 p-6 rounded-2xl flex gap-6 items-start">
+            <div className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 p-6 rounded-2xl flex gap-6 items-start">
               <div className="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-primary font-black shrink-0">
                 3
               </div>
@@ -1087,14 +1058,14 @@ export default function UceedWhatItIsPage() {
         </Section>
 
         <Section number="04" title={t.s04Title}>
-          <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl my-8">
-            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-slate-800/50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl my-8">
+            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-[#17142B]">
               <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s04ColType}</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s04ColCorrect}</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s04ColPartial}</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s04ColIncorrect}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s04ColType}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s04ColCorrect}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s04ColPartial}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s04ColIncorrect}</th>
                 </tr>
               </thead>
               <tbody>
@@ -1127,12 +1098,12 @@ export default function UceedWhatItIsPage() {
           </p>
 
           <h3 className="text-xl font-black text-neutral-dark mt-8 mb-4">{t.s05PartAHeading}</h3>
-          <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl my-4">
-            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-slate-800/50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl my-4">
+            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-[#17142B]">
               <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s05PartACol1}</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s05PartACol2}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s05PartACol1}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s05PartACol2}</th>
                 </tr>
               </thead>
               <tbody>
@@ -1147,12 +1118,12 @@ export default function UceedWhatItIsPage() {
           </div>
 
           <h3 className="text-xl font-black text-neutral-dark mt-10 mb-4">{t.s05PartBHeading}</h3>
-          <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl my-4">
-            <table className="w-full text-left border-collapse min-w-[500px] bg-white dark:bg-slate-800/50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl my-4">
+            <table className="w-full text-left border-collapse min-w-[500px] bg-white dark:bg-[#17142B]">
               <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s05PartBCol1}</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s05PartBCol2}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s05PartBCol1}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s05PartBCol2}</th>
                 </tr>
               </thead>
               <tbody>
@@ -1193,13 +1164,13 @@ export default function UceedWhatItIsPage() {
           <p className="text-slate-600 dark:text-slate-400 font-medium leading-relaxed mb-4">
             {t.s06Wall2Text}
           </p>
-          <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl my-4">
-            <table className="w-full text-left border-collapse min-w-[500px] bg-white dark:bg-slate-800/50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl my-4">
+            <table className="w-full text-left border-collapse min-w-[500px] bg-white dark:bg-[#17142B]">
               <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s06TableCol1}</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s06TableCol2}</th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{t.s06TableCol3}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s06TableCol1}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s06TableCol2}</th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{t.s06TableCol3}</th>
                 </tr>
               </thead>
               <tbody>
@@ -1220,9 +1191,9 @@ export default function UceedWhatItIsPage() {
           </InfoBox>
 
           <h3 className="text-xl font-black text-neutral-dark mt-8 mb-4">{t.s06GuideHeading}</h3>
-          <div className="border border-slate-200 dark:border-slate-700 rounded-2xl overflow-hidden my-4">
+          <div className="border border-slate-200/80 dark:border-slate-800 rounded-2xl overflow-hidden my-4">
             {t.s06ScoreGuide.map(({ range, outcome }, i, arr) => (
-              <div key={range} className={`flex items-center gap-6 p-5 ${i < arr.length - 1 ? "border-b border-slate-100 dark:border-slate-800" : ""} ${scoreGuideDark[i] ? "bg-slate-50 dark:bg-slate-800/40" : "bg-white dark:bg-slate-800/50"}`}>
+              <div key={range} className={`flex items-center gap-6 p-5 ${i < arr.length - 1 ? "border-b border-slate-100 dark:border-slate-800" : ""} ${scoreGuideDark[i] ? "bg-slate-50 dark:bg-slate-800/40" : "bg-white dark:bg-[#17142B]"}`}>
                 <div className="text-2xl font-black text-neutral-dark min-w-[110px] shrink-0">{range}</div>
                 <div className="text-slate-600 dark:text-slate-400 font-medium">{outcome}</div>
               </div>
@@ -1235,7 +1206,7 @@ export default function UceedWhatItIsPage() {
             {t.institutes.map(({ name, seats, dept, paras, note }, idx) => {
               const { noteRed, accent } = instituteFlags[idx];
               return (
-                <div key={name} className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 md:p-8">
+                <div key={name} className="bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6 md:p-8">
                   <div className="flex justify-between items-start mb-3 gap-4">
                     <h3 className="text-xl font-black text-neutral-dark">{name}</h3>
                     <span className={`text-white text-xs font-black uppercase tracking-wider px-3 py-1 rounded-lg shrink-0 ${accent ? "bg-accent" : "bg-primary"}`}>{seats}</span>
@@ -1255,12 +1226,12 @@ export default function UceedWhatItIsPage() {
           <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
             {t.s08Intro}
           </p>
-          <div className="overflow-x-auto border border-slate-200 dark:border-slate-700 rounded-xl my-4">
-            <table className="w-full text-left border-collapse min-w-[700px] bg-white dark:bg-slate-800/50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl my-4">
+            <table className="w-full text-left border-collapse min-w-[700px] bg-white dark:bg-[#17142B]">
               <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
                   {[t.s08HeaderInstitute, "Open", "EWS", "OBC-NCL", "SC", "ST", "PwD*", t.s08HeaderTotal].map((h) => (
-                    <th key={h} className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-slate-700">{h}</th>
+                    <th key={h} className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">{h}</th>
                   ))}
                 </tr>
               </thead>
@@ -1294,7 +1265,7 @@ export default function UceedWhatItIsPage() {
             {t.s09Dates.map(({ date, event, detail }, i) => (
               <div key={i} className="flex gap-6 pb-6 last:pb-0">
                 <div className="min-w-[140px] text-sm font-black text-primary pt-1 shrink-0">{date}</div>
-                <div className="border-l-2 border-slate-200 dark:border-slate-700 pl-6 pb-2">
+                <div className="border-l-2 border-slate-200/80 dark:border-slate-800 pl-6 pb-2">
                   <p className="font-black text-neutral-dark text-base">{event}</p>
                   {detail && <p className="text-slate-500 dark:text-slate-400 font-medium text-sm mt-1">{detail}</p>}
                 </div>

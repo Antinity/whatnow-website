@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import { createPortal } from "react-dom";
@@ -230,23 +230,25 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
           animate={{ scale: 1, opacity: 1, y: 0 }}
           exit={{ scale: 0.95, opacity: 0, y: 15 }}
           transition={{ duration: 0.3, type: "spring", stiffness: 300, damping: 28 }}
-          className="bg-white dark:bg-[#0E111E] border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-8 max-w-lg w-full shadow-2xl relative overflow-hidden z-10"
+          className="bg-white dark:bg-[#17142B] border-2 border-[#18181B] dark:border-[#DFD5FF]/60 rounded-[2rem] p-6 sm:p-8 max-w-lg w-full shadow-[0_8px_0_#18181B] dark:shadow-[0_8px_0_#6C4CEB] relative overflow-hidden z-10"
         >
           {/* Close button */}
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 p-1.5 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors cursor-pointer"
+            className="absolute top-4 right-4 p-1.5 rounded-full hover:bg-[#F6F3FF] dark:hover:bg-white/10 text-slate-400 hover:text-[#18181B] dark:hover:text-white transition-colors cursor-pointer"
           >
             <Icon icon="solar:close-circle-bold" className="w-6 h-6" />
           </button>
 
           {/* Header */}
           <div className="mb-6">
-            <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 tracking-tight flex items-center gap-2">
-              <Icon icon="solar:magic-stick-bold-duotone" className="text-[#5563ED]" />
+            <h2 className="text-xl sm:text-2xl font-extrabold text-[#18181B] dark:text-white tracking-tight flex items-center gap-2">
+              <span className="w-9 h-9 rounded-full bg-[#FCD34D] flex items-center justify-center shrink-0">
+                <Icon icon="solar:magic-stick-bold-duotone" className="w-5 h-5 text-[#18181B]" />
+              </span>
               {t.title}
             </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400 font-medium mt-1">
+            <p className="text-xs text-slate-500 dark:text-slate-300 font-medium mt-1.5">
               {t.subtitle}
             </p>
           </div>
@@ -262,7 +264,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                 className="space-y-4"
               >
                 <div>
-                  <h3 className="text-sm font-black text-[#5563ED] uppercase tracking-wider">{t.step1Title}</h3>
+                  <h3 className="text-sm font-black text-[#6C4CEB] uppercase tracking-wider">{t.step1Title}</h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold mt-0.5">{t.step1Desc}</p>
                 </div>
                 <div className="flex flex-col gap-2.5">
@@ -272,7 +274,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                       onClick={() => setStream(opt)}
                       className={`w-full p-4 rounded-2xl border text-left font-bold text-sm transition-all flex items-center justify-between ${
                         stream === opt
-                          ? "border-[#5563ED] bg-[#5563ED]/10 text-[#5563ED]"
+                          ? "border-[#6C4CEB] bg-[#6C4CEB]/10 text-[#6C4CEB]"
                           : "border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/30 text-slate-700 dark:text-slate-300 hover:border-slate-300"
                       }`}
                     >
@@ -293,7 +295,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                 className="space-y-4"
               >
                 <div>
-                  <h3 className="text-sm font-black text-[#5563ED] uppercase tracking-wider">{t.step2Title}</h3>
+                  <h3 className="text-sm font-black text-[#6C4CEB] uppercase tracking-wider">{t.step2Title}</h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold mt-0.5">{t.step2Desc}</p>
                 </div>
                 <div className="flex flex-col gap-2.5">
@@ -303,7 +305,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                       onClick={() => setStrength(opt)}
                       className={`w-full p-3.5 rounded-2xl border text-left font-bold text-sm transition-all flex items-center justify-between ${
                         strength === opt
-                          ? "border-[#5563ED] bg-[#5563ED]/10 text-[#5563ED]"
+                          ? "border-[#6C4CEB] bg-[#6C4CEB]/10 text-[#6C4CEB]"
                           : "border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/30 text-slate-700 dark:text-slate-300 hover:border-slate-300"
                       }`}
                     >
@@ -324,7 +326,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                 className="space-y-4"
               >
                 <div>
-                  <h3 className="text-sm font-black text-[#5563ED] uppercase tracking-wider">{t.step3Title}</h3>
+                  <h3 className="text-sm font-black text-[#6C4CEB] uppercase tracking-wider">{t.step3Title}</h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold mt-0.5">{t.step3Desc}</p>
                 </div>
                 <div className="flex flex-col gap-2.5">
@@ -334,7 +336,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                       onClick={() => setPreference(opt)}
                       className={`w-full p-4 rounded-2xl border text-left font-bold text-sm transition-all flex items-center justify-between ${
                         preference === opt
-                          ? "border-[#5563ED] bg-[#5563ED]/10 text-[#5563ED]"
+                          ? "border-[#6C4CEB] bg-[#6C4CEB]/10 text-[#6C4CEB]"
                           : "border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/30 text-slate-700 dark:text-slate-300 hover:border-slate-300"
                       }`}
                     >
@@ -355,7 +357,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                 className="space-y-4 max-h-[360px] overflow-y-auto pr-1"
               >
                 <div className="border-b border-slate-100 dark:border-slate-800 pb-2">
-                  <h3 className="text-sm font-black text-[#5563ED] uppercase tracking-wider">{t.results}</h3>
+                  <h3 className="text-sm font-black text-[#6C4CEB] uppercase tracking-wider">{t.results}</h3>
                 </div>
                 <div className="flex flex-col gap-3">
                   {matches.map((item) => (
@@ -383,7 +385,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                       </div>
 
                       <Link href={item.href} onClick={onClose}>
-                        <button className="px-3.5 py-1.5 rounded-lg bg-[#5563ED] hover:bg-indigo-600 text-white font-extrabold text-[10px] uppercase tracking-wider flex items-center gap-1 transition-colors cursor-pointer w-fit">
+                        <button className="px-3.5 py-1.5 rounded-lg bg-[#6C4CEB] hover:bg-indigo-600 text-white font-extrabold text-[10px] uppercase tracking-wider flex items-center gap-1 transition-colors cursor-pointer w-fit">
                           <span>{t.exploreBtn}</span>
                           <Icon icon="lucide:arrow-right" className="w-3 h-3" />
                         </button>
@@ -407,7 +409,7 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
             ) : step === 4 ? (
               <button
                 onClick={handleReset}
-                className="px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#5563ED] hover:underline cursor-pointer"
+                className="px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#6C4CEB] hover:underline cursor-pointer"
               >
                 {t.retake}
               </button>
@@ -423,15 +425,15 @@ export default function CareerWizard({ isOpen, onClose }: CareerWizardProps) {
                   (step === 3 && !preference)
                 }
                 onClick={() => setStep((s) => s + 1)}
-                className="px-5 py-2.5 rounded-xl bg-[#5563ED] disabled:opacity-50 disabled:cursor-not-allowed hover:bg-indigo-600 text-white font-black text-xs uppercase tracking-widest transition-all cursor-pointer flex items-center gap-1"
+                className="px-6 py-2.5 rounded-full bg-[#6C4CEB] disabled:opacity-50 disabled:cursor-not-allowed hover:bg-[#5737D6] text-white border-2 border-[#18181B] shadow-[0_3px_0_#18181B] hover:-translate-y-0.5 hover:shadow-[0_5px_0_#18181B] active:translate-y-0.5 active:shadow-[0_1px_0_#18181B] font-extrabold text-xs uppercase tracking-wider transition-all cursor-pointer flex items-center gap-2"
               >
                 <span>{t.next}</span>
-                <Icon icon="lucide:arrow-right" className="w-3.5 h-3.5" />
+                <Icon icon="lucide:arrow-up-right" className="w-3.5 h-3.5" />
               </button>
             ) : (
               <button
                 onClick={onClose}
-                className="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-black text-xs uppercase tracking-widest hover:bg-slate-200 transition-colors cursor-pointer"
+                className="px-6 py-2.5 rounded-full bg-[#FCD34D] text-[#18181B] border-2 border-[#18181B] shadow-[0_3px_0_#18181B] hover:-translate-y-0.5 font-extrabold text-xs uppercase tracking-wider transition-all cursor-pointer"
               >
                 Close
               </button>

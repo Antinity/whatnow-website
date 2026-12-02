@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import Link from "next/link";
@@ -112,11 +112,11 @@ export default function TermsPage() {
   const en = translations.en;
 
   return (
-    <main className="flex-grow bg-white dark:bg-[#0E111E]">
+    <main className="flex-grow bg-white dark:bg-[#0E0C1D]">
       {/* Hero */}
-      <section className="border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-[#0B111C] pt-16 pb-12 px-6">
+      <section className="border-b border-slate-100 dark:border-slate-800 bg-[#FAF8FF] dark:bg-[#131026] pt-20 pb-14 px-6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-xs font-extrabold tracking-[0.2em] uppercase text-[#5563ED] mb-3">
+          <p className="text-xs font-extrabold tracking-[0.2em] uppercase text-[#6C4CEB] mb-3">
             {t.pageLabel}
           </p>
           <h1 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-slate-100 tracking-tight mb-4">
@@ -146,7 +146,7 @@ export default function TermsPage() {
                   <li key={item.id}>
                     <a
                       href={`#${item.id}`}
-                      className="text-sm text-slate-500 dark:text-slate-400 hover:text-[#5563ED] font-semibold transition-colors"
+                      className="text-sm text-slate-500 dark:text-slate-400 hover:text-[#6C4CEB] font-semibold transition-colors"
                     >
                       {item.label}
                     </a>
@@ -159,7 +159,7 @@ export default function TermsPage() {
           {/* Content */}
           <article className="flex-1 min-w-0">
             {/* Intro */}
-            <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed font-medium mb-10 p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/40">
+            <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed font-medium mb-10 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40">
               {en.intro}
             </p>
 
@@ -278,12 +278,12 @@ export default function TermsPage() {
               <h2 className="text-xl font-black text-slate-900 dark:text-slate-100 mb-4 pb-2 border-b border-slate-100 dark:border-slate-800">
                 {en.sections.contact.heading}
               </h2>
-              <div className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/40 px-6 py-5">
+              <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40 px-6 py-5">
                 <p className="text-sm text-slate-700 dark:text-slate-300 font-semibold leading-relaxed">
                   Email:{" "}
                   <a
                     href="mailto:indiawhatnow@gmail.com"
-                    className="text-[#5563ED] underline underline-offset-2 hover:text-indigo-700"
+                    className="text-[#6C4CEB] underline underline-offset-2 hover:text-indigo-700"
                   >
                     indiawhatnow@gmail.com
                   </a>
@@ -295,13 +295,13 @@ export default function TermsPage() {
             <div className="mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 flex gap-4 flex-wrap">
               <Link
                 href="/privacy"
-                className="text-sm font-black text-[#5563ED] hover:underline"
+                className="text-sm font-black text-[#6C4CEB] hover:underline"
               >
                 ← Privacy Policy
               </Link>
               <Link
                 href="/editorial-guidelines"
-                className="text-sm font-black text-[#5563ED] hover:underline"
+                className="text-sm font-black text-[#6C4CEB] hover:underline"
               >
                 Editorial Guidelines →
               </Link>

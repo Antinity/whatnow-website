@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -143,7 +143,7 @@ function renderAnswer(text: string) {
       {before}
       <a
         href={`mailto:${EMAIL}`}
-        className="text-[#5563ED] font-bold hover:underline underline-offset-2"
+        className="text-[#6C4CEB] font-bold hover:underline underline-offset-2"
       >
         {EMAIL}
       </a>
@@ -185,7 +185,7 @@ export default function FaqPage() {
   });
 
   return (
-    <main className="flex-grow bg-white dark:bg-[#0E111E] relative overflow-hidden">
+    <main className="flex-grow bg-white dark:bg-[#0E0C1D] relative overflow-hidden">
       {/* Decorative Glow Blob */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full bg-indigo-500/5 dark:bg-indigo-500/10 blur-[120px]" />
@@ -197,9 +197,9 @@ export default function FaqPage() {
       />
 
       {/* Hero */}
-      <section className="relative border-b border-slate-200/60 dark:border-slate-800 bg-slate-50 dark:bg-[#0B111C] pt-20 pb-16 px-6">
+      <section className="relative border-b border-slate-200/60 dark:border-slate-800 bg-[#FAF8FF] dark:bg-[#131026] pt-20 pb-16 px-6">
         <div className="max-w-3xl mx-auto">
-          <p className="text-xs font-extrabold tracking-[0.2em] uppercase text-[#5563ED] mb-3">
+          <p className="text-xs font-extrabold tracking-[0.2em] uppercase text-[#6C4CEB] mb-3">
             {t.pageLabel}
           </p>
           <h1 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-slate-100 tracking-tight leading-none mb-4">
@@ -213,7 +213,7 @@ export default function FaqPage() {
       <div className="max-w-3xl mx-auto px-6 py-12 md:py-16">
         {/* Search Bar */}
         <div className="relative mb-10">
-          <div className="flex items-center gap-3 bg-slate-500/5 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800 rounded-2xl px-5 py-3.5 text-slate-600 dark:text-slate-400 text-sm font-medium transition-all focus-within:border-[#5563ED] focus-within:bg-white shadow-sm">
+          <div className="flex items-center gap-3 bg-slate-500/5 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800 rounded-2xl px-5 py-3.5 text-slate-600 dark:text-slate-400 text-sm font-medium transition-all focus-within:border-[#6C4CEB] focus-within:bg-white shadow-sm">
             <Icon icon="solar:magnifer-linear" className="w-5 h-5 text-slate-400 shrink-0" />
             <input
               type="text"
@@ -252,13 +252,13 @@ export default function FaqPage() {
                     onClick={() => toggleFaq(i)}
                     className="w-full flex items-start justify-between gap-4 cursor-pointer py-5 text-left focus:outline-none"
                   >
-                    <span className="text-base md:text-lg font-black text-slate-900 dark:text-slate-100 leading-snug group-hover:text-[#5563ED] transition-colors">
+                    <span className="text-base md:text-lg font-black text-slate-900 dark:text-slate-100 leading-snug group-hover:text-[#6C4CEB] transition-colors">
                       {item.q}
                     </span>
                     <motion.div
                       animate={{ rotate: isOpen ? 180 : 0 }}
                       transition={{ duration: 0.2 }}
-                      className="mt-1 h-5 w-5 shrink-0 text-[#5563ED] flex items-center justify-center"
+                      className="mt-1 h-5 w-5 shrink-0 text-[#6C4CEB] flex items-center justify-center"
                     >
                       <Icon icon="solar:alt-arrow-down-bold-duotone" className="w-5 h-5" />
                     </motion.div>
@@ -324,25 +324,25 @@ export default function FaqPage() {
         </div>
 
         {/* Still stuck contact card */}
-        <div className="mt-12 rounded-3xl border border-slate-200/60 dark:border-slate-800 bg-slate-50/50 dark:bg-[#0B111C] p-6 sm:p-8 relative overflow-hidden">
-          <div className="absolute top-0 right-0 -mt-6 -mr-6 w-32 h-32 rounded-full bg-indigo-500/5 blur-2xl pointer-events-none" />
+        <div className="mt-12 rounded-[2rem] border-2 border-[#DFD5FF] dark:border-[#6C4CEB]/40 bg-[#FAF8FF] dark:bg-[#17142B] p-6 sm:p-8 relative overflow-hidden">
+          <div className="absolute top-0 right-0 -mt-6 -mr-6 w-32 h-32 rounded-full bg-[#FCD34D]/25 blur-2xl pointer-events-none" />
           
-          <h2 className="text-xl font-black text-slate-900 dark:text-slate-100 mb-2">
+          <h2 className="text-xl font-extrabold text-[#18181B] dark:text-white mb-2">
             {t.stillStuck}
           </h2>
-          <p className="text-sm text-slate-600 dark:text-slate-400 font-semibold mb-6">
+          <p className="text-sm text-slate-600 dark:text-slate-300 font-medium mb-6">
             {t.stillStuckBody}
           </p>
           <div className="flex gap-4 flex-wrap items-center">
             <Link
               href="/contact"
-              className="inline-flex items-center rounded-full bg-[#5563ED] px-6 py-3 text-xs font-black text-white hover:bg-indigo-600 transition-colors uppercase tracking-widest shadow-sm shadow-indigo-500/10"
+              className="inline-flex items-center rounded-full bg-[#6C4CEB] px-6 py-3 text-xs font-extrabold text-white hover:bg-[#5737D6] transition-colors uppercase tracking-wider shadow-sm shadow-[#6C4CEB]/20"
             >
               {t.contactCta}
             </Link>
             <a
               href={`mailto:${EMAIL}`}
-              className="text-sm font-black text-[#5563ED] hover:underline"
+              className="text-sm font-extrabold text-[#6C4CEB] dark:text-[#DFD5FF] hover:underline"
             >
               {EMAIL}
             </a>

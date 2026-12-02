@@ -1,11 +1,8 @@
-'use client';
-import React, { useEffect, useState } from 'react';
-import Link from 'next/link';
-import ScrollVelocity from '../ui/ScrollVelocity';
+"use client";
+import React, { useEffect, useState } from "react";
+import Link from "next/link";
+import ScrollVelocity from "../ui/ScrollVelocity";
 
-// Each ticker term links to its guide. Topics we haven't published yet point
-// at /coming-soon (honest, and gives the placeholder a real job) rather than
-// a dead hub.
 const ITEMS: { label: string; href: string }[] = [
   { label: "JEE", href: "/exams/jee-paper3" },
   { label: "NEET", href: "/coming-soon" },
@@ -23,13 +20,12 @@ export default function Marquee() {
   const [hovered, setHovered] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
 
-  // Honour the OS "reduce motion" setting, keep the ticker still for those users.
   useEffect(() => {
-    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
     const update = () => setReducedMotion(mq.matches);
     update();
-    mq.addEventListener('change', update);
-    return () => mq.removeEventListener('change', update);
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
   }, []);
 
   const marqueeContent = (
@@ -38,11 +34,11 @@ export default function Marquee() {
         <React.Fragment key={index}>
           <Link
             href={item.href}
-            className="text-gray-400 hover:text-primary dark:hover:text-primary font-bold text-lg md:text-2xl tracking-widest uppercase whitespace-nowrap transition-colors cursor-pointer focus-visible:text-primary focus-visible:outline-none"
+            className="text-slate-400 dark:text-slate-500 hover:text-[#6C4CEB] dark:hover:text-[#DFD5FF] font-extrabold text-base md:text-lg tracking-widest uppercase whitespace-nowrap transition-colors cursor-pointer px-4 py-1.5 rounded-full hover:bg-[#DFD5FF]/35 dark:hover:bg-white/5 focus-visible:text-[#6C4CEB] focus-visible:outline-none"
           >
             {item.label}
           </Link>
-          <span className="mx-10 md:mx-16 w-2 h-2 rounded-full bg-gray-300 shrink-0"></span>
+          <span className="mx-6 md:mx-10 w-2 h-2 rounded-full bg-[#FCD34D] shrink-0" />
         </React.Fragment>
       ))}
     </div>
@@ -50,19 +46,18 @@ export default function Marquee() {
 
   return (
     <div
-      className="relative w-full overflow-hidden bg-white dark:bg-[#0E111E] py-6 lg:py-8 flex items-center"
+      className="relative w-full overflow-hidden bg-white dark:bg-[#0E0C1D] border-y border-slate-100 dark:border-slate-800/70 py-4 lg:py-5 flex items-center"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onFocus={() => setHovered(true)}
       onBlur={() => setHovered(false)}
     >
-      {/* Gradient Overlays */}
-      <div className="absolute left-0 top-0 bottom-0 w-24 md:w-48 bg-gradient-to-r from-white dark:from-[#0E111E] to-transparent z-10 pointer-events-none"></div>
-      <div className="absolute right-0 top-0 bottom-0 w-24 md:w-48 bg-gradient-to-l from-white dark:from-[#0E111E] to-transparent z-10 pointer-events-none"></div>
+      <div className="absolute left-0 top-0 bottom-0 w-20 md:w-40 bg-gradient-to-r from-white dark:from-[#0E0C1D] to-transparent z-10 pointer-events-none" />
+      <div className="absolute right-0 top-0 bottom-0 w-20 md:w-40 bg-gradient-to-l from-white dark:from-[#0E0C1D] to-transparent z-10 pointer-events-none" />
 
       <ScrollVelocity
         texts={[marqueeContent]}
-        velocity={50}
+        velocity={45}
         damping={50}
         stiffness={400}
         numCopies={8}

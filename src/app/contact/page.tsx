@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React from "react";
 import Link from "next/link";
@@ -82,11 +82,11 @@ export default function ContactPage() {
   const en = translations.en;
 
   return (
-    <main className="flex-grow bg-white dark:bg-[#0E111E]">
+    <main className="flex-grow bg-white dark:bg-[#0E0C1D]">
       {/* Hero */}
-      <section className="border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-[#0B111C] pt-16 pb-12 px-6">
+      <section className="border-b border-slate-100 dark:border-slate-800 bg-[#FAF8FF] dark:bg-[#131026] pt-20 pb-14 px-6">
         <div className="max-w-3xl mx-auto">
-          <p className="text-xs font-extrabold tracking-[0.2em] uppercase text-[#5563ED] mb-3">
+          <p className="text-xs font-extrabold tracking-[0.2em] uppercase text-[#6C4CEB] mb-3">
             {t.pageLabel}
           </p>
           <h1 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-slate-100 tracking-tight mb-4">
@@ -114,15 +114,15 @@ export default function ContactPage() {
               key={m.label}
               href={m.href}
               {...(m.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-              className="group rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#0B111C] px-5 py-5 transition-colors hover:border-[#5563ED] dark:hover:border-[#5563ED]"
+              className="group rounded-[1.75rem] border-2 border-[#18181B]/15 dark:border-slate-700 bg-white dark:bg-[#17142B] px-5 py-5 transition-all hover:-translate-y-0.5 hover:border-[#18181B] hover:shadow-[0_4px_0_#18181B]"
             >
               <div className="flex items-center gap-3 mb-2">
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#5563ED]/10 text-[#5563ED]">
+                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#6C4CEB]/10 text-[#6C4CEB]">
                   <Icon icon={m.icon} className="h-5 w-5" />
                 </span>
                 <span className="text-sm font-black text-slate-900 dark:text-slate-100">{m.label}</span>
               </div>
-              <p className="text-sm font-black text-[#5563ED] mb-1 group-hover:underline break-words">
+              <p className="text-sm font-black text-[#6C4CEB] mb-1 group-hover:underline break-words">
                 {m.value}
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400 font-medium leading-relaxed">
@@ -149,7 +149,7 @@ export default function ContactPage() {
           </ul>
           <p className="mt-5 text-sm text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
             {en.privacyNote.split("Privacy Policy")[0]}
-            <Link href="/privacy#grievance" className="text-[#5563ED] underline underline-offset-2 hover:text-indigo-700">
+            <Link href="/privacy#grievance" className="text-[#6C4CEB] underline underline-offset-2 hover:text-indigo-700">
               Privacy Policy
             </Link>
             {en.privacyNote.split("Privacy Policy")[1]}
@@ -158,10 +158,10 @@ export default function ContactPage() {
 
         {/* Nav */}
         <div className="mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 flex gap-4 flex-wrap">
-          <Link href="/faq" className="text-sm font-black text-[#5563ED] hover:underline">
+          <Link href="/faq" className="text-sm font-black text-[#6C4CEB] hover:underline">
             {t.faqCta} →
           </Link>
-          <Link href="/about" className="text-sm font-black text-[#5563ED] hover:underline">
+          <Link href="/about" className="text-sm font-black text-[#6C4CEB] hover:underline">
             About WhatNow →
           </Link>
         </div>

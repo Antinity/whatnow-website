@@ -1,170 +1,185 @@
 "use client";
 
-import React, { useRef } from "react";
+import React from "react";
 import { Icon } from "@iconify/react";
 import { useLanguage } from "@/context/LanguageContext";
-import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
+import {
+  ScallopedBadge,
+  ConcentricRings,
+  WaveBlobPattern,
+  DotGridPattern,
+} from "../ui/PlayfulDecor";
 
 const translations = {
   en: {
-    sectionTitle: "Why WhatNow",
-    headlineMain: "Built like a senior,",
-    headlineSub: "not like a brand.",
-    description: "We made the thing we needed when we were 17 and confused. Three things make us different, and we're stubborn about all of them.",
-    card1Title: "Actually free",
-    card1Desc: "No paywall, no email gate, no upsell. Every guide stays free because the next student behind you deserves the same head start.",
-    card1Desc2: "There's no ‘premium’ version with the good parts locked away, no account to create, and nothing to cancel later. What you see is the whole thing, and it stays that way.",
-    card2Title: "No coaching agenda",
-    card2Desc: "We don't sell courses or get kickbacks. We're not pushing IIT or IIM. Just honest reads on what each path actually demands.",
-    card3Title: "Careers nobody covers",
-    card3Desc: "Urban planner, animator, agronomist, naval architect. The careers your career counselor forgot, written by people doing them.",
+    headlinePre: "Built like a ",
+    headlineScript: "senior,",
+    headlinePost: "not like a brand.",
+    tags: [
+      { label: "#actually-free", bg: "bg-[#DFD5FF] text-[#18181B]", rot: "-rotate-6" },
+      { label: "#no-agenda", bg: "bg-[#FCD34D] text-[#18181B]", rot: "rotate-3" },
+      { label: "#honest-guides", bg: "bg-[#6C4CEB] text-white", rot: "-rotate-2" },
+    ],
+    card1TitlePre: "Actually",
+    card1TitleScript: "free",
+    card1Desc:
+      "No paywall, no email gate, no upsell. Every guide stays free because the next student behind you deserves the same head start.",
+    card2TitlePre: "No coaching",
+    card2TitleScript: "agenda",
+    card2Desc:
+      "We don't sell courses or get kickbacks. We're not pushing IIT or IIM. Just honest reads on what each path actually demands.",
+    card3TitlePre: "Careers nobody",
+    card3TitleScript: "covers",
+    card3Desc:
+      "Urban planner, animator, agronomist, naval architect. The careers your career counselor forgot, written by people doing them.",
   },
   hi: {
-    sectionTitle: "व्हाटनाव क्यों?",
-    headlineMain: "एक सीनियर की तरह,",
-    headlineSub: "किसी ब्रांड की तरह नहीं।",
-    description: "हमने वह चीज़ बनाई जिसकी ज़रूरत हमें 17 साल की उम्र में थी जब हम असमंजस में थे। तीन बातें हमें अलग बनाती हैं - और हम उन सभी को लेकर अडिग हैं।",
-    card1Title: "वास्तव में मुफ़्त",
-    card1Desc: "कोई पेवॉल नहीं, कोई ईमेल गेट नहीं, कोई अपसेल नहीं। हर गाइड मुफ़्त रहती है क्योंकि आपके बाद आने वाले छात्र भी एक समान शुरुआत के हकदार हैं।",
-    card1Desc2: "कोई ‘प्रीमियम’ वर्शन नहीं जिसमें काम की चीज़ें छिपी हों, कोई अकाउंट नहीं बनाना, और बाद में कुछ कैंसिल नहीं करना। जो दिख रहा है, वही पूरा है, और वैसा ही रहेगा।",
-    card2Title: "कोई कोचिंग एजेंडा नहीं",
-    card2Desc: "हम कोई कोर्स नहीं बेचते या कमीशन नहीं लेते। हम IIT या IIM में जाने का कोई दबाव नहीं डाल रहे। बस प्रत्येक मार्ग की वास्तविक आवश्यकताओं के बारे में ईमानदार विश्लेषण देते हैं।",
-    card3Title: "ऐसे करियर जिन्हें कोई नहीं बताता",
-    card3Desc: "अर्बन प्लानर, एनिमेटर, एग्रोनोमिस्ट, नेवल आर्किटेक्ट। वे करियर जिन्हें आपके करियर काउंसलर भूल गए, उन्हें उन लोगों द्वारा लिखा गया है जो वास्तव में ये काम कर रहे हैं।",
-  }
+    headlinePre: "एक ",
+    headlineScript: "सीनियर",
+    headlinePost: "की तरह, ब्रांड की तरह नहीं।",
+    tags: [
+      { label: "#पूरी-तरह-मुफ़्त", bg: "bg-[#DFD5FF] text-[#18181B]", rot: "-rotate-3" },
+      { label: "#कोई-एजेंडा-नहीं", bg: "bg-[#FCD34D] text-[#18181B]", rot: "rotate-2" },
+      { label: "#ईमानदार-गाइड", bg: "bg-[#6C4CEB] text-white", rot: "-rotate-2" },
+    ],
+    card1TitlePre: "वास्तव में",
+    card1TitleScript: "मुफ़्त",
+    card1Desc:
+      "कोई पेवॉल नहीं, कोई ईमेल गेट नहीं, कोई अपसेल नहीं। हर गाइड मुफ़्त रहती है क्योंकि आपके बाद आने वाले छात्र भी एक समान शुरुआत के हकदार हैं।",
+    card2TitlePre: "कोई कोचिंग",
+    card2TitleScript: "एजेंडा नहीं",
+    card2Desc:
+      "हम कोई कोर्स नहीं बेचते या कमीशन नहीं लेते। हम IIT या IIM में जाने का कोई दबाव नहीं डाल रहे। बस प्रत्येक मार्ग का ईमानदार विश्लेषण देते हैं।",
+    card3TitlePre: "अनछुए",
+    card3TitleScript: "करियर विकल्प",
+    card3Desc:
+      "अर्बन प्लानर, एनिमेटर, एग्रोनोमिस्ट, नेवल आर्किटेक्ट। वे करियर जिन्हें आपके काउंसलर भूल गए, उन्हें उन लोगों द्वारा लिखा गया है जो इन्हें जी रहे हैं।",
+  },
 };
-
-function TiltCard({ children, className }: { children: React.ReactNode; className: string }) {
-  const cardRef = useRef<HTMLDivElement>(null);
-  
-  const x = useMotionValue(0);
-  const y = useMotionValue(0);
-  
-  const springX = useSpring(x, { damping: 25, stiffness: 180 });
-  const springY = useSpring(y, { damping: 25, stiffness: 180 });
-  
-  // Rotate up to 8 degrees
-  const rotateX = useTransform(springY, [-0.5, 0.5], [8, -8]);
-  const rotateY = useTransform(springX, [-0.5, 0.5], [-8, 8]);
-
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    if (!cardRef.current) return;
-    const rect = cardRef.current.getBoundingClientRect();
-    const width = rect.width;
-    const height = rect.height;
-    const mouseX = e.clientX - rect.left - width / 2;
-    const mouseY = e.clientY - rect.top - height / 2;
-    
-    x.set(mouseX / width);
-    y.set(mouseY / height);
-  };
-
-  const handleMouseLeave = () => {
-    x.set(0);
-    y.set(0);
-  };
-
-  return (
-    <motion.div
-      ref={cardRef}
-      onMouseMove={handleMouseMove}
-      onMouseLeave={handleMouseLeave}
-      style={{
-        rotateX,
-        rotateY,
-        transformStyle: "preserve-3d"
-      }}
-      className={className}
-    >
-      <div style={{ transform: "translateZ(20px)", transformStyle: "preserve-3d" }} className="h-full w-full">
-        {children}
-      </div>
-    </motion.div>
-  );
-}
 
 export default function WhyWhatnow() {
   const { language } = useLanguage();
   const t = translations[language];
 
   return (
-    <section className="py-24 md:py-32 px-6 lg:px-12 bg-slate-50 dark:bg-[#0B111C] overflow-hidden relative">
-      <div className="max-w-7xl mx-auto relative z-10">
-        <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 items-start mb-20">
-          <div className="flex-1">
-            <h3 className="text-secondary text-xs font-extrabold tracking-[0.2em] uppercase mb-5">
-              {t.sectionTitle}
-            </h3>
-            <h2 className="text-4xl md:text-6xl lg:text-[4rem] font-black text-neutral-dark tracking-tight leading-[1.1]">
-              {t.headlineMain}<br />
-              <span className="text-slate-400">{t.headlineSub}</span>
-            </h2>
-          </div>
-          <div className="flex-1 lg:pt-10">
-            <p className="text-base md:text-xl text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
-              {t.description}
-            </p>
+    <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-white dark:bg-[#0E0C1D] overflow-hidden">
+      <div className="max-w-7xl mx-auto">
+        {/* Top Row: Editorial Heading + Floating Hashtag Pills (matching WonderKids "Our interactive features") */}
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-10 mb-14">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#18181B] dark:text-white tracking-tight leading-[1.15] max-w-xl">
+            {t.headlinePre}
+            <span className="font-script text-[#6C4CEB] dark:text-[#DFD5FF] text-[1.15em] font-bold">
+              {t.headlineScript}
+            </span>
+            <br />
+            {t.headlinePost}
+          </h2>
+
+          {/* Floating Hashtag Pill Cluster */}
+          <div className="relative flex flex-wrap items-center gap-3 p-5 rounded-[2.5rem] border border-slate-200/80 dark:border-slate-800 bg-[#FAF8FF] dark:bg-[#17142B]/60">
+            {t.tags.map((tag) => (
+              <span
+                key={tag.label}
+                className={`px-4 py-1.5 rounded-full text-xs font-extrabold shadow-xs transition-transform hover:scale-105 ${tag.bg} ${tag.rot}`}
+              >
+                {tag.label}
+              </span>
+            ))}
           </div>
         </div>
 
-        {/* Asymmetric bento: the lead value gets a big tile; 02 + 03 stack smaller. */}
-        <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-8 items-stretch" style={{ perspective: 1200 }}>
-          {/* Card 1, lead tile */}
-          <TiltCard className="relative bg-white dark:bg-slate-800/50 dark:hover:from-slate-800 dark:hover:to-slate-800 hover:bg-gradient-to-b hover:from-white hover:to-green-50/10 rounded-[2.5rem] p-10 lg:p-14 border border-slate-200/85 dark:border-slate-700/70 hover:border-green-500/30 dark:hover:border-green-500/40 shadow-[0_8px_30px_rgb(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(34,197,94,0.07)] transition-all duration-300 overflow-hidden group cursor-default flex flex-col justify-center min-h-[22rem]">
-            <div className="absolute -top-12 -right-12 opacity-[0.03] rotate-12 transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-[24deg] select-none pointer-events-none z-0">
-              <Icon icon="solar:lock-unlocked-bold-duotone" className="w-80 h-80 text-green-600" />
+        {/* 3 Color-Blocked Rounded Feature Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
+          {/* Card 1: Soft Lavender */}
+          <motion.div
+            whileHover={{ y: -6 }}
+            transition={{ type: "spring", stiffness: 320, damping: 22 }}
+            className="relative rounded-[2.25rem] bg-[#DFD5FF] dark:bg-[#2B2250] text-[#18181B] dark:text-white p-8 sm:p-10 flex flex-col justify-between min-h-[20rem] overflow-hidden"
+          >
+            <div className="absolute -right-6 -top-6 opacity-35 dark:opacity-25 pointer-events-none">
+              <ConcentricRings className="w-40 h-40 text-[#6C4CEB] dark:text-[#DFD5FF]" />
             </div>
-            <div className="h-20 w-20 bg-green-50 text-green-600 rounded-3xl flex items-center justify-center mb-8 shadow-inner group-hover:scale-110 transition-transform duration-500 relative z-10">
-              <Icon icon="solar:lock-unlocked-bold-duotone" className="w-10 h-10" />
-            </div>
-            <div className="flex items-end gap-4 mb-6 relative z-10">
-              <span className="text-green-600 font-black text-4xl lg:text-5xl tracking-tighter transition-all duration-300 group-hover:scale-105 origin-left">01</span>
-              <h4 className="text-3xl lg:text-4xl font-black text-neutral-dark tracking-tight leading-none pb-0.5">{t.card1Title}</h4>
-            </div>
-            <p className="text-slate-600 dark:text-slate-400 leading-relaxed relative z-10 text-lg lg:text-xl max-w-md">
-              {t.card1Desc}
-            </p>
-            <p className="text-slate-500 dark:text-slate-400/90 leading-relaxed relative z-10 text-base lg:text-lg max-w-md mt-5">
-              {t.card1Desc2}
-            </p>
-          </TiltCard>
 
-          {/* Cards 02 + 03, stacked, secondary */}
-          <div className="flex flex-col gap-8">
-            {/* Card 2 */}
-            <TiltCard className="relative flex-1 bg-white dark:bg-slate-800/50 dark:hover:from-slate-800 dark:hover:to-slate-800 hover:bg-gradient-to-b hover:from-white hover:to-orange-50/10 rounded-[2.5rem] p-8 lg:p-10 border border-slate-200/85 dark:border-slate-700/70 hover:border-orange-500/30 dark:hover:border-orange-500/40 shadow-[0_8px_30px_rgb(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(249,115,22,0.07)] transition-all duration-300 overflow-hidden group cursor-default">
-              <div className="absolute -top-8 -right-8 opacity-[0.03] rotate-12 transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-[24deg] select-none pointer-events-none z-0">
-                <Icon icon="solar:shield-check-bold-duotone" className="w-52 h-52 text-orange-500" />
-              </div>
-              <div className="h-14 w-14 bg-orange-50 text-orange-500 rounded-2xl flex items-center justify-center mb-7 shadow-inner group-hover:scale-110 transition-transform duration-500 relative z-10">
-                <Icon icon="solar:shield-check-bold-duotone" className="w-7 h-7" />
-              </div>
-              <div className="flex items-end gap-3 mb-4 relative z-10">
-                <span className="text-orange-500 font-black text-2xl tracking-tighter transition-all duration-300 group-hover:scale-105 origin-left">02</span>
-                <h4 className="text-xl lg:text-2xl font-black text-neutral-dark tracking-tight leading-none pb-0.5">{t.card2Title}</h4>
-              </div>
-              <p className="text-slate-600 dark:text-slate-400 leading-relaxed relative z-10 text-base">
+            <div className="mb-10 relative z-10">
+              <ScallopedBadge className="w-16 h-16" fill="#FFF8EB">
+                <Icon icon="solar:lock-unlocked-bold-duotone" className="w-7 h-7 text-[#6C4CEB]" />
+              </ScallopedBadge>
+            </div>
+
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-extrabold leading-tight mb-3">
+                {t.card1TitlePre}
+                <br />
+                <span className="font-script text-[1.18em] font-bold text-[#6C4CEB] dark:text-[#FCD34D]">
+                  {t.card1TitleScript}
+                </span>
+              </h3>
+              <p className="text-sm sm:text-[15px] leading-relaxed text-[#18181B]/80 dark:text-slate-200 font-medium">
+                {t.card1Desc}
+              </p>
+            </div>
+          </motion.div>
+
+          {/* Card 2: Vibrant Violet Purple */}
+          <motion.div
+            whileHover={{ y: -6 }}
+            transition={{ type: "spring", stiffness: 320, damping: 22 }}
+            className="relative rounded-[2.25rem] bg-[#6C4CEB] text-white p-8 sm:p-10 flex flex-col justify-between min-h-[20rem] overflow-hidden shadow-lg shadow-[#6C4CEB]/20"
+          >
+            <div className="absolute -right-4 top-3 opacity-35 pointer-events-none">
+              <WaveBlobPattern color="#DFD5FF" className="w-44 h-28" />
+            </div>
+
+            <div className="mb-10 relative z-10">
+              <ScallopedBadge className="w-16 h-16" fill="rgba(255,255,255,0.22)">
+                <Icon icon="solar:shield-check-bold-duotone" className="w-7 h-7 text-white" />
+              </ScallopedBadge>
+            </div>
+
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-extrabold leading-tight mb-3">
+                {t.card2TitlePre}
+                <br />
+                <span className="font-script text-[1.18em] font-bold text-[#FCD34D]">
+                  {t.card2TitleScript}
+                </span>
+              </h3>
+              <p className="text-sm sm:text-[15px] leading-relaxed text-white/85 font-medium">
                 {t.card2Desc}
               </p>
-            </TiltCard>
+            </div>
+          </motion.div>
 
-            {/* Card 3 */}
-            <TiltCard className="relative flex-1 bg-white dark:bg-slate-800/50 dark:hover:from-slate-800 dark:hover:to-slate-800 hover:bg-gradient-to-b hover:from-white hover:to-blue-50/10 rounded-[2.5rem] p-8 lg:p-10 border border-slate-200/85 dark:border-slate-700/70 hover:border-blue-500/30 dark:hover:border-blue-500/40 shadow-[0_8px_30px_rgb(0,0,0,0.02)] hover:shadow-[0_25px_60px_rgba(59,130,246,0.07)] transition-all duration-300 overflow-hidden group cursor-default">
-              <div className="absolute -top-8 -right-8 opacity-[0.03] rotate-12 transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-[24deg] select-none pointer-events-none z-0">
-                <Icon icon="solar:compass-bold-duotone" className="w-52 h-52 text-blue-600" />
-              </div>
-              <div className="h-14 w-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-7 shadow-inner group-hover:scale-110 transition-transform duration-500 relative z-10">
-                <Icon icon="solar:compass-bold-duotone" className="w-7 h-7" />
-              </div>
-              <div className="flex items-end gap-3 mb-4 relative z-10">
-                <span className="text-blue-600 font-black text-2xl tracking-tighter transition-all duration-300 group-hover:scale-105 origin-left">03</span>
-                <h4 className="text-xl lg:text-2xl font-black text-neutral-dark tracking-tight leading-none pb-0.5">{t.card3Title}</h4>
-              </div>
-              <p className="text-slate-600 dark:text-slate-400 leading-relaxed relative z-10 text-base">
+          {/* Card 3: Warm Sunshine Yellow */}
+          <motion.div
+            whileHover={{ y: -6 }}
+            transition={{ type: "spring", stiffness: 320, damping: 22 }}
+            className="relative rounded-[2.25rem] bg-[#FCD34D] text-[#18181B] p-8 sm:p-10 flex flex-col justify-between min-h-[20rem] overflow-hidden"
+          >
+            <div className="absolute right-4 top-4 opacity-60 pointer-events-none">
+              <DotGridPattern className="w-28 h-28 text-white" />
+            </div>
+
+            <div className="mb-10 relative z-10">
+              <ScallopedBadge className="w-16 h-16" fill="#FFF8EB">
+                <Icon icon="solar:compass-bold-duotone" className="w-7 h-7 text-[#F59E0B]" />
+              </ScallopedBadge>
+            </div>
+
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-extrabold leading-tight mb-3">
+                {t.card3TitlePre}
+                <br />
+                <span className="font-script text-[1.18em] font-bold text-[#6C4CEB]">
+                  {t.card3TitleScript}
+                </span>
+              </h3>
+              <p className="text-sm sm:text-[15px] leading-relaxed text-[#18181B]/80 font-medium">
                 {t.card3Desc}
               </p>
-            </TiltCard>
-          </div>
+            </div>
+          </motion.div>
         </div>
       </div>
     </section>

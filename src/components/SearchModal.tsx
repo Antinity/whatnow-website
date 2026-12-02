@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { useRouter } from "next/navigation";
@@ -268,10 +268,10 @@ export default function SearchModal() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.98, y: -8 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="relative w-full max-w-2xl bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/80 dark:border-slate-700/80 shadow-2xl shadow-slate-950/10 dark:shadow-black/60 overflow-hidden flex flex-col mx-4 max-h-[70vh] z-10"
+            className="relative w-full max-w-2xl bg-white dark:bg-[#17142B] rounded-[2rem] border-2 border-[#18181B] dark:border-[#DFD5FF]/60 shadow-[0_10px_0_#18181B] dark:shadow-[0_10px_0_#6C4CEB] overflow-hidden flex flex-col mx-4 max-h-[70vh] z-10"
           >
             {/* Top theme gradient accent line */}
-            <div className="h-[3px] w-full bg-gradient-to-r from-primary via-[#a855f7] to-secondary shrink-0" />
+            <div className="h-[5px] w-full bg-gradient-to-r from-[#6C4CEB] via-[#DFD5FF] to-[#FCD34D] shrink-0" />
 
             {/* Input Header */}
             <div className="flex items-center gap-3 px-6 py-5 border-b border-slate-100 dark:border-slate-800">
@@ -350,7 +350,7 @@ export default function SearchModal() {
                       onMouseEnter={() => setSelectedIndex(idx)}
                       className={`flex items-start gap-4 p-3.5 rounded-2xl border transition-all select-none cursor-pointer group ${
                         isActive
-                          ? "bg-slate-50/80 dark:bg-slate-800/70 border-slate-200 dark:border-slate-700 shadow-sm shadow-slate-100/50"
+                          ? "bg-slate-50/80 dark:bg-slate-800/70 border-slate-200/80 dark:border-slate-800 shadow-sm shadow-slate-100/50"
                           : "bg-white dark:bg-transparent border-transparent hover:bg-slate-50/40 dark:hover:bg-slate-800/40"
                       } ${isComingSoon ? "opacity-75 cursor-not-allowed" : ""}`}
                     >

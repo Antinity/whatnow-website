@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import { Icon } from "@iconify/react";
@@ -210,26 +210,15 @@ export default function ScholarshipsPage() {
   });
 
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 dark:bg-[#0B111C] min-h-screen">
-      <section className="relative overflow-hidden bg-white dark:bg-[#0E111E] border-b border-slate-200/60 dark:border-slate-700 pt-24 pb-16 md:pt-32 md:pb-20">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
+      <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
-          <svg
-            className="absolute inset-0 w-full h-full opacity-[0.12] [mask-image:radial-gradient(ellipse_at_center,white,transparent)]"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <defs>
-              <pattern id="scholarships-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#10b981" strokeWidth="1" />
-              </pattern>
-            </defs>
-            <rect width="100%" height="100%" fill="url(#scholarships-grid)" />
-          </svg>
-          <div className="absolute -top-[10%] -right-[5%] w-[400px] h-[400px] bg-emerald-500/5 rounded-full blur-[80px]" />
-          <div className="absolute -bottom-[20%] -left-[5%] w-[300px] h-[300px] bg-teal-500/5 rounded-full blur-[60px]" />
-        </div>
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
 
         <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 relative z-10 text-center md:text-left">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/30 text-emerald-700 dark:text-emerald-300 text-xs font-black uppercase tracking-wider mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FCD34D] text-[#18181B] border-2 border-[#18181B]/15 text-xs font-black uppercase tracking-wider mb-6">
             <Icon icon="solar:diploma-bold" className="w-4 h-4" />
             {t.pageHeaderBadge}
           </div>
@@ -251,7 +240,7 @@ export default function ScholarshipsPage() {
               placeholder={t.searchPlaceholder}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-12 pr-4 py-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 font-medium text-slate-700 dark:text-slate-300 shadow-sm"
+              className="w-full pl-12 pr-4 py-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-[#17142B] focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 font-medium text-slate-700 dark:text-slate-300 shadow-sm"
             />
           </div>
           <div className="flex flex-wrap gap-2">
@@ -269,7 +258,7 @@ export default function ScholarshipsPage() {
               className={`flex items-center gap-2 px-4 py-3 rounded-xl font-bold text-xs uppercase tracking-wider transition-all shadow-sm ${
                 selectedField === tab.id
                   ? "bg-emerald-600 text-white"
-                  : "bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:bg-slate-50"
+                  : "bg-white dark:bg-[#17142B] border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-50"
               }`}
             >
               <Icon icon={tab.icon} className="w-4 h-4" />
@@ -286,7 +275,7 @@ export default function ScholarshipsPage() {
               return (
                 <div
                   key={sch.id}
-                  className="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem] p-6 md:p-10 shadow-sm relative overflow-hidden transition-all hover:border-slate-300"
+                  className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-6 md:p-10 shadow-sm relative overflow-hidden transition-all hover:border-slate-300"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
                     <span className={`px-3 py-1 rounded-lg text-xs font-black uppercase tracking-wider border ${theme.bg}`}>
@@ -322,7 +311,7 @@ export default function ScholarshipsPage() {
             })}
           </div>
         ) : (
-          <div className="text-center py-20 bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-[2rem]">
+          <div className="text-center py-20 bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem]">
             <Icon icon="solar:clipboard-remove-bold-duotone" className="w-16 h-16 text-slate-300 mx-auto mb-4" />
             <h3 className="text-xl font-black text-slate-700 dark:text-slate-300 mb-2">{t.noResultsTitle}</h3>
             <p className="text-slate-400 text-sm font-medium">{t.noResultsDescription}</p>

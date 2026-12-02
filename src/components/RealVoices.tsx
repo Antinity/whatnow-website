@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { Icon } from "@iconify/react";
@@ -23,34 +23,34 @@ export default function RealVoices({ vertical }: { vertical: string }) {
 
   return (
     <section>
-      <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200 dark:border-slate-700 pb-4 mb-8">
+      <h2 className="text-xs font-black uppercase tracking-widest text-slate-400 dark:text-slate-400 border-b-2 border-slate-200/80 dark:border-slate-800 pb-4 mb-8">
         {t.label}
       </h2>
       <p className="text-lg text-slate-700 dark:text-slate-300 font-medium mb-8">{t.heading}</p>
 
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid gap-5 md:grid-cols-2">
         {voices.map((v) => (
           <Link
             key={v.slug}
             href={`/careers/${vertical}/voices/${v.slug}`}
-            className="group relative flex flex-col bg-white/80 dark:bg-slate-800/50 backdrop-blur-sm border border-slate-200 dark:border-slate-700 rounded-[1.75rem] p-6 md:p-7 hover:border-primary/40 hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-primary/5"
+            className="group relative flex flex-col bg-[#FAF8FF] dark:bg-[#17142B] border border-[#DFD5FF] dark:border-[#6C4CEB]/40 rounded-[2rem] p-6 md:p-7 hover:border-[#6C4CEB] hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-xl hover:shadow-[#6C4CEB]/10"
           >
             {v.status !== "published" && (
-              <span className="absolute top-5 right-5 text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200 dark:bg-amber-950/30 dark:text-amber-300 dark:border-amber-900/40">
+              <span className="absolute top-5 right-5 text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-[#FCD34D] text-[#18181B]">
                 {t.draft}
               </span>
             )}
-            <Icon icon="solar:quote-up-bold" className="w-7 h-7 text-primary/30 mb-3" aria-hidden="true" />
-            <p className="text-base md:text-lg font-black text-neutral-dark leading-snug mb-5 flex-1">
+            <Icon icon="solar:quote-up-bold" className="w-7 h-7 text-[#6C4CEB]/40 dark:text-[#DFD5FF]/40 mb-3" aria-hidden="true" />
+            <p className="text-base md:text-lg font-extrabold text-[#18181B] dark:text-white leading-snug mb-5 flex-1">
               “{v.pullQuote}”
             </p>
-            <div className="text-sm font-black text-neutral-dark">{v.name}</div>
+            <div className="text-sm font-extrabold text-[#18181B] dark:text-white">{v.name}</div>
             <div className="text-xs text-slate-500 dark:text-slate-400 font-semibold mb-4">
               {v.rank} · {v.dept}
             </div>
-            <span className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-primary group-hover:gap-2.5 transition-all">
+            <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#6C4CEB] dark:text-[#DFD5FF] group-hover:gap-2.5 transition-all">
               {t.read}
-              <Icon icon="ph:arrow-right" className="w-4 h-4" aria-hidden="true" />
+              <Icon icon="ph:arrow-up-right-bold" className="w-4 h-4" aria-hidden="true" />
             </span>
           </Link>
         ))}

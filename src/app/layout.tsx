@@ -5,7 +5,7 @@ import SearchModal from "@/components/SearchModal";
 import ContextMenu from "@/components/ContextMenu";
 import NoticeBoard from "@/components/NoticeBoard";
 import AdminNoticeBoard from "@/components/AdminNoticeBoard";
-import { Geist, Mukta, Bricolage_Grotesque } from "next/font/google";
+import { Geist, Mukta, Bricolage_Grotesque, Plus_Jakarta_Sans, Courgette } from "next/font/google";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { ThemeProvider } from "@/context/ThemeContext";
 import MotionProvider from "@/components/MotionProvider";
@@ -32,6 +32,20 @@ const mukta = Mukta({
 const bricolage = Bricolage_Grotesque({
   variable: "--font-bricolage",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+});
+
+const courgette = Courgette({
+  variable: "--font-script",
+  subsets: ["latin"],
+  weight: ["400"],
   display: "swap",
 });
 
@@ -129,7 +143,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${mukta.variable} ${bricolage.variable} h-full antialiased`}>
+    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${mukta.variable} ${bricolage.variable} ${plusJakarta.variable} ${courgette.variable} h-full antialiased`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script
@@ -141,7 +155,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col font-sans bg-white text-slate-900 dark:bg-[#0E111E] dark:text-slate-100 font-medium pt-20">
+      <body className="min-h-full flex flex-col font-sans bg-white text-[#18181B] dark:bg-[#0E0C1D] dark:text-[#F4F3FF] font-medium pt-20">
         <MotionProvider>
           <ThemeProvider>
             <LanguageProvider>
