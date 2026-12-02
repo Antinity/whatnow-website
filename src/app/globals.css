@@ -1,23 +1,126 @@
 @import "tailwindcss";
 
+/* Dark mode = `.dark` class on <html> (set by the no-flash script + ThemeContext) */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-background: #ffffff;
-  --color-foreground: #111827;
-  --font-sans: var(--font-geist-sans), sans-serif;
-  --font-heading: var(--font-geist-sans), sans-serif;
-  --color-primary: #4F46E5;
-  --color-secondary: #0A8B74;
-  --color-secondary-hover: #087A66;
-  --color-accent: #F59E0B;
-  --color-highlight: #EC4899;
-  --color-neutral-dark: #0D1B3D;
+  --color-foreground: #18181b;
+  --font-sans: var(--font-jakarta), var(--font-geist-sans), sans-serif;
+  --font-heading: var(--font-bricolage), var(--font-jakarta), sans-serif;
+  --font-script: var(--font-script), cursive;
+  --color-primary: #6C4CEB;
+  --color-primary-hover: #5737D6;
+  --color-secondary: #6C4CEB;
+  --color-secondary-hover: #5737D6;
+  --color-lavender: #DFD5FF;
+  --color-accent: #FCD34D;
+  --color-accent-deep: #F59E0B;
+  --color-cream: #FFF8EB;
+  --color-highlight: #FCD34D;
+  --color-neutral-dark: #18181B;
+  --color-bg-tint: #F6F3FF;
+  --color-bg-tint2: #FFFBF0;
+}
+
+/*
+  Dark theme token overrides. Harmonized to the deep indigo-violet dark canvas
+  while keeping the playful purple/lavender/warm-gold accents vibrant and legible.
+*/
+.dark {
+  --color-background: #0E0C1D;
+  --color-foreground: #F4F3FF;
+  --color-neutral-dark: #F8F7FF;
+  --color-bg-tint: #17142B;
+  --color-bg-tint2: #1E1A36;
+  color-scheme: dark;
+}
+
+html { color-scheme: light; }
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.page-enter {
+  animation: page-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter { animation: none; }
 }
 
 body {
   background: var(--color-background);
   color: var(--color-foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
+}
+
+.font-script {
+  font-family: var(--font-script), cursive;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Hindi Font Override */
+html.lang-hi body {
+  font-family: var(--font-mukta), sans-serif;
+}
+
+html.lang-hi h1,
+html.lang-hi h2,
+html.lang-hi h3,
+html.lang-hi h4,
+html.lang-hi h5,
+html.lang-hi h6,
+html.lang-hi .font-script {
+  font-family: var(--font-mukta), sans-serif;
+}
+
+/* Slow spin utility for circular stamp badge */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 18s linear infinite;
+}
+
+/* Modern, Subtle Global Scrollbar Styles */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(108, 76, 235, 0.22) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(108, 76, 235, 0.22);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(108, 76, 235, 0.4);
+}
+
+.dark * {
+  scrollbar-color: rgba(223, 213, 255, 0.22) transparent;
+}
+.dark *::-webkit-scrollbar-thumb {
+  background-color: rgba(223, 213, 255, 0.22);
+}
+.dark *::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(223, 213, 255, 0.38);
 }

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "011",
+    "type": "fix",
+    "title": "Live Exam Notice Board no longer shows up empty",
+    "body": "The live exam panel could open blank when the news feed returned nothing. It now falls back to curated guide highlights, so there's always something useful to read.",
+    "date": "2026-07-05",
+    "isNew": true
+  },
+  {
+    "id": "010",
+    "type": "announcement",
+    "title": "🚧 Site is under review, not public yet",
+    "body": "WhatNow is still in internal testing. We're checking the content, features, and design before it goes public. If you're seeing this, you're part of the early review.",
+    "date": "2026-06-01",
+    "isNew": true
+  },
+  {
+    "id": "009",
+    "type": "feature",
+    "title": "Admin Notice Board added",
+    "body": "This panel is where the WhatNow team posts what's new: site updates, new guides, and announcements, straight to reviewers and early users.",
+    "date": "2026-06-01",
+    "isNew": true
+  },
+  {
+    "id": "008",
+    "type": "feature",
+    "title": "Live Exam Notice Board added 🔔",
+    "body": "An exam alert panel that pulls the latest results, registration deadlines, and exam news. Open it from the bell icon in the navbar.",
+    "date": "2026-06-01",
+    "isNew": true
+  },
+  {
+    "id": "007",
+    "type": "feature",
+    "title": "Theme switcher with 5 colour palettes",
+    "body": "Pick your colour: Default Indigo, Lavender Breeze, Fresh Mint, Sweet Peach, or Soft Rose. The palette icon is in the top-right of the navbar, and your choice sticks across sessions.",
+    "date": "2026-06-01",
+    "isNew": false
+  },
+  {
+    "id": "006",
+    "type": "new",
+    "title": "JEE Paper 3 (B.Planning) full guide is live",
+    "body": "The full JEE B.Planning (Paper 3) guide is up, all five pages: What It Is, Is It For You, Scholarships, Convince Your Parents, and Free Resources.",
+    "date": "2026-06-01",
+    "link": "/exams/jee-paper3",
+    "isNew": false
+  },
+  {
+    "id": "005",
+    "type": "new",
+    "title": "IMU CET full guide published",
+    "body": "The IMU CET guide is up. It covers Merchant Navy as a career, DG Shipping registration, cadet life, realistic salaries, and how to talk it over with your parents.",
+    "date": "2026-06-01",
+    "link": "/exams/imu-cet",
+    "isNew": false
+  },
+  {
+    "id": "004",
+    "type": "new",
+    "title": "NIFT, CLAT & UCEED guides published",
+    "body": "Three guides are up: NIFT Entrance, CLAT (law), and UCEED (IIT design). Each covers all five sections: What It Is, Is It For You, Scholarships, Convince Your Parents, and Resources.",
+    "date": "2026-06-01",
+    "link": "/exams",
+    "isNew": false
+  },
+  {
+    "id": "003",
+    "type": "new",
+    "title": "5 career guides published",
+    "body": "Career guides for Product & UX Design, Fashion Design, Corporate & Litigation Law, Merchant Navy Deck Officer, and Urban Planning are now up under Careers.",
+    "date": "2026-06-01",
+    "link": "/careers",
+    "isNew": false
+  },
+  {
+    "id": "002",
+    "type": "update",
+    "title": "Hindi language support added",
+    "body": "The whole site now reads in Hindi too: guide content, menus, hero text, and section labels. Switch with the language toggle in the bottom-right corner.",
+    "date": "2026-06-01",
+    "isNew": false
+  },
+  {
+    "id": "001",
+    "type": "announcement",
+    "title": "WhatNow website build started",
+    "body": "Work on WhatNow.in has started. The goal is a free, honest career and exam guide for Indian students after Class 10 and 12. No paywalls, no coaching agenda.",
+    "date": "2026-06-01",
+    "isNew": false
+  }
+]

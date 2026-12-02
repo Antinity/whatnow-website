@@ -1,9 +1,73 @@
+﻿"use client";
+
 import React from "react";
 import Link from "next/link";
+import { useLanguage } from "@/context/LanguageContext";
 
-export const metadata = {
-  title: "UCEED — Scholarships | WhatNow",
-};
+const translations = {
+  en: {
+    crumbExams: "Exams",
+    crumbHere: "Scholarships",
+    sectionLabel: "Section",
+    headerTitle: "UCEED, Scholarships",
+    s1Title: "What does B.Des at an IIT actually cost?",
+    s1Intro: "The fee structure varies by institute. Here's a rough overview. The most important thing to understand: the tuition fee is the waiveable part: hostel, mess, and activity fees are separate and not typically waived.",
+    thInstitute: "Institute",
+    thTotalFees: "Approx. total fees (4 years)",
+    thScFees: "SC/ST/PwD fees",
+    feeRows: [
+      { inst: "IIT Bombay", total: "₹8.83 lakhs (tuition ₹8L + other)", sc: "~₹82,500 total" },
+      { inst: "IIT Delhi", total: "Similar to IIT Bombay range", sc: "Full tuition waiver applies" },
+      { inst: "IIITDM Jabalpur", total: "Typically lower than IITs", sc: "Reduced fees apply" },
+    ],
+    s2Title: "Available Scholarships",
+    card1Title: "Merit-cum-Means (MCM)",
+    card1Type: "Institute Scholarship",
+    card1Audience: "General, OBC-NCL, EWS students. Family income-based.",
+    card1Desc: "The most significant scholarship available to non-SC/ST students. Offered by each IIT to eligible undergraduate students based on economic need and academic performance. The benefit is a tuition fee waiver, partial or full, plus a monthly stipend.",
+    card1Note: "Maintain a minimum CPI/SPI of 6.0 each semester with no academic backlog.",
+    card2Title: "SC, ST and PwD Waiver",
+    card2Type: "Government Policy",
+    card2Audience: "SC, ST, and PwD students at all IITs. Automatic.",
+    card2Desc: "All SC, ST, and PwD students admitted to IITs receive a complete waiver of tuition fees. At IIT Bombay, SC/ST students pay approximately ₹82,500 total for the four-year B.Des program versus the full fee of ₹8.83 lakhs.",
+    card2Note: "No separate application needed, applied automatically based on category.",
+    noteLabel: "Note:",
+    s3Title: "The Honest Picture",
+    s3Heading: "The thing parents need to hear",
+    s3Body: "Design at an IIT is not a financially risky choice. The same MCM scholarship framework that covers B.Tech students covers B.Des students. The fee structure is identical across programs at most IITs. If you qualify for fee relief on the basis of income, you get it regardless of which degree you're studying.",
+  },
+  hi: {
+    crumbExams: "परीक्षाएँ",
+    crumbHere: "छात्रवृत्तियाँ",
+    sectionLabel: "खंड",
+    headerTitle: "UCEED, छात्रवृत्तियाँ",
+    s1Title: "किसी IIT में B.Des की असल लागत क्या है?",
+    s1Intro: "फीस संरचना संस्थान दर संस्थान बदलती है। यहाँ एक मोटा खाका है। समझने की सबसे अहम बात: ट्यूशन फीस ही वह हिस्सा है जिसमें छूट मिल सकती है, हॉस्टल, मेस, और एक्टिविटी फीस अलग होती हैं और आम तौर पर माफ़ नहीं की जातीं।",
+    thInstitute: "संस्थान",
+    thTotalFees: "अनुमानित कुल फीस (4 साल)",
+    thScFees: "SC/ST/PwD फीस",
+    feeRows: [
+      { inst: "IIT Bombay", total: "₹8.83 लाख (ट्यूशन ₹8L + अन्य)", sc: "~₹82,500 कुल" },
+      { inst: "IIT Delhi", total: "IIT Bombay की रेंज जैसी", sc: "पूरी ट्यूशन छूट लागू" },
+      { inst: "IIITDM Jabalpur", total: "आम तौर पर IITs से कम", sc: "घटी हुई फीस लागू" },
+    ],
+    s2Title: "उपलब्ध छात्रवृत्तियाँ",
+    card1Title: "Merit-cum-Means (MCM)",
+    card1Type: "संस्थान छात्रवृत्ति",
+    card1Audience: "General, OBC-NCL, EWS छात्र। पारिवारिक आय-आधारित।",
+    card1Desc: "non-SC/ST छात्रों के लिए उपलब्ध सबसे महत्वपूर्ण छात्रवृत्ति। हर IIT द्वारा पात्र अंडरग्रेजुएट छात्रों को आर्थिक ज़रूरत और शैक्षणिक प्रदर्शन के आधार पर दी जाती है। लाभ है ट्यूशन फीस में छूट, आंशिक या पूर्ण, साथ में मासिक वज़ीफ़ा।",
+    card1Note: "हर सेमेस्टर में न्यूनतम 6.0 CPI/SPI बनाए रखें और कोई शैक्षणिक बैकलॉग न हो।",
+    card2Title: "SC, ST और PwD छूट",
+    card2Type: "सरकारी नीति",
+    card2Audience: "सभी IITs में SC, ST, और PwD छात्र। स्वचालित।",
+    card2Desc: "IITs में दाखिला पाने वाले सभी SC, ST, और PwD छात्रों को ट्यूशन फीस में पूरी छूट मिलती है। IIT Bombay में, SC/ST छात्र चार-वर्षीय B.Des प्रोग्राम के लिए ₹8.83 लाख की पूरी फीस के बजाय लगभग ₹82,500 कुल चुकाते हैं।",
+    card2Note: "कोई अलग आवेदन ज़रूरी नहीं, कैटेगरी के आधार पर स्वतः लागू।",
+    noteLabel: "नोट:",
+    s3Title: "ईमानदार तस्वीर",
+    s3Heading: "वह बात जो माता-पिता को सुननी चाहिए",
+    s3Body: "किसी IIT में डिज़ाइन कोई आर्थिक रूप से जोखिम भरा चुनाव नहीं है। वही MCM छात्रवृत्ति ढाँचा जो B.Tech छात्रों को कवर करता है, B.Des छात्रों को भी कवर करता है। ज़्यादातर IITs में सभी प्रोग्राम में फीस संरचना एक जैसी है। अगर आप आय के आधार पर फीस राहत के पात्र हैं, तो आपको यह मिलती है, चाहे आप कोई भी डिग्री पढ़ रहे हों।",
+  },
+} as const;
 
 // --- Components ---
 
@@ -14,32 +78,42 @@ const PageHeader = ({
   title: string;
   breadcrumbs: React.ReactNode;
 }) => (
-  <section className="px-6 lg:px-12 pt-24 pb-16 md:pt-32 md:pb-20 max-w-5xl mx-auto w-full">
-    <div className="flex items-center gap-2 text-xs md:text-sm font-extrabold tracking-[0.2em] uppercase text-slate-500 mb-8">
-      {breadcrumbs}
+  <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
+    {/* SVG Hero Background */}
+    <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
     </div>
-    <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-black leading-[1.1] tracking-tight mb-6 text-neutral-dark">
-      {title}
-    </h1>
+
+    <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 relative z-10">
+      <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
+        {breadcrumbs}
+      </div>
+      <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.75rem] font-extrabold leading-[1.08] tracking-[-0.03em] mb-6 text-[#18181B] dark:text-white">
+        {title}
+      </h1>
+    </div>
   </section>
 );
 
 const Section = ({
   number,
+  label,
   title,
   children,
 }: {
   number: string;
+  label: string;
   title: string;
   children: React.ReactNode;
 }) => (
-  <section className="bg-white border border-slate-200 rounded-[2rem] p-8 md:p-12 mb-12 shadow-sm relative overflow-hidden">
-    <div className="absolute top-0 right-0 p-8 text-[6rem] font-black text-slate-50 leading-none select-none z-0">
+  <section className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-8 md:p-12 mb-10 shadow-sm relative overflow-hidden">
+    <div className="absolute top-0 right-0 p-8 text-[6rem] font-black text-slate-50 dark:text-slate-800 leading-none select-none z-0">
       {number}
     </div>
     <div className="relative z-10">
-      <div className="text-primary font-black text-sm uppercase tracking-widest mb-4">
-        Section {number}
+      <div className="inline-block bg-[#DFD5FF] text-[#18181B] font-black text-xs uppercase tracking-widest px-3.5 py-1 rounded-full mb-4">
+        {label} {number}
       </div>
       <h2 className="text-3xl md:text-4xl font-black mb-8 text-neutral-dark tracking-tight">
         {title}
@@ -55,28 +129,30 @@ const ScholarshipCard = ({
   audience,
   description,
   note,
+  noteLabel,
 }: {
   title: string;
   type: string;
   audience: string;
   description: React.ReactNode;
   note?: string;
+  noteLabel: string;
 }) => (
-  <div className="border border-slate-200 rounded-2xl p-6 md:p-8 bg-white shadow-sm mb-6 flex flex-col md:flex-row gap-8">
+  <div className="border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6 md:p-8 bg-white dark:bg-[#17142B] shadow-sm mb-6 flex flex-col md:flex-row gap-8">
     <div className="md:w-1/3">
-      <div className="inline-block px-3 py-1 bg-indigo-50 text-primary text-xs font-black uppercase tracking-wider rounded-full mb-4">
+      <div className="inline-block px-3 py-1 bg-indigo-50 dark:bg-indigo-950/30 text-primary text-xs font-black uppercase tracking-wider rounded-full mb-4">
         {type}
       </div>
       <h3 className="text-2xl font-black text-neutral-dark mb-2">{title}</h3>
-      <p className="text-sm font-bold text-slate-500 italic">{audience}</p>
+      <p className="text-sm font-bold text-slate-500 dark:text-slate-400 italic">{audience}</p>
     </div>
     <div className="md:w-2/3 flex flex-col justify-center">
-      <div className="text-lg text-slate-600 font-medium leading-relaxed mb-4">
+      <div className="text-lg text-slate-600 dark:text-slate-400 font-medium leading-relaxed mb-4">
         {description}
       </div>
       {note && (
-        <div className="pt-4 border-t border-slate-100 text-sm font-bold text-slate-500">
-          Note: {note}
+        <div className="pt-4 border-t border-slate-100 dark:border-slate-800 text-sm font-bold text-slate-500 dark:text-slate-400">
+          {noteLabel} {note}
         </div>
       )}
     </div>
@@ -84,17 +160,20 @@ const ScholarshipCard = ({
 );
 
 export default function UceedScholarshipsPage() {
+  const { language } = useLanguage();
+  const t = translations[language];
+
   return (
-    <main className="flex-grow flex flex-col bg-slate-50 min-h-screen">
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
       <PageHeader
-        title="UCEED — Scholarships"
+        title={t.headerTitle}
         breadcrumbs={
           <>
             <Link
               href="/exams"
               className="hover:text-primary transition-colors"
             >
-              Exams
+              {t.crumbExams}
             </Link>{" "}
             <span>›</span>
             <Link
@@ -104,103 +183,84 @@ export default function UceedScholarshipsPage() {
               UCEED
             </Link>{" "}
             <span>›</span>
-            <span className="text-primary">Scholarships</span>
+            <span className="text-primary">{t.crumbHere}</span>
           </>
         }
       />
 
       <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 pb-24">
-        <Section number="01" title="What does B.Des at an IIT actually cost?">
-          <p className="text-lg text-slate-600 leading-relaxed mb-6 font-medium">
-            The fee structure varies by institute. Here's a rough overview. The
-            most important thing to understand: the tuition fee is the waiveable
-            part — hostel, mess, and activity fees are separate and not
-            typically waived.
+        <Section number="01" label={t.sectionLabel} title={t.s1Title}>
+          <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
+            {t.s1Intro}
           </p>
 
-          <div className="overflow-x-auto border border-slate-200 rounded-xl my-8">
-            <table className="w-full text-left border-collapse min-w-[600px] bg-white">
-              <thead className="bg-slate-50">
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl my-8">
+            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-[#17142B]">
+              <thead className="bg-slate-50 dark:bg-slate-800/40">
                 <tr>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 border-b border-slate-200">
-                    Institute
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">
+                    {t.thInstitute}
                   </th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 border-b border-slate-200">
-                    Approx. total fees (4 years)
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">
+                    {t.thTotalFees}
                   </th>
-                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 border-b border-slate-200">
-                    SC/ST/PwD fees
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">
+                    {t.thScFees}
                   </th>
                 </tr>
               </thead>
               <tbody>
-                <tr>
-                  <td className="p-4 text-slate-700 border-b border-slate-100 font-black">
-                    IIT Bombay
-                  </td>
-                  <td className="p-4 text-slate-700 border-b border-slate-100 font-medium">
-                    ₹8.83 lakhs (tuition ₹8L + other)
-                  </td>
-                  <td className="p-4 text-primary border-b border-slate-100 font-black">
-                    ~₹82,500 total
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-4 text-slate-700 border-b border-slate-100 font-black">
-                    IIT Delhi
-                  </td>
-                  <td className="p-4 text-slate-700 border-b border-slate-100 font-medium">
-                    Similar to IIT Bombay range
-                  </td>
-                  <td className="p-4 text-primary border-b border-slate-100 font-black">
-                    Full tuition waiver applies
-                  </td>
-                </tr>
-                <tr>
-                  <td className="p-4 text-slate-700 font-black">
-                    IIITDM Jabalpur
-                  </td>
-                  <td className="p-4 text-slate-700 font-medium">
-                    Typically lower than IITs
-                  </td>
-                  <td className="p-4 text-primary font-black">
-                    Reduced fees apply
-                  </td>
-                </tr>
+                {t.feeRows.map((row, i) => {
+                  const border =
+                    i < t.feeRows.length - 1
+                      ? "border-b border-slate-100 dark:border-slate-800"
+                      : "";
+                  return (
+                    <tr key={i}>
+                      <td className={`p-4 text-slate-700 dark:text-slate-300 font-black ${border}`}>
+                        {row.inst}
+                      </td>
+                      <td className={`p-4 text-slate-700 dark:text-slate-300 font-medium ${border}`}>
+                        {row.total}
+                      </td>
+                      <td className={`p-4 text-primary font-black ${border}`}>
+                        {row.sc}
+                      </td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>
         </Section>
 
-        <Section number="02" title="Available Scholarships">
+        <Section number="02" label={t.sectionLabel} title={t.s2Title}>
           <ScholarshipCard
-            title="Merit-cum-Means (MCM)"
-            type="Institute Scholarship"
-            audience="General, OBC-NCL, EWS students. Family income-based."
-            description="The most significant scholarship available to non-SC/ST students. Offered by each IIT to eligible undergraduate students based on economic need and academic performance. The benefit is a tuition fee waiver — partial or full — plus a monthly stipend."
-            note="Maintain a minimum CPI/SPI of 6.0 each semester with no academic backlog."
+            title={t.card1Title}
+            type={t.card1Type}
+            audience={t.card1Audience}
+            description={t.card1Desc}
+            note={t.card1Note}
+            noteLabel={t.noteLabel}
           />
 
           <ScholarshipCard
-            title="SC, ST and PwD Waiver"
-            type="Government Policy"
-            audience="SC, ST, and PwD students at all IITs. Automatic."
-            description="All SC, ST, and PwD students admitted to IITs receive a complete waiver of tuition fees. At IIT Bombay, SC/ST students pay approximately ₹82,500 total for the four-year B.Des program versus the full fee of ₹8.83 lakhs."
-            note="No separate application needed, applied automatically based on category."
+            title={t.card2Title}
+            type={t.card2Type}
+            audience={t.card2Audience}
+            description={t.card2Desc}
+            note={t.card2Note}
+            noteLabel={t.noteLabel}
           />
         </Section>
 
-        <Section number="03" title="The Honest Picture">
-          <div className="p-6 md:p-8 rounded-2xl border border-slate-200 bg-slate-50 mb-6">
+        <Section number="03" label={t.sectionLabel} title={t.s3Title}>
+          <div className="p-6 md:p-8 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40 mb-6">
             <h3 className="text-xl font-black text-neutral-dark mb-4">
-              The thing parents need to hear
+              {t.s3Heading}
             </h3>
-            <p className="text-lg text-slate-700 font-medium leading-relaxed">
-              "Design at an IIT" is not a financially risky choice. The same MCM
-              scholarship framework that covers B.Tech students covers B.Des
-              students. The fee structure is identical across programs at most
-              IITs. If you qualify for fee relief on the basis of income, you
-              get it regardless of which degree you're studying.
+            <p className="text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
+              {t.s3Body}
             </p>
           </div>
         </Section>

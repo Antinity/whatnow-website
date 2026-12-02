@@ -1,0 +1,243 @@
+﻿"use client";
+
+import React from "react";
+import Link from "next/link";
+import { useLanguage } from "@/context/LanguageContext";
+
+const translations = {
+  en: {
+    crumbExams: "Exams",
+    crumbImuCet: "IMU CET",
+    crumbHere: "Convince Parents",
+    headerTitle: "IMU CET, Talking to Your Parents",
+    sectionLabel: "Section",
+    s1Title: "Objection 1: 'Merchant Navy is physically risky and unsafe'",
+    s1Body: "Parents worry about maritime accidents or health emergencies far from land.",
+    s1CounterHeading: "The Counter-Argument:",
+    s1CounterBody:
+      "Modern cargo fleets operate under strict international safety regulations (SOLAS, MARPOL) set by the United Nations' IMO. Ships have advanced communication networks, medical training for officers, and dedicated onboard telemedicine services. Furthermore, physical screening rules prevent candidates with chronic medical issues from enrolling, ensuring a highly resilient and safe crew.",
+    s2Title: "Objection 2: 'Is there career stability?'",
+    s2Body: "Explain the Company Sponsorship security and the tax advantages:",
+    thRank: "Sailing Rank",
+    thSalary: "Monthly Salary (USD)",
+    thTax: "Tax Status (NRI)",
+    rows: [
+      {
+        rank: "Deck Cadet (During Sea Training)",
+        salary: "$350 - $600/month",
+        tax: "Tax-Free (stipend)",
+      },
+      {
+        rank: "Third Officer / Fourth Engineer",
+        salary: "$2,200 - $3,500/month",
+        tax: "100% Tax-Free (under NRI status)",
+      },
+      {
+        rank: "Chief Officer / Second Engineer",
+        salary: "$6,000 - $8,500/month",
+        tax: "100% Tax-Free",
+      },
+    ],
+    s3Title: "Guaranteed Placement via Sponsorship",
+    s3Heading: "Talking about employment security",
+    s3Body1Pre:
+      "Unlike normal college placement drives, if you secure a ",
+    s3Body1Strong: "shipping company sponsorship",
+    s3Body1Post:
+      " before joining a Diploma in Nautical Science (DNS) or B.Sc course, your employment is legally secured by that shipping line.",
+    s3Body2:
+      "They pay for/subsidize your training and place you directly on their ships. This removes any job hunt stress, offering absolute peace of mind for middle-class parents concerned about placements.",
+  },
+  hi: {
+    crumbExams: "परीक्षाएँ",
+    crumbImuCet: "IMU CET",
+    crumbHere: "माता-पिता को समझाएँ",
+    headerTitle: "IMU CET, अपने माता-पिता से बात करना",
+    sectionLabel: "खंड",
+    s1Title: "आपत्ति 1: 'मर्चेंट नेवी शारीरिक रूप से जोखिमपूर्ण और असुरक्षित है'",
+    s1Body: "माता-पिता समुद्री दुर्घटनाओं या ज़मीन से दूर स्वास्थ्य आपात स्थितियों को लेकर चिंतित होते हैं।",
+    s1CounterHeading: "जवाबी तर्क:",
+    s1CounterBody:
+      "आधुनिक कार्गो बेड़े संयुक्त राष्ट्र के IMO द्वारा निर्धारित सख़्त अंतरराष्ट्रीय सुरक्षा नियमों (SOLAS, MARPOL) के तहत संचालित होते हैं। जहाज़ों में उन्नत संचार नेटवर्क, अधिकारियों के लिए मेडिकल प्रशिक्षण और समर्पित ऑनबोर्ड टेलीमेडिसिन सेवाएँ होती हैं। इसके अलावा, शारीरिक स्क्रीनिंग नियम पुरानी मेडिकल समस्याओं वाले उम्मीदवारों को नामांकन से रोकते हैं, जिससे एक अत्यंत मज़बूत और सुरक्षित चालक दल सुनिश्चित होता है।",
+    s2Title: "आपत्ति 2: 'क्या करियर में स्थिरता है?'",
+    s2Body: "कंपनी स्पॉन्सरशिप की सुरक्षा और टैक्स लाभों के बारे में समझाएँ:",
+    thRank: "नौवहन रैंक",
+    thSalary: "मासिक वेतन (USD)",
+    thTax: "टैक्स स्थिति (NRI)",
+    rows: [
+      {
+        rank: "डेक कैडेट (सी ट्रेनिंग के दौरान)",
+        salary: "$350 - $600/माह",
+        tax: "टैक्स-फ्री (स्टाइपेंड)",
+      },
+      {
+        rank: "थर्ड ऑफिसर / फोर्थ इंजीनियर",
+        salary: "$2,200 - $3,500/माह",
+        tax: "100% टैक्स-फ्री (NRI स्थिति के तहत)",
+      },
+      {
+        rank: "चीफ ऑफिसर / सेकंड इंजीनियर",
+        salary: "$6,000 - $8,500/माह",
+        tax: "100% टैक्स-फ्री",
+      },
+    ],
+    s3Title: "स्पॉन्सरशिप के ज़रिए गारंटीड प्लेसमेंट",
+    s3Heading: "रोज़गार सुरक्षा के बारे में बात करना",
+    s3Body1Pre:
+      "सामान्य कॉलेज प्लेसमेंट ड्राइव के विपरीत, यदि आप डिप्लोमा इन नॉटिकल साइंस (DNS) या B.Sc कोर्स में शामिल होने से पहले ",
+    s3Body1Strong: "किसी शिपिंग कंपनी की स्पॉन्सरशिप",
+    s3Body1Post:
+      " हासिल कर लेते हैं, तो आपका रोज़गार उस शिपिंग लाइन द्वारा कानूनी रूप से सुरक्षित हो जाता है।",
+    s3Body2:
+      "वे आपके प्रशिक्षण का खर्च उठाते/सब्सिडी देते हैं और आपको सीधे अपने जहाज़ों पर तैनात करते हैं। इससे नौकरी ढूँढने का कोई तनाव नहीं रहता, जो प्लेसमेंट को लेकर चिंतित मध्यमवर्गीय माता-पिता के लिए पूर्ण मानसिक शांति देता है।",
+  },
+} as const;
+
+const PageHeader = ({
+  title,
+  breadcrumbs,
+}: {
+  title: string;
+  breadcrumbs: React.ReactNode;
+}) => (
+  <section className="relative overflow-hidden bg-white dark:bg-[#0E0C1D] border-b border-slate-100 dark:border-slate-800 pt-20 pb-14 md:pt-24 md:pb-16">
+    <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
+      <div className="absolute -top-12 -right-12 w-80 h-80 bg-[#DFD5FF]/60 dark:bg-[#6C4CEB]/15 rounded-full blur-3xl" />
+      <div className="absolute -bottom-12 -left-12 w-64 h-64 bg-[#FCD34D]/35 dark:bg-[#FCD34D]/10 rounded-full blur-3xl" />
+    </div>
+
+    <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 relative z-10">
+      <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full border-2 border-[#18181B]/15 dark:border-slate-700 bg-[#FAF8FF] dark:bg-[#17142B] text-xs font-extrabold tracking-wider uppercase text-slate-500 dark:text-slate-300 mb-7">
+        {breadcrumbs}
+      </div>
+      <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.75rem] font-extrabold leading-[1.08] tracking-[-0.03em] mb-6 text-[#18181B] dark:text-white">
+        {title}
+      </h1>
+    </div>
+  </section>
+);
+
+const Section = ({
+  number,
+  label,
+  title,
+  children,
+}: {
+  number: string;
+  label: string;
+  title: string;
+  children: React.ReactNode;
+}) => (
+  <section className="bg-white dark:bg-[#17142B] border-2 border-[#18181B]/15 dark:border-slate-800 rounded-[2.25rem] p-8 md:p-12 mb-10 shadow-sm relative overflow-hidden">
+    <div className="absolute top-0 right-0 p-8 text-[6rem] font-black text-slate-50 leading-none select-none z-0">
+      {number}
+    </div>
+    <div className="relative z-10">
+      <div className="text-orange-600 font-black text-sm uppercase tracking-widest mb-4">
+        {label} {number}
+      </div>
+      <h2 className="text-3xl md:text-4xl font-black mb-8 text-neutral-dark tracking-tight">
+        {title}
+      </h2>
+      {children}
+    </div>
+  </section>
+);
+
+export default function ImuCetConvinceParentsPage() {
+  const { language } = useLanguage();
+  const t = translations[language];
+
+  return (
+    <main className="flex-grow flex flex-col bg-[#FAF8FF] dark:bg-[#131026] min-h-screen">
+      <PageHeader
+        title={t.headerTitle}
+        breadcrumbs={
+          <>
+            <Link href="/exams" className="hover:text-orange-600 transition-colors">
+              {t.crumbExams}
+            </Link>{" "}
+            <span>›</span>
+            <Link href="/exams/imu-cet" className="hover:text-orange-600 transition-colors">
+              {t.crumbImuCet}
+            </Link>{" "}
+            <span>›</span>
+            <span className="text-orange-600">{t.crumbHere}</span>
+          </>
+        }
+      />
+
+      <div className="max-w-5xl mx-auto w-full px-6 lg:px-12 pb-24">
+        <Section number="01" label={t.sectionLabel} title={t.s1Title}>
+          <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
+            {t.s1Body}
+          </p>
+          <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-6 md:p-8 space-y-4 mb-6">
+            <h4 className="font-black text-xl text-neutral-dark">{t.s1CounterHeading}</h4>
+            <p className="text-slate-600 dark:text-slate-300 leading-relaxed font-semibold">
+              {t.s1CounterBody}
+            </p>
+          </div>
+        </Section>
+
+        <Section number="02" label={t.sectionLabel} title={t.s2Title}>
+          <p className="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6 font-medium">
+            {t.s2Body}
+          </p>
+          <div className="overflow-x-auto border border-slate-200/80 dark:border-slate-800 rounded-xl my-8">
+            <table className="w-full text-left border-collapse min-w-[600px] bg-white dark:bg-[#17142B]">
+              <thead className="bg-slate-50 dark:bg-slate-800/40">
+                <tr>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">
+                    {t.thRank}
+                  </th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">
+                    {t.thSalary}
+                  </th>
+                  <th className="p-4 font-black text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-200/80 dark:border-slate-800">
+                    {t.thTax}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {t.rows.map((row, i) => {
+                  const border =
+                    i < t.rows.length - 1
+                      ? "border-b border-slate-100 dark:border-slate-800"
+                      : "";
+                  return (
+                    <tr key={i}>
+                      <td className={`p-4 text-slate-700 dark:text-slate-300 font-black ${border}`}>
+                        {row.rank}
+                      </td>
+                      <td className={`p-4 text-emerald-600 font-black ${border}`}>
+                        {row.salary}
+                      </td>
+                      <td className={`p-4 text-slate-600 dark:text-slate-400 font-medium ${border}`}>
+                        {row.tax}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </Section>
+
+        <Section number="03" label={t.sectionLabel} title={t.s3Title}>
+          <div className="p-6 md:p-8 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40">
+            <h3 className="text-xl font-black text-neutral-dark mb-4">
+              {t.s3Heading}
+            </h3>
+            <p className="text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed mb-4">
+              {t.s3Body1Pre}<strong className="font-black">{t.s3Body1Strong}</strong>{t.s3Body1Post}
+            </p>
+            <p className="text-lg text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
+              {t.s3Body2}
+            </p>
+          </div>
+        </Section>
+      </div>
+    </main>
+  );
+}
